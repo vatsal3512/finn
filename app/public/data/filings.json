@@ -1,6 +1,56 @@
 {
  "filings": [
   {
+   "id": "nse:106874562",
+   "symbol": "INDUSINDBK",
+   "exchange": "NSE",
+   "filed_at": "2026-11-30T18:52:29+05:30",
+   "exchange_label": "Change in Management",
+   "headline": "IndusInd Bank Limited has informed the Exchange about change in Management",
+   "category": "management_change",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "management",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_30112026185113_FinalUpload1signed.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDUSINDBK",
+   "insight": {
+    "title": "Chief Administrative Officer Retires Upon Superannuation",
+    "summary": "Mr. Anil Marco Rao has ceased to be the Chief Administrative Officer and a Senior Management Personnel following his superannuation on November 30, 2026.",
+    "why_it_matters": "The departure is due to routine superannuation, marking a planned exit from the senior management team.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Anil Marco Rao",
+       "role": "Chief Administrative Officer",
+       "change": "cessation",
+       "effective_date": "2026-11-30",
+       "reason": "Superannuation from services of the Bank",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 46.0,
+   "group_id": "INDUSINDBK:management_change:2026-11-30",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106874024",
    "symbol": "HDFCBANK",
    "exchange": "NSE",
