@@ -1,63 +1,5 @@
 {
  "answers": {
-  "nse:106837394": {
-   "symbol": "RELIANCE",
-   "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
-   "addressed": false,
-   "answer": "Management did not provide specific consolidated revenue or margin target numbers for Q2 FY27 on recent calls. In July 2026, Retail management explicitly noted they had \"not put any margin target,\" aiming instead to double absolute EBITDA over three years. In October 2026, management noted H1 O2C performance was tracking an annualized EBITDA well over ₹80,000 crore.",
-   "evidence": [
-    {
-     "quote": "As far as our absolute EBITDA is going up, we are happy and that is why if you look at it, we have not put any margin target",
-     "source": "Q1 FY27 call, Jul 2026",
-     "page": 23,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c9d3d96a-8b04-4b41-b454-3f98d1f90702.pdf"
-    },
-    {
-     "quote": "So, when you look at the first half of FY 2027 performance, it is in our minds tracking annualized EBITDA well over Rs.80,000 Crores and I think this is something, it just tells you how the markets are",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 3,
-     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_01112026230907_SE_01112026.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Jul 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-11-28T17:40:32+00:00"
-  },
-  "nse:106836523": {
-   "symbol": "DIXON",
-   "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
-   "addressed": true,
-   "answer": "Management did not give explicit numerical revenue or margin targets for Q2 FY27 in prior calls. In Q1 FY27, management noted percentage margin compression from expired PLI 1 and higher component prices passed through to selling prices. In Q2 FY27, Dixon reported revenue of ₹21,793.6 crore (+46.7% YoY) and EBITDA margin of 2.7% versus 3.8% YoY.",
-   "evidence": [
-    {
-     "quote": "Operating margin for the quarter reflected temporary compression on account of expiry of Mobile PLI 1 in March '26 and from increased selling prices driven by elevated input costs and broader supply chain inflationary factors",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 3,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7ce2ca16-3043-48f4-97f9-a62a6a086c2f.pdf"
-    },
-    {
-     "quote": "As increased input costs were passed through increase in selling prices, percentage margins look optically lower, mostly in mobile and IT hardware business",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 3,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7ce2ca16-3043-48f4-97f9-a62a6a086c2f.pdf"
-    },
-    {
-     "quote": "The pass-through of higher input cost through corresponding increasing in selling prices resulted in a lower reported margin percentage, particularly in mobile and IT hardware business, despite the recovery of increased cost through pricing adjustments",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 3,
-     "url": "https://nsearchives.nseindia.com/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-11-28T17:40:33+00:00"
-  },
   "nse:106845578": {
    "symbol": "EMUDHRA",
    "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
@@ -83,64 +25,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-28T17:40:33+00:00"
-  },
-  "nse:106836275": {
-   "symbol": "SUNPHARMA",
-   "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
-   "addressed": true,
-   "answer": "In the August 2026 (Q1 FY27) and November 2026 (Q2 FY27) calls, management maintained full-year FY27 guidance of high single-digit top-line revenue growth, without providing specific numerical margin targets. The reported Q2 FY27 revenue growth of 11.9% YoY (₹16,198.7 crore) exceeded this full-year top-line expectation.",
-   "evidence": [
-    {
-     "quote": "Think we should stick on to the high single-digit growth for the full year",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 10,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=34be7c92-1d9f-4010-ba30-2344c959bc5e.pdf"
-    },
-    {
-     "quote": "Regarding the guidance, I think we'll stick to what guidance we have given at the beginning of the year",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 8,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.5-flash",
-   "asked_at": "2026-11-28T17:40:33+00:00"
-  },
-  "nse:106836183": {
-   "symbol": "OLAELEC",
-   "question": "What has management said about raising money: how much, why, and what it is for?",
-   "addressed": true,
-   "answer": "Management reported completing a ₹780 crore QIP in Q1 FY27 and a subsequent 60:40 partly paid rights issue to strengthen liquidity, deleverage, and gain financial flexibility. Most raised cash went toward adding capacity or paying down debt. Additionally, they plan to raise external equity directly into the cell company to expand capacity from 6 GWh to 20 GWh.",
-   "evidence": [
-    {
-     "quote": "The balance sheet strengthened during the quarter through the successful completion of a ₹780 crore QIP, giving us greater financial flexibility as we pursue the next phase of our growth",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 4,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
-    },
-    {
-     "quote": "Most of the cash we have raised has gone either into adding capacity or into paying down debt during this period",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 4,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
-    },
-    {
-     "quote": "Once we stabilise 6 GWh, over the next couple of quarters, we will definitely look to go to 20 GWh, and we will do that by bringing external equity into the cell company",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 11,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.8-flash",
-   "asked_at": "2026-11-17T12:20:05+00:00"
   },
   "nse:106867910": {
    "symbol": "INDUSINDBK",
@@ -271,38 +155,6 @@
    "model": "gemini-3.8-flash",
    "asked_at": "2026-11-28T17:40:35+00:00"
   },
-  "nse:106837640": {
-   "symbol": "NAZARA",
-   "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
-   "addressed": true,
-   "answer": "In August 2026 (Q1 FY27), management stated they amended the deal to acquire 100% of Bluetile and BestPlay for $303 million cash to secure fixed pricing, single-owner governance, and immediate operating integration. In October 2026 (Q2 FY27), management confirmed the $77 million October tranche was funded via share issuance to integrate Bluetile's capabilities as group centers of excellence.",
-   "evidence": [
-    {
-     "quote": "This new structure provides certainty of ownership and the acquisition price, full economics upon closing, single owner governance, immediate operating integration, greater strategic flexibility, and access to the cash generated by the business",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 4,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=85b1cb15-94ba-4dc3-a8a3-bf52f94f6ae4.pdf"
-    },
-    {
-     "quote": "October payment is already funded with the share issuance, which has been done and informed to the exchange",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 15,
-     "url": "https://nsearchives.nseindia.com/corporate/NAZARA_30102026170330_IntimationofTranscript.pdf"
-    },
-    {
-     "quote": "The first actions we are going to take are leveling up those COEs and leadership positions from the Bluetile team over to Nazara in order to enhance our marketing, data, tech, product, AI capabilities",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 6,
-     "url": "https://nsearchives.nseindia.com/corporate/NAZARA_30102026170330_IntimationofTranscript.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.5-flash",
-   "asked_at": "2026-11-29T00:16:09+00:00"
-  },
   "nse:106868902": {
    "symbol": "ADANIENT",
    "question": "What has management said about raising money: how much, why, and what it is for?",
@@ -315,6 +167,160 @@
    ],
    "model": "gemini-3.5-flash",
    "asked_at": "2026-11-29T00:16:12+00:00"
+  },
+  "nse:106849153": {
+   "symbol": "PERSISTENT",
+   "question": "What has management said about raising money: how much, why, and what it is for?",
+   "addressed": true,
+   "answer": "In October 2026 (Q2 FY27), management announced plans to raise USD 1.25 billion through a mix of debt and equity (including USD 450 million via equity, QIP, or FCCBs). This long-term financing strategy aims to replace the Euro 1.4 billion 18-month bridge loan used to finance the Nagarro acquisition with longer-tenure capital under favorable terms.",
+   "evidence": [
+    {
+     "quote": "In terms of financing, we intend replacing the Euro 1.4 billion 18-month bridge loan with longer tenure, capital and favorable terms",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 7,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+    },
+    {
+     "quote": "As a part of this long-term financing strategy, we will be raising USD 1.25 billion in terms of both debt and equity",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 7,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+    },
+    {
+     "quote": "Out of this, USD 450 million will be raised through equity, qualified institutional placement or equity-linked instruments like FCCB or combination of similar instruments",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 7,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-11-30T00:21:59+00:00"
+  },
+  "nse:106844210": {
+   "symbol": "PERSISTENT",
+   "question": "What has management said about raising money: how much, why, and what it is for?",
+   "addressed": true,
+   "answer": "In the Q2 FY27 call (October 2026), management announced plans to raise $1.25 billion in debt and equity ($450 million via equity/QIP/FCCBs) to replace an 18-month €1.4 billion bridge loan. Previously, in the Q1 FY27 call (June 2026), management noted using the €1.4 billion Barclays bridge facility to fund the Nagarro acquisition and refinance Nagarro's existing debt.",
+   "evidence": [
+    {
+     "quote": "As a part of this long-term financing strategy, we will be raising USD 1.25 billion in terms of both debt and equity",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 7,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+    },
+    {
+     "quote": "Out of this, USD 450 million will be raised through equity, qualified institutional placement or equity-linked instruments like FCCB or combination of similar instruments",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 7,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+    },
+    {
+     "quote": "The total amount of facility, committed bridge financing facility, of €1.4 billion includes the refinancing of Nagarro's existing debt, if required",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 13,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b1c49752-0908-4750-9177-398a60654630.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-11-30T00:22:06+00:00"
+  },
+  "nse:106840702": {
+   "symbol": "OLAELEC",
+   "question": "What has management said about raising money: how much, why, and what it is for?",
+   "addressed": true,
+   "answer": "In August 2026 (Q1 FY27), management completed a ₹780 crore QIP for financial flexibility for growth. In November 2026 (Q2 FY27), management highlighted completing a 60:40 partly paid rights issue alongside the QIP to strengthen liquidity and deleverage. Management stated that most cash raised was used to add capacity and pay down debt.",
+   "evidence": [
+    {
+     "quote": "The balance sheet strengthened during the quarter through the successful completion of a ₹780 crore QIP, giving us greater financial flexibility as we pursue the next phase of our growth",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
+    },
+    {
+     "quote": "as you are aware, we completed our QIP in Q1 and our rights issue recently, which has strengthened our liquidity and deleveraged our financials",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 3,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
+    },
+    {
+     "quote": "Most of the cash we have raised has gone either into adding capacity or into paying down debt during this period",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-11-30T00:22:12+00:00"
+  },
+  "nse:106857049": {
+   "symbol": "HDFCBANK",
+   "question": "What has management said on recent calls about leadership, succession or this role?",
+   "addressed": true,
+   "answer": "In July 2026 (Q1 FY27), management stated the board was addressing adding Whole-Time Directors and processing the MD reappointment. In October 2026 (Q2 FY27), Sashidhar Jagdishan announced the end of his MD and CEO tenure, introducing Anup Bagchi as the incoming MD and CEO. Management also announced Deputy MD Kaizad Bharucha's early retirement by end of December 2026.",
+   "evidence": [
+    {
+     "quote": "As regards the second question that you asked about, enhancing the number of the Whole-Time Directors on the Board. Yes, there are several milestones which the Board is seized of, including, with the appointment of the new Chairman, from a new part-time Chairman",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=509cc499-6cb1-4d9f-8de9-9c7de6c70eef.pdf"
+    },
+    {
+     "quote": "I'll also leave behind in the hands of an able team spread across various levels in the organization throughout the country, led by a new and an able leader, and I welcome Anup at this juncture heartily to the institution as well",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
+    },
+    {
+     "quote": "Yes. So, as we were in the call, I think the world would have just got another notification to the exchanges that our dear colleague, Kaizad, has requested for an early retirement by end of December",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 17,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-11-30T00:22:21+00:00"
+  },
+  "nse:106858627": {
+   "symbol": "PAYTM",
+   "question": "What has management said about this on its recent calls?",
+   "addressed": true,
+   "answer": "Management did not specifically address the RBI's in-principle PPI authorisation to Paytm Payments Services Limited on its Q1 FY27 or Q2 FY27 calls. However, on the Q2 FY27 call, management mentioned that system readiness is already in place for various payment instruments, including credit cards and credit lines on UPI, operating across issuing and acquiring setups.",
+   "evidence": [
+    {
+     "quote": "We already make MDR base revenue, credit card on UPI, UPI credit line, which is postpaid; issuing, acquiring - everything is working",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 8,
+     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
+    },
+    {
+     "quote": "So I'm sure, Vijit, if you go deeper, MDR on UPI is a slang word for MDR for bank payments on QR, which other payment methods already have MDR, as you know, on credit cards or credit lines, and so on",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 8,
+     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-11-30T00:22:23+00:00"
   }
  }
 }
