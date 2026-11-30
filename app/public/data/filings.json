@@ -20,7 +20,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-11-30",
+    "ret_pct": 1.989,
+    "vol_ratio": 0.969
+   },
    "score": 0.0,
    "group_id": "HDFCBANK:unclassified:2026-11-30",
    "group_lead": true,
@@ -46,7 +50,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-11-30",
+    "ret_pct": -0.677,
+    "vol_ratio": 0.515
+   },
    "score": 0.0,
    "group_id": "DIXON:results:2026-11-29",
    "group_lead": true,
@@ -72,7 +80,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-11-30",
+    "ret_pct": 3.461,
+    "vol_ratio": 0.893
+   },
    "score": 0.0,
    "group_id": "NAZARA:results:2026-11-27",
    "group_lead": true,
@@ -98,7 +110,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-11-30",
+    "ret_pct": -0.876,
+    "vol_ratio": 0.962
+   },
    "score": 0.0,
    "group_id": "INDUSINDBK:results:2026-11-27",
    "group_lead": true,
@@ -124,7 +140,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-11-30",
+    "ret_pct": 1.989,
+    "vol_ratio": 0.969
+   },
    "score": 0.0,
    "group_id": "HDFCBANK:unclassified:2026-11-27",
    "group_lead": true,
