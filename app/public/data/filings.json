@@ -49,12 +49,12 @@
    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
    "insight": {
-    "title": "CFO Superannuation and New Appointment",
-    "summary": "CFO Srinivasan Vaidyanathan superannuated on 30‑Nov‑2026; Puneet Sharma will assume the CFO role from 1‑Dec‑2026.",
-    "why_it_matters": "The change affects the Bank’s finance, tax and M&A oversight, a key managerial function.",
+    "title": "CFO Superannuation and Succession of New CFO",
+    "summary": "Srinivasan Vaidyanathan has superannuated as Chief Financial Officer effective November 30, 2026, and Puneet Sharma assumes the CFO position effective December 1, 2026.",
+    "why_it_matters": "A change in the Chief Financial Officer is a key leadership transition affecting senior management oversight.",
     "sentiment": "neutral",
     "amount_inr_crore": null,
-    "model": "openai/gpt-oss-120b"
+    "model": "gemini-3.6-flash"
    },
    "events": [
     "management_change"
