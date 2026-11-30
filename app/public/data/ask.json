@@ -155,6 +155,32 @@
    "model": "gemini-3.8-flash",
    "asked_at": "2026-11-30T09:25:30+00:00"
   },
+  "nse:106874671": {
+   "symbol": "HDFCBANK",
+   "question": "What has management said on recent calls about leadership, succession or this role?",
+   "addressed": true,
+   "answer": "Management announced on calls that CFO Srinivasan Vaidyanathan would superannuate on November 30, 2026, with Puneet Sharma succeeding him from December 1, 2026. Additionally, Executive Director Kaizad Bharucha requested early retirement by the end of December 2026, and Anup Bagchi was appointed as the new Managing Director and Chief Executive Officer.",
+   "evidence": [
+    {
+     "quote": "I'm really grateful to the Board for the trust placed in me as MD and CEO",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
+    },
+    {
+     "quote": "our dear colleague, Kaizad, has requested for an early retirement by end of December",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 17,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "asked_at": "2026-11-30T15:33:00+00:00"
+  },
   "nse:106868902": {
    "symbol": "ADANIENT",
    "question": "What has management said about raising money: how much, why, and what it is for?",
@@ -295,32 +321,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-30T00:22:21+00:00"
-  },
-  "nse:106858627": {
-   "symbol": "PAYTM",
-   "question": "What has management said about this on its recent calls?",
-   "addressed": true,
-   "answer": "Management did not specifically address the RBI's in-principle PPI authorisation to Paytm Payments Services Limited on its Q1 FY27 or Q2 FY27 calls. However, on the Q2 FY27 call, management mentioned that system readiness is already in place for various payment instruments, including credit cards and credit lines on UPI, operating across issuing and acquiring setups.",
-   "evidence": [
-    {
-     "quote": "We already make MDR base revenue, credit card on UPI, UPI credit line, which is postpaid; issuing, acquiring - everything is working",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 8,
-     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
-    },
-    {
-     "quote": "So I'm sure, Vijit, if you go deeper, MDR on UPI is a slang word for MDR for bank payments on QR, which other payment methods already have MDR, as you know, on credit cards or credit lines, and so on",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 8,
-     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Jul 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-11-30T00:22:23+00:00"
   }
  }
 }

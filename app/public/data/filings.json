@@ -1,6 +1,67 @@
 {
  "filings": [
   {
+   "id": "nse:106874671",
+   "symbol": "HDFCBANK",
+   "exchange": "NSE",
+   "filed_at": "2026-11-30T20:39:12+05:30",
+   "exchange_label": "Change in Management",
+   "headline": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "category": "management_change",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "management",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
+   "insight": {
+    "title": "CFO Superannuation and New Appointment",
+    "summary": "CFO Srinivasan Vaidyanathan superannuated on 30‑Nov‑2026; Puneet Sharma will assume the CFO role from 1‑Dec‑2026.",
+    "why_it_matters": "The change affects the Bank’s finance, tax and M&A oversight, a key managerial function.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Srinivasan Vaidyanathan",
+       "role": "Chief Financial Officer",
+       "change": "cessation",
+       "effective_date": "2026-11-30",
+       "reason": "Superannuation",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      },
+      {
+       "person": "Puneet Sharma",
+       "role": "Chief Financial Officer",
+       "change": "appointment",
+       "effective_date": "2026-12-01",
+       "reason": null,
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 118.0,
+   "group_id": "HDFCBANK:management_change:2026-11-30",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106874645",
    "symbol": "ETERNAL",
    "exchange": "NSE",
