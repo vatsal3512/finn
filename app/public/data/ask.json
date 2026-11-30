@@ -159,14 +159,8 @@
    "symbol": "HDFCBANK",
    "question": "What has management said on recent calls about leadership, succession or this role?",
    "addressed": true,
-   "answer": "Management announced that CFO Srinivasan Vaidyanathan will superannuate on November 30, 2026, and Puneet Sharma will assume the role from December 1, 2026. On the October 2026 call, Managing Director and CEO Sashidhar Jagdishan announced the end of his tenure, while Anup Bagchi was introduced and welcomed as the new MD and CEO, having been entrusted by the Board to build on the group's foundation.",
+   "answer": "Management announced on calls that CFO Srinivasan Vaidyanathan would superannuate on November 30, 2026, and Puneet Sharma would assume the CFO role on December 1, 2026. On the Q2 FY27 call in October 2026, they welcomed Anup Bagchi as the new Managing Director and CEO. Additionally, they announced that Deputy Managing Director Kaizad Bharucha requested early retirement by the end of December 2026.",
    "evidence": [
-    {
-     "quote": "I'm sure that the bank will keep scaling greater heights, which will be a matter of immense pride for all of us",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
-    },
     {
      "quote": "I'll also leave behind in the hands of an able team spread across various levels in the organization throughout the country, led by a new and an able leader, and I welcome Anup at this juncture heartily to the institution as well",
      "source": "Q2 FY27 call, Oct 2026",
@@ -185,7 +179,7 @@
     "Q1 FY27 call, Jul 2026"
    ],
    "model": "gemini-3.5-flash-lite",
-   "asked_at": "2026-11-30T16:59:38+00:00"
+   "asked_at": "2026-11-30T17:31:22+00:00"
   },
   "nse:106868902": {
    "symbol": "ADANIENT",

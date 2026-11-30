@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106874756",
+   "symbol": "RELIANCE",
+   "exchange": "NSE",
+   "filed_at": "2026-11-30T22:53:10+05:30",
+   "exchange_label": "Updates",
+   "headline": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30112026225231_SE_30112026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=RELIANCE",
+   "insight": {
+    "title": "Registrar and Transfer Agent Corporate Office Address Change",
+    "summary": "The corporate office address of the Registrar and Transfer Agent, KFin Technologies Limited, is changing effective December 1, 2026.",
+    "why_it_matters": null,
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "RELIANCE:unclassified:2026-11-30",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106874671",
    "symbol": "HDFCBANK",
    "exchange": "NSE",
