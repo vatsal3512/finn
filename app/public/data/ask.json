@@ -159,18 +159,18 @@
    "symbol": "HDFCBANK",
    "question": "What has management said on recent calls about leadership, succession or this role?",
    "addressed": true,
-   "answer": "Management announced on calls that CFO Srinivasan Vaidyanathan would superannuate on November 30, 2026, with Puneet Sharma succeeding him from December 1, 2026. Additionally, Executive Director Kaizad Bharucha requested early retirement by the end of December 2026, and Anup Bagchi was appointed as the new Managing Director and Chief Executive Officer.",
+   "answer": "Management announced leadership and succession changes across calls. In October 2026, outgoing CEO Sashidhar Jagdishan stated his long innings were ending, and welcomed new MD and CEO Anup Bagchi, who noted the board's trust. Additionally, CFO Srinivasan Vaidyanathan announced that CFO Srinivasan Vaidyanathan would superannuate on November 30, 2026, with Puneet Sharma succeeding him from December 1, 2026, and Kaizad Bharucha requesting early retirement by December end.",
    "evidence": [
     {
-     "quote": "I'm really grateful to the Board for the trust placed in me as MD and CEO",
+     "quote": "As my long innings at HDFC Bank come to an end, I would like to say that it has been an absolute privilege to lead this organization that brings together some of the most brilliant minds and over 200,000 extremely committed and focused professionals",
      "source": "Q2 FY27 call, Oct 2026",
      "page": 5,
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
     },
     {
-     "quote": "our dear colleague, Kaizad, has requested for an early retirement by end of December",
+     "quote": "I'm really grateful to the Board for the trust placed in me as MD and CEO",
      "source": "Q2 FY27 call, Oct 2026",
-     "page": 17,
+     "page": 5,
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
     }
    ],
@@ -179,7 +179,7 @@
     "Q1 FY27 call, Jul 2026"
    ],
    "model": "gemini-3.5-flash-lite",
-   "asked_at": "2026-11-30T15:33:00+00:00"
+   "asked_at": "2026-11-30T16:03:21+00:00"
   },
   "nse:106868902": {
    "symbol": "ADANIENT",
