@@ -1,6 +1,58 @@
 {
  "filings": [
   {
+   "id": "nse:106874576",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-11-30T18:59:46+05:30",
+   "exchange_label": "Change in Director(s)",
+   "headline": "Adani Enterprises Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "category": "management_change",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "management",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_30112026185925_AELIntimation01122026ApptSandeepSinghi.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": {
+    "title": "Appointment of Additional Non-Executive Independent Director",
+    "summary": "Mr. Sandeep Singhi has been appointed as an Additional Director (Non-Executive, Independent) for a term of three years effective November 30, 2026.",
+    "why_it_matters": "He previously served as Senior Partner at Singhi & Co., Advocates & Notary, Ahmedabad; the appointment requires shareholder approval within three months.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Mr. Sandeep Singhi",
+       "role": "Additional Director (Non-Executive, Independent)",
+       "change": "appointment",
+       "effective_date": "2026-11-30",
+       "reason": null,
+       "profile": "Mr. Singhi is Science Graduate and Law Graduate and is Senior Partner of Singhi & Co., Advocates & Notary, Ahmedabad. He has over 27 years of experience in legal field. He is enrolled as an Advocate with the Bar Council of Gujarat since 1989 and also as a member of the International Bar Association.",
+       "previous_roles": [
+        "Senior Partner, Singhi & Co., Advocates & Notary, Ahmedabad"
+       ],
+       "education": "Science Graduate, Law Graduate",
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 46.0,
+   "group_id": "ADANIENT:management_change:2026-11-30",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106874562",
    "symbol": "INDUSINDBK",
    "exchange": "NSE",
