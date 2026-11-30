@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106874645",
+   "symbol": "ETERNAL",
+   "exchange": "NSE",
+   "filed_at": "2026-11-30T20:01:41+05:30",
+   "exchange_label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "headline": "Eternal Limited has informed the exchange about schedule of participation in investor group meeting.",
+   "category": "earnings_call",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "call_material",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ETERNAL",
+   "insight": null,
+   "events": [
+    "earnings_call"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "ETERNAL:results:2026-11-30",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106874576",
    "symbol": "ADANIENT",
    "exchange": "NSE",
