@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106875396",
+   "symbol": "PERSISTENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T13:35:40+05:30",
+   "exchange_label": "Press Release",
+   "headline": "Persistent Systems Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption \".",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_01122026133530_PSLPressReleaseDecember12026signed.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PERSISTENT",
+   "insight": {
+    "title": "Launches Forward Deployed Engineering Program with Microsoft",
+    "summary": "Persistent Systems launched a Forward Deployed Engineering program integrated with Microsoft Foundry to accelerate enterprise agentic AI adoption.",
+    "why_it_matters": null,
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "PERSISTENT:press_release:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106875319",
    "symbol": "MARUTI",
    "exchange": "NSE",
