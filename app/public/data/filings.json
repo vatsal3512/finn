@@ -3505,11 +3505,11 @@
       {
        "key": "revenue",
        "label": "Revenue",
-       "current": 420.0,
+       "current": 421.0,
        "previous_quarter": 455.0,
        "year_ago": 690.0,
-       "qoq_pct": -7.7,
-       "yoy_pct": -39.1
+       "qoq_pct": -7.5,
+       "yoy_pct": -39.0
       },
       {
        "key": "ebitda",
@@ -3541,18 +3541,16 @@
      ],
      "margin_label": "EBITDA margin",
      "margin_pct": [
-      -51.9,
+      -51.8,
       -36.3,
       -29.4
      ],
-     "source": "xbrl",
-     "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
+     "source": "screener",
+     "verified": null,
+     "check_note": "From screener.in. Not yet checked against the company's own filing.",
      "share_of_associates": null,
      "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1756932_12112026075230_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1710401_08082026043035_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567467_06112025094207_WEB.xml"
+      "https://www.screener.in/company/OLAELEC/consolidated/"
      ]
     }
    ],
@@ -3867,17 +3865,17 @@
       {
        "key": "revenue",
        "label": "Revenue",
-       "current": 53355.5,
-       "previous_quarter": 52469.8,
-       "year_ago": 42344.2,
+       "current": 53356.0,
+       "previous_quarter": 52470.0,
+       "year_ago": 42344.0,
        "qoq_pct": 1.7,
        "yoy_pct": 26.0
       },
       {
        "key": "ebitda",
        "label": "EBITDA",
-       "current": 4764.1,
-       "previous_quarter": 4313.3,
+       "current": 4764.0,
+       "previous_quarter": 4313.0,
        "year_ago": 5086.0,
        "qoq_pct": 10.5,
        "yoy_pct": -6.3
@@ -3885,17 +3883,17 @@
       {
        "key": "pbt",
        "label": "Profit before tax",
-       "current": 3150.1,
-       "previous_quarter": 4343.5,
-       "year_ago": 4272.0,
+       "current": 3219.0,
+       "previous_quarter": 4441.0,
+       "year_ago": 4339.0,
        "qoq_pct": -27.5,
-       "yoy_pct": -26.3
+       "yoy_pct": -25.8
       },
       {
        "key": "pat",
        "label": "Profit after tax",
-       "current": 2466.1,
-       "previous_quarter": 3446.9,
+       "current": 2466.0,
+       "previous_quarter": 3447.0,
        "year_ago": 3349.0,
        "qoq_pct": -28.5,
        "yoy_pct": -26.4
@@ -3907,14 +3905,12 @@
       8.2,
       12.0
      ],
-     "source": "xbrl",
-     "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%. The filing shows a ₹69.0 crore share of associates' profit outside PBT; screener.in counts it inside, and the check allows for that.",
-     "share_of_associates": 69.0,
+     "source": "screener",
+     "verified": null,
+     "check_note": "From screener.in. Not yet checked against the company's own filing.",
+     "share_of_associates": null,
      "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1747193_27102026073131_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1706229_31072026062708_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1562968_31102025081132_WEB.xml"
+      "https://www.screener.in/company/MARUTI/consolidated/"
      ]
     }
    ],
@@ -4510,54 +4506,52 @@
       {
        "key": "revenue",
        "label": "Revenue",
-       "current": 60877.5,
-       "previous_quarter": 58539.1,
-       "year_ago": 52145.4,
-       "qoq_pct": 4.0,
-       "yoy_pct": 16.7
+       "current": null,
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       },
       {
        "key": "ebitda",
        "label": "EBITDA",
-       "current": 34945.9,
-       "previous_quarter": 33302.8,
-       "year_ago": 29561.4,
-       "qoq_pct": 4.9,
-       "yoy_pct": 18.2
+       "current": null,
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       },
       {
        "key": "pbt",
        "label": "Profit before tax",
-       "current": 15318.2,
-       "previous_quarter": 13664.6,
-       "year_ago": 12241.3,
-       "qoq_pct": 12.1,
-       "yoy_pct": 25.1
+       "current": 15428.0,
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       },
       {
        "key": "pat",
        "label": "Profit after tax",
        "current": 10710.4,
-       "previous_quarter": 10011.6,
-       "year_ago": 8650.8,
-       "qoq_pct": 7.0,
-       "yoy_pct": 23.8
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       }
      ],
      "margin_label": "EBITDA margin",
      "margin_pct": [
-      57.4,
-      56.9,
-      56.7
+      null,
+      null,
+      null
      ],
-     "source": "xbrl",
+     "source": "filing_text",
      "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
-     "share_of_associates": 109.8,
+     "check_note": "Matches screener.in on PBT, PAT, within 2%.",
+     "share_of_associates": null,
      "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1754085_05112026073328_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1707993_04082026082135_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1564143_03112025073247_WEB.xml"
+      "https://nsearchives.nseindia.com/corporate/BHARTIARTL_05112026162023_FR.pdf"
      ]
     }
    ],
@@ -4946,54 +4940,52 @@
       {
        "key": "revenue",
        "label": "Revenue",
-       "current": 60877.5,
-       "previous_quarter": 58539.1,
-       "year_ago": 52145.4,
-       "qoq_pct": 4.0,
-       "yoy_pct": 16.7
+       "current": null,
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       },
       {
        "key": "ebitda",
        "label": "EBITDA",
-       "current": 34945.9,
-       "previous_quarter": 33302.8,
-       "year_ago": 29561.4,
-       "qoq_pct": 4.9,
-       "yoy_pct": 18.2
+       "current": null,
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       },
       {
        "key": "pbt",
        "label": "Profit before tax",
-       "current": 15318.2,
-       "previous_quarter": 13664.6,
-       "year_ago": 12241.3,
-       "qoq_pct": 12.1,
-       "yoy_pct": 25.1
+       "current": 15428.0,
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       },
       {
        "key": "pat",
        "label": "Profit after tax",
        "current": 10710.4,
-       "previous_quarter": 10011.6,
-       "year_ago": 8650.8,
-       "qoq_pct": 7.0,
-       "yoy_pct": 23.8
+       "previous_quarter": null,
+       "year_ago": null,
+       "qoq_pct": null,
+       "yoy_pct": null
       }
      ],
      "margin_label": "EBITDA margin",
      "margin_pct": [
-      57.4,
-      56.9,
-      56.7
+      null,
+      null,
+      null
      ],
-     "source": "xbrl",
+     "source": "filing_text",
      "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
-     "share_of_associates": 109.8,
+     "check_note": "Matches screener.in on PBT, PAT, within 2%.",
+     "share_of_associates": null,
      "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1754085_05112026073328_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1707993_04082026082135_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1564143_03112025073247_WEB.xml"
+      "https://nsearchives.nseindia.com/corporate/BHARTIARTL_05112026162023_FR.pdf"
      ]
     }
    ],
@@ -5279,53 +5271,51 @@
        "key": "revenue",
        "label": "Revenue",
        "current": 207.0,
-       "previous_quarter": 190.7,
-       "year_ago": 172.9,
-       "qoq_pct": 8.5,
+       "previous_quarter": 191.0,
+       "year_ago": 173.0,
+       "qoq_pct": 8.4,
        "yoy_pct": 19.7
       },
       {
        "key": "ebitda",
        "label": "EBITDA",
-       "current": 49.7,
-       "previous_quarter": 49.6,
-       "year_ago": 41.3,
-       "qoq_pct": 0.3,
-       "yoy_pct": 20.6
+       "current": 50.0,
+       "previous_quarter": 50.0,
+       "year_ago": 41.0,
+       "qoq_pct": 0.0,
+       "yoy_pct": 22.0
       },
       {
        "key": "pbt",
        "label": "Profit before tax",
        "current": 39.0,
-       "previous_quarter": 38.2,
+       "previous_quarter": 38.0,
        "year_ago": 33.0,
-       "qoq_pct": 2.1,
-       "yoy_pct": 18.1
+       "qoq_pct": 2.6,
+       "yoy_pct": 18.2
       },
       {
        "key": "pat",
        "label": "Profit after tax",
-       "current": 33.5,
+       "current": 33.0,
        "previous_quarter": 32.0,
-       "year_ago": 26.4,
-       "qoq_pct": 4.6,
-       "yoy_pct": 26.6
+       "year_ago": 26.0,
+       "qoq_pct": 3.1,
+       "yoy_pct": 26.9
       }
      ],
      "margin_label": "EBITDA margin",
      "margin_pct": [
-      24.0,
-      26.0,
-      23.9
+      24.2,
+      26.2,
+      23.7
      ],
-     "source": "xbrl",
-     "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
-     "share_of_associates": 0.1,
+     "source": "screener",
+     "verified": null,
+     "check_note": "From screener.in. Not yet checked against the company's own filing.",
+     "share_of_associates": null,
      "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1753281_04112026103821_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1704286_29072026061404_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1743642_21102026105335_WEB.xml"
+      "https://www.screener.in/company/EMUDHRA/consolidated/"
      ]
     }
    ],
@@ -5670,61 +5660,59 @@
      "symbol": "SUNPHARMA",
      "period_end": "2026-09-30",
      "period_label": "Q2 FY27",
-     "basis": "consolidated",
+     "basis": "standalone",
      "kind": "standard",
      "unit": "₹ crore",
      "metrics": [
       {
        "key": "revenue",
        "label": "Revenue",
-       "current": 16198.7,
-       "previous_quarter": 15299.9,
-       "year_ago": 14478.3,
-       "qoq_pct": 5.9,
-       "yoy_pct": 11.9
+       "current": 6141.9,
+       "previous_quarter": 5741.1,
+       "year_ago": 4548.1,
+       "qoq_pct": 7.0,
+       "yoy_pct": 35.0
       },
       {
        "key": "ebitda",
        "label": "EBITDA",
-       "current": 4743.9,
-       "previous_quarter": 4417.7,
-       "year_ago": 4527.0,
-       "qoq_pct": 7.4,
-       "yoy_pct": 4.8
+       "current": 1714.7,
+       "previous_quarter": 1964.2,
+       "year_ago": 1183.6,
+       "qoq_pct": -12.7,
+       "yoy_pct": 44.9
       },
       {
        "key": "pbt",
        "label": "Profit before tax",
-       "current": 3159.4,
-       "previous_quarter": 4098.8,
-       "year_ago": 4167.6,
-       "qoq_pct": -22.9,
-       "yoy_pct": -24.2
+       "current": 1203.0,
+       "previous_quarter": 1486.5,
+       "year_ago": 671.8,
+       "qoq_pct": -19.1,
+       "yoy_pct": 79.1
       },
       {
        "key": "pat",
        "label": "Profit after tax",
-       "current": 1995.1,
-       "previous_quarter": 2901.2,
-       "year_ago": 3124.9,
-       "qoq_pct": -31.2,
-       "yoy_pct": -36.2
+       "current": 871.3,
+       "previous_quarter": 1115.1,
+       "year_ago": 564.2,
+       "qoq_pct": -21.9,
+       "yoy_pct": 54.4
       }
      ],
      "margin_label": "EBITDA margin",
      "margin_pct": [
-      29.3,
-      28.9,
-      31.3
+      27.9,
+      34.2,
+      26.0
      ],
-     "source": "xbrl",
-     "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
-     "share_of_associates": -6.5,
+     "source": "filing_text",
+     "verified": false,
+     "check_note": "Differs from screener.in on revenue (6,142 vs 16,199), ebitda (1,715 vs 4,744), pbt (1,203 vs 3,159), pat (871 vs 1,995).",
+     "share_of_associates": null,
      "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1750394_30102026073426_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1706221_31072026062408_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1566095_05112025070548_WEB.xml"
+      "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026141321_BMOutcomeFinancialoct26signed.pdf"
      ]
     }
    ],
@@ -6062,61 +6050,59 @@
      "symbol": "SUNPHARMA",
      "period_end": "2026-09-30",
      "period_label": "Q2 FY27",
-     "basis": "consolidated",
+     "basis": "standalone",
      "kind": "standard",
      "unit": "₹ crore",
      "metrics": [
       {
        "key": "revenue",
        "label": "Revenue",
-       "current": 16198.7,
-       "previous_quarter": 15299.9,
-       "year_ago": 14478.3,
-       "qoq_pct": 5.9,
-       "yoy_pct": 11.9
+       "current": 6141.9,
+       "previous_quarter": 5741.1,
+       "year_ago": 4548.1,
+       "qoq_pct": 7.0,
+       "yoy_pct": 35.0
       },
       {
        "key": "ebitda",
        "label": "EBITDA",
-       "current": 4743.9,
-       "previous_quarter": 4417.7,
-       "year_ago": 4527.0,
-       "qoq_pct": 7.4,
-       "yoy_pct": 4.8
+       "current": 1714.7,
+       "previous_quarter": 1964.2,
+       "year_ago": 1183.6,
+       "qoq_pct": -12.7,
+       "yoy_pct": 44.9
       },
       {
        "key": "pbt",
        "label": "Profit before tax",
-       "current": 3159.4,
-       "previous_quarter": 4098.8,
-       "year_ago": 4167.6,
-       "qoq_pct": -22.9,
-       "yoy_pct": -24.2
+       "current": 1203.0,
+       "previous_quarter": 1486.5,
+       "year_ago": 671.8,
+       "qoq_pct": -19.1,
+       "yoy_pct": 79.1
       },
       {
        "key": "pat",
        "label": "Profit after tax",
-       "current": 1995.1,
-       "previous_quarter": 2901.2,
-       "year_ago": 3124.9,
-       "qoq_pct": -31.2,
-       "yoy_pct": -36.2
+       "current": 871.3,
+       "previous_quarter": 1115.1,
+       "year_ago": 564.2,
+       "qoq_pct": -21.9,
+       "yoy_pct": 54.4
       }
      ],
      "margin_label": "EBITDA margin",
      "margin_pct": [
-      29.3,
-      28.9,
-      31.3
+      27.9,
+      34.2,
+      26.0
      ],
-     "source": "xbrl",
-     "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
-     "share_of_associates": -6.5,
+     "source": "filing_text",
+     "verified": false,
+     "check_note": "Differs from screener.in on revenue (6,142 vs 16,199), ebitda (1,715 vs 4,744), pbt (1,203 vs 3,159), pat (871 vs 1,995).",
+     "share_of_associates": null,
      "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1750394_30102026073426_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1706221_31072026062408_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1566095_05112025070548_WEB.xml"
+      "https://nsearchives.nseindia.com/corporate/SUNSEC_30102026141321_BMOutcomeFinancialoct26signed.pdf"
      ]
     }
    ],
