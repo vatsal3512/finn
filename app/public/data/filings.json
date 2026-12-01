@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106875916",
+   "symbol": "PAYTM",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T19:05:40+05:30",
+   "exchange_label": "General Updates",
+   "headline": "One 97 Communications Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Resilient to further reduce stake (held under OCD agreement with Antfin) through Block Market Trade; economic value to be retained by Antfin; Founder's direct shareholding remains unchanged",
+   "category": "insider_trading",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PAYTM",
+   "insight": {
+    "title": "Resilient proposes to reduce its stake via block trade",
+    "summary": "Resilient Asset Management proposes to sell up to 1.98% shareholding in Paytm through a Block Market Trade.",
+    "why_it_matters": "The stake will be reduced from 7.20% to ₹5.22% under the OCD agreement with Antfin, while the founder's direct shareholding remains unchanged.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "insider_trading"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 104.0,
+   "group_id": "PAYTM:insider_trading:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106875836",
    "symbol": "DIXON",
    "exchange": "NSE",
