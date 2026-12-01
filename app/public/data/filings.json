@@ -1,6 +1,65 @@
 {
  "filings": [
   {
+   "id": "nse:106875589",
+   "symbol": "ETERNAL",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T16:26:17+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Eternal Limited has filed with exchange ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "esg",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01122026162153_ESGRatingdisclosureNSEsigned.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ETERNAL",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "ETERNAL:unclassified:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106875584",
+   "symbol": "RELIANCE",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T16:23:50+05:30",
+   "exchange_label": "Action(s) taken or orders passed",
+   "headline": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
+   "category": "litigation",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "litigation",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=RELIANCE",
+   "insight": {
+    "title": "GST penalty order issued",
+    "summary": "The company received a GST penalty of Rs. 1.40 crore for alleged incorrect input tax credit.",
+    "why_it_matters": "Penalty is negligible versus annual revenue of ₹1,199,033 crore.",
+    "sentiment": "neutral",
+    "amount_inr_crore": 1.4,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "litigation"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 48.0,
+   "group_id": "RELIANCE:litigation:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106875535",
    "symbol": "SUNPHARMA",
    "exchange": "NSE",
