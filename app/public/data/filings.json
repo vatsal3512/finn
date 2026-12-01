@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106875319",
+   "symbol": "MARUTI",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T12:43:18+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: November 2026",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "monthly_update",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026124211_STxIntimation_Prod_Nov2026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=MARUTI",
+   "insight": {
+    "title": "November 2026 Production Volume Update",
+    "summary": "Total production volume for November 2026 was 205,826 vehicles compared to 211,555 vehicles in November 2025.",
+    "why_it_matters": "Total production declined despite fewer working days of 20 to 21 days compared to 25 days in November 2025.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "MARUTI:press_release:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106875251",
    "symbol": "MARUTI",
    "exchange": "NSE",
