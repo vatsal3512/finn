@@ -1,6 +1,66 @@
 {
  "filings": [
   {
+   "id": "nse:106875251",
+   "symbol": "MARUTI",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T12:29:19+05:30",
+   "exchange_label": "Press Release",
+   "headline": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Maruti Suzuki sales in November 2026\".",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026122054_STxIntimation_Sales_Nov2026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=MARUTI",
+   "insight": {
+    "title": "Ales in November 2026",
+    "summary": "Maruti Suzuki sold a total of 235,478 units in November 2026, comprising domestic and export sales.",
+    "why_it_matters": "Provides monthly volume trends across passenger cars, utility vehicles, vans, light commercial vehicles, and exports.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "results",
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 60.0,
+   "group_id": "MARUTI:results:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106875241",
+   "symbol": "INDUSINDBK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T12:24:12+05:30",
+   "exchange_label": "General Updates",
+   "headline": "IndusInd Bank Limited has informed the Exchange about ESG Rating by NSE Sustainability Ratings and Analytics Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "esg",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK1_01122026122237_SEESGRatings01122026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDUSINDBK",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "INDUSINDBK:unclassified:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106874756",
    "symbol": "RELIANCE",
    "exchange": "NSE",
