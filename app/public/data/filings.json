@@ -34,7 +34,7 @@
    "exchange_label": "Action(s) taken or orders passed",
    "headline": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
    "category": "litigation",
-   "tier": "glance",
+   "tier": "routine",
    "classified_by": "ai",
    "rule": "litigation",
    "needs_ai": false,
@@ -42,19 +42,19 @@
    "attachment_url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=RELIANCE",
    "insight": {
-    "title": "GST penalty order issued",
-    "summary": "The company received a GST penalty of Rs. 1.40 crore for alleged incorrect input tax credit.",
-    "why_it_matters": "Penalty is negligible versus annual revenue of ₹1,199,033 crore.",
-    "sentiment": "neutral",
+    "title": "Tax Authority Imposes Penalty of Rs. 1.40 Crore",
+    "summary": "Reliance Industries has received an order levying a penalty of Rs. 1.40 crore due to alleged incorrect input tax credit availment.",
+    "why_it_matters": "The penalty of Rs. 1.40 crore is immaterial compared to annual revenue of about ₹1,199,033 crore and has no operational impact.",
+    "sentiment": "negative",
     "amount_inr_crore": 1.4,
-    "model": "openai/gpt-oss-120b"
+    "model": "gemini-3.6-flash"
    },
    "events": [
     "litigation"
    ],
    "cards": [],
    "price_reaction": null,
-   "score": 48.0,
+   "score": 13.0,
    "group_id": "RELIANCE:litigation:2026-12-01",
    "group_lead": true,
    "duplicate_of": null
@@ -67,7 +67,7 @@
    "exchange_label": "Resignation of Director/KMP/SMP",
    "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
    "category": "management_change",
-   "tier": "must_see",
+   "tier": "glance",
    "classified_by": "ai",
    "rule": "independent_director",
    "needs_ai": false,
@@ -75,19 +75,19 @@
    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
    "insight": {
-    "title": "CEO of API Business Resigns",
-    "summary": "Mr. S. Damodharan, CEO of API Business and Head of R&D Gx, ceased employment on 30 November 2026.",
-    "why_it_matters": "The departure of the API Business head may affect product development and revenue, a material change for a company with ₹61,632 crore revenue.",
+    "title": "Cessation of CEO - API Business & Head - R&D Gx",
+    "summary": "Mr. S. Damodharan, CEO – API Business & Head – R&D Gx, ceased to be with the company as of November 30, 2026.",
+    "why_it_matters": "Marks a senior management departure from the company's API business and generic R&D unit.",
     "sentiment": "neutral",
     "amount_inr_crore": null,
-    "model": "openai/gpt-oss-120b"
+    "model": "gemini-3.6-flash"
    },
    "events": [
     "management_change"
    ],
    "cards": [],
    "price_reaction": null,
-   "score": 118.0,
+   "score": 58.0,
    "group_id": "SUNPHARMA:management_change:2026-12-01",
    "group_lead": false,
    "duplicate_of": "nse:106875511"
@@ -100,7 +100,7 @@
    "exchange_label": "Change in Management",
    "headline": "Resignation of Senior Management Personnel",
    "category": "management_change",
-   "tier": "must_see",
+   "tier": "glance",
    "classified_by": "ai",
    "rule": "independent_director",
    "needs_ai": false,
@@ -108,12 +108,12 @@
    "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
    "insight": {
-    "title": "CEO of API Business Resigns",
-    "summary": "Mr. S. Damodharan, CEO of API Business and Head of R&D Gx, ceased employment on 30 November 2026.",
-    "why_it_matters": "The departure of the API Business head may affect product development and revenue, a material change for a company with ₹61,632 crore revenue.",
+    "title": "Cessation of CEO - API Business & Head - R&D Gx",
+    "summary": "Mr. S. Damodharan, CEO – API Business & Head – R&D Gx, ceased to be with the company as of November 30, 2026.",
+    "why_it_matters": "Marks a senior management departure from the company's API business and generic R&D unit.",
     "sentiment": "neutral",
     "amount_inr_crore": null,
-    "model": "openai/gpt-oss-120b"
+    "model": "gemini-3.6-flash"
    },
    "events": [
     "management_change"
@@ -137,7 +137,7 @@
     }
    ],
    "price_reaction": null,
-   "score": 118.0,
+   "score": 58.0,
    "group_id": "SUNPHARMA:management_change:2026-12-01",
    "group_lead": true,
    "duplicate_of": null
