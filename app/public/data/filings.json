@@ -1,6 +1,56 @@
 {
  "filings": [
   {
+   "id": "nse:106875944",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T19:25:43+05:30",
+   "exchange_label": "Change in Director(s)",
+   "headline": "Adani Enterprises Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "category": "management_change",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "management",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_01122026192538_AELIntimation01122026VijaylaxmiJoshi.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": {
+    "title": "Cessation of Independent Director Vijaylaxmi Joshi",
+    "summary": "Mrs. Vijaylaxmi Joshi ceased to be an Independent Director of the company on December 1, 2026, upon completion of her second term.",
+    "why_it_matters": "Her departure is due to the routine completion of her tenure as an Independent Director.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Vijaylaxmi Joshi",
+       "role": "Independent Director",
+       "change": "cessation",
+       "effective_date": "2026-12-01",
+       "reason": "Completion of tenure as an Independent Director.",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 46.0,
+   "group_id": "ADANIENT:management_change:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106875916",
    "symbol": "PAYTM",
    "exchange": "NSE",
