@@ -1,6 +1,89 @@
 {
  "filings": [
   {
+   "id": "nse:106875535",
+   "symbol": "SUNPHARMA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T15:59:26+05:30",
+   "exchange_label": "Resignation of Director/KMP/SMP",
+   "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "category": "management_change",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "independent_director",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
+   "insight": {
+    "title": "CEO of API Business Resigns",
+    "summary": "Mr. S. Damodharan, CEO of API Business and Head of R&D Gx, ceased employment on 30 November 2026.",
+    "why_it_matters": "The departure of the API Business head may affect product development and revenue, a material change for a company with ₹61,632 crore revenue.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 118.0,
+   "group_id": "SUNPHARMA:management_change:2026-12-01",
+   "group_lead": false,
+   "duplicate_of": "nse:106875511"
+  },
+  {
+   "id": "nse:106875511",
+   "symbol": "SUNPHARMA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-01T15:46:45+05:30",
+   "exchange_label": "Change in Management",
+   "headline": "Resignation of Senior Management Personnel",
+   "category": "management_change",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "independent_director",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
+   "insight": {
+    "title": "CEO of API Business Resigns",
+    "summary": "Mr. S. Damodharan, CEO of API Business and Head of R&D Gx, ceased employment on 30 November 2026.",
+    "why_it_matters": "The departure of the API Business head may affect product development and revenue, a material change for a company with ₹61,632 crore revenue.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Mr. S. Damodharan",
+       "role": "CEO – API Business & Head – R&D Gx",
+       "change": "cessation",
+       "effective_date": "2026-11-30",
+       "reason": "Resignation due to personal reasons",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 118.0,
+   "group_id": "SUNPHARMA:management_change:2026-12-01",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106875396",
    "symbol": "PERSISTENT",
    "exchange": "NSE",
@@ -27,7 +110,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": -2.352,
+    "vol_ratio": 0.688
+   },
    "score": 40.0,
    "group_id": "PERSISTENT:press_release:2026-12-01",
    "group_lead": true,
@@ -60,7 +147,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": -2.017,
+    "vol_ratio": 0.858
+   },
    "score": 40.0,
    "group_id": "MARUTI:press_release:2026-12-01",
    "group_lead": true,
@@ -94,7 +185,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": -2.017,
+    "vol_ratio": 0.858
+   },
    "score": 60.0,
    "group_id": "MARUTI:results:2026-12-01",
    "group_lead": true,
@@ -120,7 +215,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": 1.163,
+    "vol_ratio": 0.535
+   },
    "score": 0.0,
    "group_id": "INDUSINDBK:unclassified:2026-12-01",
    "group_lead": true,
@@ -153,7 +252,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": -1.034,
+    "vol_ratio": 0.978
+   },
    "score": 0.0,
    "group_id": "RELIANCE:unclassified:2026-11-30",
    "group_lead": true,
@@ -214,7 +317,11 @@
      ]
     }
    ],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": -0.715,
+    "vol_ratio": 0.815
+   },
    "score": 118.0,
    "group_id": "HDFCBANK:management_change:2026-11-30",
    "group_lead": true,
@@ -240,7 +347,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": -2.148,
+    "vol_ratio": 0.902
+   },
    "score": 0.0,
    "group_id": "ETERNAL:results:2026-11-30",
    "group_lead": true,
@@ -292,7 +403,11 @@
      ]
     }
    ],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": -0.8,
+    "vol_ratio": 1.888
+   },
    "score": 46.0,
    "group_id": "ADANIENT:management_change:2026-11-30",
    "group_lead": true,
@@ -342,7 +457,11 @@
      ]
     }
    ],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-01",
+    "ret_pct": 1.163,
+    "vol_ratio": 0.535
+   },
    "score": 46.0,
    "group_id": "INDUSINDBK:management_change:2026-11-30",
    "group_lead": true,
