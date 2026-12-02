@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106876839",
+   "symbol": "SUNPHARMA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T17:17:39+05:30",
+   "exchange_label": "Copy of Newspaper Publication",
+   "headline": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "newspaper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_02122026171444_SEIntimation_IEPF.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "SUNPHARMA:unclassified:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106876794",
    "symbol": "PERSISTENT",
    "exchange": "NSE",
