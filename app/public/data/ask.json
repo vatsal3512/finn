@@ -26,6 +26,32 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-01T15:39:00+00:00"
   },
+  "nse:106876546": {
+   "symbol": "EMUDHRA",
+   "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
+   "addressed": true,
+   "answer": "Management guided at the start of FY27 for total revenue of about INR 825 crore and PAT of about INR 137 crore, representing 25% PAT growth. Due to an October TLS certificate security incident, on the Q2 FY27 call in November 2026, management revised this guidance to approximately INR 800 crore in revenue and INR 125 crore in PAT.",
+   "evidence": [
+    {
+     "quote": "At the start of the year, we guided a revenue of about INR 825 crores and PAT of about INR 137 crores, about 25% PAT growth",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 6,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c7ec4246-c8d2-496e-860f-8f19bc37958d.pdf"
+    },
+    {
+     "quote": "We now expect our revenue to be about INR 800 crore and PAT of around INR 125 crore",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 6,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c7ec4246-c8d2-496e-860f-8f19bc37958d.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "asked_at": "2026-12-02T10:56:34+00:00"
+  },
   "nse:106867910": {
    "symbol": "INDUSINDBK",
    "question": "What has management said on recent calls about leadership, succession or this role?",
@@ -295,38 +321,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-30T00:22:12+00:00"
-  },
-  "nse:106857049": {
-   "symbol": "HDFCBANK",
-   "question": "What has management said on recent calls about leadership, succession or this role?",
-   "addressed": true,
-   "answer": "In July 2026 (Q1 FY27), management stated the board was addressing adding Whole-Time Directors and processing the MD reappointment. In October 2026 (Q2 FY27), Sashidhar Jagdishan announced the end of his MD and CEO tenure, introducing Anup Bagchi as the incoming MD and CEO. Management also announced Deputy MD Kaizad Bharucha's early retirement by end of December 2026.",
-   "evidence": [
-    {
-     "quote": "As regards the second question that you asked about, enhancing the number of the Whole-Time Directors on the Board. Yes, there are several milestones which the Board is seized of, including, with the appointment of the new Chairman, from a new part-time Chairman",
-     "source": "Q1 FY27 call, Jul 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=509cc499-6cb1-4d9f-8de9-9c7de6c70eef.pdf"
-    },
-    {
-     "quote": "I'll also leave behind in the hands of an able team spread across various levels in the organization throughout the country, led by a new and an able leader, and I welcome Anup at this juncture heartily to the institution as well",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
-    },
-    {
-     "quote": "Yes. So, as we were in the call, I think the world would have just got another notification to the exchanges that our dear colleague, Kaizad, has requested for an early retirement by end of December",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 17,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Jul 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-01T12:08:26+00:00"
   }
  }
 }

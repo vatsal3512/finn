@@ -5,18 +5,11 @@
    "name": "HDFC Bank",
    "sector": "Banking",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 868.0499877929688,
-   "ret_pct": -0.715,
-   "vol_ratio": 0.815,
+   "last_date": "2026-12-02",
+   "close": 858.1500244140625,
+   "ret_pct": -1.14,
+   "vol_ratio": 0.485,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 734.698486328125,
-     "ret_pct": 1.151,
-     "vol_ratio": 1.138,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 732.485107421875,
@@ -849,6 +842,13 @@
      "ret_pct": -0.715,
      "vol_ratio": 0.815,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 858.1500244140625,
+     "ret_pct": -1.14,
+     "vol_ratio": 0.485,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history"
@@ -858,18 +858,11 @@
    "name": "Reliance Industries",
    "sector": "Conglomerate",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 1369.0999755859375,
-   "ret_pct": -1.034,
-   "vol_ratio": 0.978,
+   "last_date": "2026-12-02",
+   "close": 1349.0999755859375,
+   "ret_pct": -1.461,
+   "vol_ratio": 0.756,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 1258.800048828125,
-     "ret_pct": -0.819,
-     "vol_ratio": 1.169,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 1263.0,
@@ -1702,6 +1695,13 @@
      "ret_pct": -1.034,
      "vol_ratio": 0.978,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1349.0999755859375,
+     "ret_pct": -1.461,
+     "vol_ratio": 0.756,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/RELIANCE.NS/history"
@@ -1711,18 +1711,11 @@
    "name": "Bharti Airtel",
    "sector": "Telecom",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 2097.39990234375,
-   "ret_pct": -2.278,
-   "vol_ratio": 0.858,
+   "last_date": "2026-12-02",
+   "close": 2050.0,
+   "ret_pct": -2.26,
+   "vol_ratio": 1.002,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 1753.1363525390625,
-     "ret_pct": -1.323,
-     "vol_ratio": 0.719,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 1760.4443359375,
@@ -2555,6 +2548,13 @@
      "ret_pct": -2.278,
      "vol_ratio": 0.858,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 2050.0,
+     "ret_pct": -2.26,
+     "vol_ratio": 1.002,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history"
@@ -2564,18 +2564,11 @@
    "name": "Maruti Suzuki",
    "sector": "Automobiles",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 13600.0,
-   "ret_pct": -2.017,
-   "vol_ratio": 0.858,
+   "last_date": "2026-12-02",
+   "close": 13640.0,
+   "ret_pct": 0.294,
+   "vol_ratio": 0.623,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 12943.0126953125,
-     "ret_pct": -0.358,
-     "vol_ratio": 0.533,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 12967.763671875,
@@ -3408,6 +3401,13 @@
      "ret_pct": -2.017,
      "vol_ratio": 0.858,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 13640.0,
+     "ret_pct": 0.294,
+     "vol_ratio": 0.623,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/MARUTI.NS/history"
@@ -3417,18 +3417,11 @@
    "name": "Asian Paints",
    "sector": "Paints",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 2586.39990234375,
-   "ret_pct": 1.583,
-   "vol_ratio": 0.519,
+   "last_date": "2026-12-02",
+   "close": 2573.800048828125,
+   "ret_pct": -0.487,
+   "vol_ratio": 1.236,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 2685.3974609375,
-     "ret_pct": 0.258,
-     "vol_ratio": 0.986,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 2661.462158203125,
@@ -4261,6 +4254,13 @@
      "ret_pct": 1.583,
      "vol_ratio": 0.519,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 2573.800048828125,
+     "ret_pct": -0.487,
+     "vol_ratio": 1.236,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/ASIANPAINT.NS/history"
@@ -4270,18 +4270,11 @@
    "name": "Sun Pharma",
    "sector": "Pharmaceuticals",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 1913.4000244140625,
-   "ret_pct": -2.873,
-   "vol_ratio": 0.889,
+   "last_date": "2026-12-02",
+   "close": 1895.5,
+   "ret_pct": -0.936,
+   "vol_ratio": 0.806,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 1781.73046875,
-     "ret_pct": 0.416,
-     "vol_ratio": 0.624,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 1789.510009765625,
@@ -5114,6 +5107,13 @@
      "ret_pct": -2.873,
      "vol_ratio": 0.889,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1895.5,
+     "ret_pct": -0.936,
+     "vol_ratio": 0.806,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/history"
@@ -5123,18 +5123,11 @@
    "name": "Eternal",
    "sector": "Internet",
    "size": "Large",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "close": 373.6000061035156,
-   "ret_pct": -2.148,
-   "vol_ratio": 0.902,
+   "ret_pct": 0.0,
+   "vol_ratio": 0.63,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 239.8000030517578,
-     "ret_pct": -2.381,
-     "vol_ratio": 0.826,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 235.1999969482422,
@@ -5967,6 +5960,13 @@
      "ret_pct": -2.148,
      "vol_ratio": 0.902,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 373.6000061035156,
+     "ret_pct": 0.0,
+     "vol_ratio": 0.63,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/ETERNAL.NS/history"
@@ -5976,18 +5976,11 @@
    "name": "Adani Enterprises",
    "sector": "Infrastructure",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 2618.0,
-   "ret_pct": -0.8,
-   "vol_ratio": 1.888,
+   "last_date": "2026-12-02",
+   "close": 2610.0,
+   "ret_pct": -0.306,
+   "vol_ratio": 0.895,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 2929.7900390625,
-     "ret_pct": -1.638,
-     "vol_ratio": 0.477,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 2907.5,
@@ -6820,6 +6813,13 @@
      "ret_pct": -0.8,
      "vol_ratio": 1.888,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 2610.0,
+     "ret_pct": -0.306,
+     "vol_ratio": 0.895,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/ADANIENT.NS/history"
@@ -6829,18 +6829,11 @@
    "name": "IndiGo",
    "sector": "Aviation",
    "size": "Large",
-   "last_date": "2026-12-01",
-   "close": 5644.0,
-   "ret_pct": -0.002,
-   "vol_ratio": 0.47,
+   "last_date": "2026-12-02",
+   "close": 5470.0,
+   "ret_pct": -3.083,
+   "vol_ratio": 0.805,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 4524.89990234375,
-     "ret_pct": -0.28,
-     "vol_ratio": 0.536,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 4502.39990234375,
@@ -7673,6 +7666,13 @@
      "ret_pct": -0.002,
      "vol_ratio": 0.47,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 5470.0,
+     "ret_pct": -3.083,
+     "vol_ratio": 0.805,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/INDIGO.NS/history"
@@ -7682,18 +7682,11 @@
    "name": "Polycab India",
    "sector": "Cables and wires",
    "size": "Mid",
-   "last_date": "2026-12-01",
-   "close": 7579.0,
-   "ret_pct": -0.158,
-   "vol_ratio": 0.837,
+   "last_date": "2026-12-02",
+   "close": 7545.0,
+   "ret_pct": -0.449,
+   "vol_ratio": 0.618,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 9478.5263671875,
-     "ret_pct": -0.957,
-     "vol_ratio": 1.319,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 9327.7412109375,
@@ -8526,6 +8519,13 @@
      "ret_pct": -0.158,
      "vol_ratio": 0.837,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 7545.0,
+     "ret_pct": -0.449,
+     "vol_ratio": 0.618,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/POLYCAB.NS/history"
@@ -8535,18 +8535,11 @@
    "name": "Dixon Technologies",
    "sector": "Electronics manufacturing",
    "size": "Mid",
-   "last_date": "2026-12-01",
-   "close": 13300.0,
-   "ret_pct": 1.924,
-   "vol_ratio": 0.691,
+   "last_date": "2026-12-02",
+   "close": 13187.0,
+   "ret_pct": -0.85,
+   "vol_ratio": 0.447,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 11478.1669921875,
-     "ret_pct": -1.068,
-     "vol_ratio": 1.013,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 11362.255859375,
@@ -9379,6 +9372,13 @@
      "ret_pct": 1.924,
      "vol_ratio": 0.691,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 13187.0,
+     "ret_pct": -0.85,
+     "vol_ratio": 0.447,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/DIXON.NS/history"
@@ -9388,18 +9388,11 @@
    "name": "Mazagon Dock",
    "sector": "Defence shipbuilding",
    "size": "Mid",
-   "last_date": "2026-12-01",
-   "close": 1939.699951171875,
-   "ret_pct": 0.503,
-   "vol_ratio": 1.179,
+   "last_date": "2026-12-02",
+   "close": 1907.0,
+   "ret_pct": -1.686,
+   "vol_ratio": 0.957,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 2356.529052734375,
-     "ret_pct": -2.78,
-     "vol_ratio": 0.77,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 2336.52294921875,
@@ -10232,6 +10225,13 @@
      "ret_pct": 0.503,
      "vol_ratio": 1.179,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1907.0,
+     "ret_pct": -1.686,
+     "vol_ratio": 0.957,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/MAZDOCK.NS/history"
@@ -10241,18 +10241,11 @@
    "name": "Paytm",
    "sector": "Fintech",
    "size": "Mid",
-   "last_date": "2026-12-01",
-   "close": 1816.0,
-   "ret_pct": -1.235,
-   "vol_ratio": 0.636,
+   "last_date": "2026-12-02",
+   "close": 1747.0,
+   "ret_pct": -3.8,
+   "vol_ratio": 1.415,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 1066.300048828125,
-     "ret_pct": -0.532,
-     "vol_ratio": 2.262,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 1023.0999755859375,
@@ -11085,6 +11078,13 @@
      "ret_pct": -1.235,
      "vol_ratio": 0.636,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1747.0,
+     "ret_pct": -3.8,
+     "vol_ratio": 1.415,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/PAYTM.NS/history"
@@ -11094,18 +11094,11 @@
    "name": "Persistent Systems",
    "sector": "IT services",
    "size": "Mid",
-   "last_date": "2026-12-01",
-   "close": 6290.0,
-   "ret_pct": -2.352,
-   "vol_ratio": 0.688,
+   "last_date": "2026-12-02",
+   "close": 6183.0,
+   "ret_pct": -1.701,
+   "vol_ratio": 0.585,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 4910.943359375,
-     "ret_pct": -1.794,
-     "vol_ratio": 0.407,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 4857.13037109375,
@@ -11938,6 +11931,13 @@
      "ret_pct": -2.352,
      "vol_ratio": 0.688,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 6183.0,
+     "ret_pct": -1.701,
+     "vol_ratio": 0.585,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/PERSISTENT.NS/history"
@@ -11947,18 +11947,11 @@
    "name": "IndusInd Bank",
    "sector": "Banking",
    "size": "Mid",
-   "last_date": "2026-12-01",
-   "close": 961.0499877929688,
-   "ret_pct": 1.163,
-   "vol_ratio": 0.535,
+   "last_date": "2026-12-02",
+   "close": 935.0,
+   "ret_pct": -2.711,
+   "vol_ratio": 0.497,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 882.5206298828125,
-     "ret_pct": -4.21,
-     "vol_ratio": 1.115,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 887.5125122070312,
@@ -12791,6 +12784,13 @@
      "ret_pct": 1.163,
      "vol_ratio": 0.535,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 935.0,
+     "ret_pct": -2.711,
+     "vol_ratio": 0.497,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/INDUSINDBK.NS/history"
@@ -12800,18 +12800,11 @@
    "name": "Ola Electric",
    "sector": "Electric vehicles",
    "size": "Small",
-   "last_date": "2026-12-01",
-   "close": 30.479999542236328,
-   "ret_pct": -4.151,
-   "vol_ratio": 1.014,
+   "last_date": "2026-12-02",
+   "close": 29.479999542236328,
+   "ret_pct": -3.281,
+   "vol_ratio": 1.041,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 47.31999969482422,
-     "ret_pct": -0.042,
-     "vol_ratio": 1.629,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 45.540000915527344,
@@ -13644,6 +13637,13 @@
      "ret_pct": -4.151,
      "vol_ratio": 1.014,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 29.479999542236328,
+     "ret_pct": -3.281,
+     "vol_ratio": 1.041,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/OLAELEC.NS/history"
@@ -13653,18 +13653,11 @@
    "name": "Nazara Technologies",
    "sector": "Gaming",
    "size": "Small",
-   "last_date": "2026-12-01",
-   "close": 386.6499938964844,
-   "ret_pct": -0.897,
-   "vol_ratio": 0.296,
+   "last_date": "2026-12-02",
+   "close": 388.1000061035156,
+   "ret_pct": 0.375,
+   "vol_ratio": 0.504,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 279.95001220703125,
-     "ret_pct": 0.503,
-     "vol_ratio": 0.471,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 281.54998779296875,
@@ -14497,6 +14490,13 @@
      "ret_pct": -0.897,
      "vol_ratio": 0.296,
      "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 388.1000061035156,
+     "ret_pct": 0.375,
+     "vol_ratio": 0.504,
+     "corp_action": null
     }
    ],
    "source_url": "https://finance.yahoo.com/quote/NAZARA.NS/history"
@@ -14506,18 +14506,11 @@
    "name": "eMudhra",
    "sector": "Digital security",
    "size": "Small",
-   "last_date": "2026-12-01",
-   "close": 356.1499938964844,
-   "ret_pct": 2.268,
-   "vol_ratio": 0.551,
+   "last_date": "2026-12-02",
+   "close": 372.25,
+   "ret_pct": 4.521,
+   "vol_ratio": 7.479,
    "series": [
-    {
-     "date": "2026-06-10",
-     "close": 468.12249755859375,
-     "ret_pct": -2.886,
-     "vol_ratio": 0.56,
-     "corp_action": null
-    },
     {
      "date": "2026-06-11",
      "close": 468.12249755859375,
@@ -15349,6 +15342,13 @@
      "close": 356.1499938964844,
      "ret_pct": 2.268,
      "vol_ratio": 0.551,
+     "corp_action": null
+    },
+    {
+     "date": "2026-12-02",
+     "close": 372.25,
+     "ret_pct": 4.521,
+     "vol_ratio": 7.479,
      "corp_action": null
     }
    ],

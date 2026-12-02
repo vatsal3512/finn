@@ -1,6 +1,166 @@
 {
  "filings": [
   {
+   "id": "nse:106876667",
+   "symbol": "POLYCAB",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T15:07:52+05:30",
+   "exchange_label": "Copy of Newspaper Publication",
+   "headline": "Polycab India Limited has informed the Exchange about Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "newspaper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_02122026150726_IntimationtoStockexchange.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=POLYCAB",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -0.449,
+    "vol_ratio": 0.618
+   },
+   "score": 0.0,
+   "group_id": "POLYCAB:unclassified:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106876622",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T13:28:31+05:30",
+   "exchange_label": "Updates",
+   "headline": "Adani Enterprises Limited has informed the Exchange regarding 'Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI Listing Regulations ) in relation to the public issue of non-convertible debentures'.",
+   "category": "fund_raise",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "debt_paper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_02122026132725_AELIntimation_for_Filing_of_Draft_Prospectus.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": null,
+   "events": [
+    "fund_raise"
+   ],
+   "cards": [],
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -0.306,
+    "vol_ratio": 0.895
+   },
+   "score": 10.0,
+   "group_id": "ADANIENT:fund_raise:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106876546",
+   "symbol": "EMUDHRA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T12:23:06+05:30",
+   "exchange_label": "Investor Presentation",
+   "headline": "eMudhra Limited has informed the Exchange about Investor Presentation",
+   "category": "results",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "investor_presentation",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/EMUDHRA2008_02122026122253_Binder1_4_1.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=EMUDHRA",
+   "insight": {
+    "title": "Investor Presentation Highlights Q2 FY27 Results",
+    "summary": "Q2 FY27 revenue rose 8.5% QoQ to ₹207 cr, profit after tax increased 4.6% QoQ to ₹33.5 cr, while EBITDA margin slipped to 24%.",
+    "why_it_matters": "EBITDA margin fell 2 points, indicating cost pressure despite 19.7% YoY revenue growth, which is notable versus ₹779 cr annual revenue.",
+    "sentiment": "mixed",
+    "amount_inr_crore": null,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "results"
+   ],
+   "cards": [
+    {
+     "type": "results",
+     "symbol": "EMUDHRA",
+     "period_end": "2026-09-30",
+     "period_label": "Q2 FY27",
+     "basis": "consolidated",
+     "kind": "standard",
+     "unit": "₹ crore",
+     "metrics": [
+      {
+       "key": "revenue",
+       "label": "Revenue",
+       "current": 207.0,
+       "previous_quarter": 190.7,
+       "year_ago": 172.9,
+       "qoq_pct": 8.5,
+       "yoy_pct": 19.7
+      },
+      {
+       "key": "ebitda",
+       "label": "EBITDA",
+       "current": 49.7,
+       "previous_quarter": 49.6,
+       "year_ago": 41.3,
+       "qoq_pct": 0.3,
+       "yoy_pct": 20.6
+      },
+      {
+       "key": "pbt",
+       "label": "Profit before tax",
+       "current": 39.0,
+       "previous_quarter": 38.2,
+       "year_ago": 33.0,
+       "qoq_pct": 2.1,
+       "yoy_pct": 18.1
+      },
+      {
+       "key": "pat",
+       "label": "Profit after tax",
+       "current": 33.5,
+       "previous_quarter": 32.0,
+       "year_ago": 26.4,
+       "qoq_pct": 4.6,
+       "yoy_pct": 26.6
+      }
+     ],
+     "margin_label": "EBITDA margin",
+     "margin_pct": [
+      24.0,
+      26.0,
+      23.9
+     ],
+     "source": "xbrl",
+     "verified": true,
+     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
+     "share_of_associates": 0.1,
+     "source_urls": [
+      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1753281_04112026103821_WEB.xml",
+      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1704286_29072026061404_WEB.xml",
+      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1743642_21102026105335_WEB.xml"
+     ]
+    }
+   ],
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": 4.521,
+    "vol_ratio": 7.479
+   },
+   "score": 130.0,
+   "group_id": "EMUDHRA:results:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106875944",
    "symbol": "ADANIENT",
    "exchange": "NSE",
@@ -44,7 +204,11 @@
      ]
     }
    ],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -0.306,
+    "vol_ratio": 0.895
+   },
    "score": 46.0,
    "group_id": "ADANIENT:management_change:2026-12-01",
    "group_lead": true,
@@ -77,7 +241,11 @@
     "insider_trading"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -3.8,
+    "vol_ratio": 1.415
+   },
    "score": 104.0,
    "group_id": "PAYTM:insider_trading:2026-12-01",
    "group_lead": true,
@@ -103,7 +271,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -0.85,
+    "vol_ratio": 0.447
+   },
    "score": 0.0,
    "group_id": "DIXON:results:2026-12-01",
    "group_lead": true,
@@ -129,7 +301,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": 0.0,
+    "vol_ratio": 0.63
+   },
    "score": 0.0,
    "group_id": "ETERNAL:unclassified:2026-12-01",
    "group_lead": true,
@@ -162,7 +338,11 @@
     "litigation"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -1.461,
+    "vol_ratio": 0.756
+   },
    "score": 13.0,
    "group_id": "RELIANCE:litigation:2026-12-01",
    "group_lead": true,
@@ -195,7 +375,11 @@
     "management_change"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -0.936,
+    "vol_ratio": 0.806
+   },
    "score": 58.0,
    "group_id": "SUNPHARMA:management_change:2026-12-01",
    "group_lead": false,
@@ -245,7 +429,11 @@
      ]
     }
    ],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-02",
+    "ret_pct": -0.936,
+    "vol_ratio": 0.806
+   },
    "score": 58.0,
    "group_id": "SUNPHARMA:management_change:2026-12-01",
    "group_lead": true,
