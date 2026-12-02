@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-02T14:24:20+00:00",
+ "generated_at": "2026-12-02T14:53:56+00:00",
  "latest_session": "2026-12-02",
  "filings_window_days": 30,
  "counts": {
@@ -9,8 +9,8 @@
   "events": 150,
   "duplicates": 7,
   "must_see": 15,
-  "glance": 37,
-  "routine": 98,
+  "glance": 38,
+  "routine": 97,
   "unsorted": 0
  },
  "alert_defaults": {
@@ -19,18 +19,18 @@
   "volume_baseline_sessions": 20
  },
  "ai": {
-  "calls": 492,
-  "input_tokens": 5566745,
-  "output_tokens": 404634,
+  "calls": 493,
+  "input_tokens": 5568172,
+  "output_tokens": 404839,
   "by_model": {
    "gemini-3.5-flash": 49,
    "gemini-3.5-flash-lite": 190,
-   "gemini-3.6-flash": 213,
+   "gemini-3.6-flash": 214,
    "gemini-3.8-flash": 9,
    "openai/gpt-oss-120b": 31
   },
   "by_key": {
-   "gemini-1": 169,
+   "gemini-1": 170,
    "gemini-10": 140,
    "gemini-11": 25,
    "gemini-12": 4,
