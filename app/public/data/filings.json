@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106876967",
+   "symbol": "INDIGO",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T18:17:16+05:30",
+   "exchange_label": "Action(s) taken or orders passed",
+   "headline": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+   "category": "litigation",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "litigation",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDIGO",
+   "insight": {
+    "title": "DGCA orders and penalties issued",
+    "summary": "The DGCA issued orders on alleged employee lapses, imposing a monetary penalty of INR 3.75 lakh, with no significant impact on the company.",
+    "why_it_matters": "Penalty is negligible compared with annual revenue of about ₹93,858 crore.",
+    "sentiment": "neutral",
+    "amount_inr_crore": 0.04,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "litigation"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 8.0,
+   "group_id": "INDIGO:litigation:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106876839",
    "symbol": "SUNPHARMA",
    "exchange": "NSE",
