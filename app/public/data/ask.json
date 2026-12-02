@@ -187,6 +187,32 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-30T18:30:00+00:00"
   },
+  "nse:106876995": {
+   "symbol": "PAYTM",
+   "question": "What has management said about this on its recent calls?",
+   "addressed": false,
+   "answer": "Management did not specifically discuss the allotment of 1,91,338 equity shares on its recent calls. However, in July 2026, Vijay Shekhar Sharma noted that employees received appraisals and ESOPs, which are fully accounted for. Additionally, Madhur Deora confirmed in October 2026 that EBITDA numbers are calculated after accounting for ESOP costs, with no add-backs.",
+   "evidence": [
+    {
+     "quote": "No, no, everyone got a good appraisal and everyone got ESOP, which is accounted for",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 10,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=98c94d54-c284-4e83-83b3-fc6e41943d16.pdf"
+    },
+    {
+     "quote": "And just to be clear, we do EBITDA; we don't do adjusted EBITDA, so there is no ESOP add-back; our EBITDA is after ESOP costs",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 22,
+     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-02T13:27:26+00:00"
+  },
   "nse:106868902": {
    "symbol": "ADANIENT",
    "question": "What has management said about raising money: how much, why, and what it is for?",
@@ -295,38 +321,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-30T00:22:12+00:00"
-  },
-  "nse:106857049": {
-   "symbol": "HDFCBANK",
-   "question": "What has management said on recent calls about leadership, succession or this role?",
-   "addressed": true,
-   "answer": "In July 2026 (Q1 FY27), management stated the board was addressing adding Whole-Time Directors and processing the MD reappointment. In October 2026 (Q2 FY27), Sashidhar Jagdishan announced the end of his MD and CEO tenure, introducing Anup Bagchi as the incoming MD and CEO. Management also announced Deputy MD Kaizad Bharucha's early retirement by end of December 2026.",
-   "evidence": [
-    {
-     "quote": "As regards the second question that you asked about, enhancing the number of the Whole-Time Directors on the Board. Yes, there are several milestones which the Board is seized of, including, with the appointment of the new Chairman, from a new part-time Chairman",
-     "source": "Q1 FY27 call, Jul 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=509cc499-6cb1-4d9f-8de9-9c7de6c70eef.pdf"
-    },
-    {
-     "quote": "I'll also leave behind in the hands of an able team spread across various levels in the organization throughout the country, led by a new and an able leader, and I welcome Anup at this juncture heartily to the institution as well",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
-    },
-    {
-     "quote": "Yes. So, as we were in the call, I think the world would have just got another notification to the exchanges that our dear colleague, Kaizad, has requested for an early retirement by end of December",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 17,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Jul 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-02T11:22:42+00:00"
   }
  }
 }

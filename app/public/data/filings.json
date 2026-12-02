@@ -1,6 +1,66 @@
 {
  "filings": [
   {
+   "id": "nse:106876995",
+   "symbol": "PAYTM",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T18:36:22+05:30",
+   "exchange_label": "General Updates",
+   "headline": "One 97 Communications Limited has informed the Exchange about the update on Block Market Trade by Resilient in Paytm shares; economic value of which will be retained by Antfin",
+   "category": "insider_trading",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PAYTM_02122026183608_SEDisclosureNRCESOPAllotmentandUpdateonBlockMarketTradesd.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PAYTM",
+   "insight": {
+    "title": "ESOP Allotment and Block Trade Update",
+    "summary": "The company approved the allotment of 1,91,338 equity shares to eligible employees under ESOP schemes.",
+    "why_it_matters": "The block trade and ESOP issuance involve significant changes in shareholder positioning for the company.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "fund_raise",
+    "insider_trading"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 110.0,
+   "group_id": "PAYTM:fund_raise:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106876988",
+   "symbol": "PAYTM",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T18:32:25+05:30",
+   "exchange_label": "Allotment of Securities",
+   "headline": "One 97 Communications Limited has informed the Exchange regarding Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Allotment of 1,91,338 equity shares pursuant to exercise of stock options under One 97 Employees Stock Option Schemes.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "esop_in_text",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PAYTM_02122026183207_SEDisclosureNRCESOPAllotmentandUpdateonBlockMarketTradesd.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PAYTM",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "PAYTM:unclassified:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106876967",
    "symbol": "INDIGO",
    "exchange": "NSE",
