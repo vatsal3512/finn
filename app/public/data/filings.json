@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106876794",
+   "symbol": "PERSISTENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-02T16:49:53+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Persistent Systems Limited has informed the Exchange about General Updates",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_02122026164935_PSLESGRatingissuedbyNSESustainabilityRatingsandAnalyticsLtdSd.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PERSISTENT",
+   "insight": {
+    "title": "Received voluntary ESG Rating of 81 as Leader",
+    "summary": "The company received a voluntary ESG Rating of 81 with a Leader category assigned by NSE Sustainability Ratings & Analytics Ltd.",
+    "why_it_matters": "This voluntary rating reflects the company's sustainability profile for FY 2025-26 as assessed by a SEBI-registered provider.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "PERSISTENT:press_release:2026-12-02",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106876667",
    "symbol": "POLYCAB",
    "exchange": "NSE",
@@ -67,8 +100,8 @@
    "filed_at": "2026-12-02T12:23:06+05:30",
    "exchange_label": "Investor Presentation",
    "headline": "eMudhra Limited has informed the Exchange about Investor Presentation",
-   "category": "results",
-   "tier": "must_see",
+   "category": "investor_meetings",
+   "tier": "glance",
    "classified_by": "ai",
    "rule": "investor_presentation",
    "needs_ai": false,
@@ -76,87 +109,25 @@
    "attachment_url": "https://nsearchives.nseindia.in/corporate/EMUDHRA2008_02122026122253_Binder1_4_1.pdf",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=EMUDHRA",
    "insight": {
-    "title": "Investor Presentation Highlights Q2 FY27 Results",
-    "summary": "Q2 FY27 revenue rose 8.5% QoQ to ₹207 cr, profit after tax increased 4.6% QoQ to ₹33.5 cr, while EBITDA margin slipped to 24%.",
-    "why_it_matters": "EBITDA margin fell 2 points, indicating cost pressure despite 19.7% YoY revenue growth, which is notable versus ₹779 cr annual revenue.",
-    "sentiment": "mixed",
+    "title": "Investor presentation for Investor and Analyst Day 2026",
+    "summary": "eMudhra shared its investor presentation for Investor and Analyst Day 2026, detailing its evolution into a global identity infrastructure provider.",
+    "why_it_matters": "The company stopped selling publicly trusted TLS certificates following proposed CA/Browser Forum changes, though this impacts less than 1% of revenue.",
+    "sentiment": "neutral",
     "amount_inr_crore": null,
-    "model": "openai/gpt-oss-120b"
+    "model": "gemini-3.6-flash"
    },
    "events": [
-    "results"
+    "investor_meetings",
+    "press_release"
    ],
-   "cards": [
-    {
-     "type": "results",
-     "symbol": "EMUDHRA",
-     "period_end": "2026-09-30",
-     "period_label": "Q2 FY27",
-     "basis": "consolidated",
-     "kind": "standard",
-     "unit": "₹ crore",
-     "metrics": [
-      {
-       "key": "revenue",
-       "label": "Revenue",
-       "current": 207.0,
-       "previous_quarter": 190.7,
-       "year_ago": 172.9,
-       "qoq_pct": 8.5,
-       "yoy_pct": 19.7
-      },
-      {
-       "key": "ebitda",
-       "label": "EBITDA",
-       "current": 49.7,
-       "previous_quarter": 49.6,
-       "year_ago": 41.3,
-       "qoq_pct": 0.3,
-       "yoy_pct": 20.6
-      },
-      {
-       "key": "pbt",
-       "label": "Profit before tax",
-       "current": 39.0,
-       "previous_quarter": 38.2,
-       "year_ago": 33.0,
-       "qoq_pct": 2.1,
-       "yoy_pct": 18.1
-      },
-      {
-       "key": "pat",
-       "label": "Profit after tax",
-       "current": 33.5,
-       "previous_quarter": 32.0,
-       "year_ago": 26.4,
-       "qoq_pct": 4.6,
-       "yoy_pct": 26.6
-      }
-     ],
-     "margin_label": "EBITDA margin",
-     "margin_pct": [
-      24.0,
-      26.0,
-      23.9
-     ],
-     "source": "xbrl",
-     "verified": true,
-     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
-     "share_of_associates": 0.1,
-     "source_urls": [
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1753281_04112026103821_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1704286_29072026061404_WEB.xml",
-      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1743642_21102026105335_WEB.xml"
-     ]
-    }
-   ],
+   "cards": [],
    "price_reaction": {
     "session": "2026-12-02",
     "ret_pct": 4.521,
     "vol_ratio": 7.479
    },
-   "score": 130.0,
-   "group_id": "EMUDHRA:results:2026-12-02",
+   "score": 50.0,
+   "group_id": "EMUDHRA:investor_meetings:2026-12-02",
    "group_lead": true,
    "duplicate_of": null
   },
