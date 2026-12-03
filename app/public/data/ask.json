@@ -4,8 +4,14 @@
    "symbol": "EMUDHRA",
    "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
    "addressed": true,
-   "answer": "Management previously guided FY27 revenue of ~₹825 crore and PAT of ~₹137 crore. Following an October 2026 TLS certificate incident, they revised guidance in November 2026 to ~₹800 crore revenue and ~₹125 crore PAT. Management targets EBITDA margins around 25%. Q2 FY27 results (Revenue ₹207 crore, EBITDA margin 24.0%) align with these lowered expectations.",
+   "answer": "In August 2026 (Q1 FY27), management guided full-year organic growth of 18% and PAT growth of 25% (revenue ~₹825 crore, PAT ~₹137 crore). Following an October TLS security incident, management cut FY27 guidance in November 2026 to ~₹800 crore revenue and ~₹125 crore PAT. Q2 FY27 actuals met expectations with ₹207.0 crore revenue (+19.7% YoY).",
    "evidence": [
+    {
+     "quote": "Finally, from an outlook perspective, our guidance remains unchanged from what we shared in the previous quarter, that is to achieve an organic growth of 18% and work towards achieving a PAT growth of 25%",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cddde7ee-58dc-48af-85df-aa9cf71c76d9.pdf"
+    },
     {
      "quote": "At the start of the year, we guided a revenue of about INR 825 crores and PAT of about INR 137 crores, about 25% PAT growth. We now expect our revenue to be about INR 800 crore and PAT of around INR 125 crore",
      "source": "Q2 FY27 call, Nov 2026",
@@ -13,9 +19,9 @@
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c7ec4246-c8d2-496e-860f-8f19bc37958d.pdf"
     },
     {
-     "quote": "EBITDA margins are around the 25%. That we will try and maintain because, obviously, our focus is more on the solutions business, which is anyway slightly high gross margins",
+     "quote": "In the second quarter, total income was INR 209 crore, up nearly 20% over last year. The EBITDA was INR 51.3 crore at a margin of 24.5%; and profit after tax was INR 33.4 crore, up 26% on YoY basis",
      "source": "Q2 FY27 call, Nov 2026",
-     "page": 8,
+     "page": 4,
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c7ec4246-c8d2-496e-860f-8f19bc37958d.pdf"
     }
    ],
@@ -24,7 +30,7 @@
     "Q1 FY27 call, Aug 2026"
    ],
    "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-01T15:39:00+00:00"
+   "asked_at": "2026-12-03T11:32:51+00:00"
   },
   "nse:106867910": {
    "symbol": "INDUSINDBK",
@@ -62,14 +68,8 @@
    "symbol": "OLAELEC",
    "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
    "addressed": true,
-   "answer": "In August 2026 (Q1 FY27), management expected gross margins around 30-32% and volumes/revenue to be steady to slightly growing. Results partially matched: gross margin held stable at around 30% (29.6%-30%), but revenue fell sequentially to ₹420.0 crore from ₹455 crore in Q1 due to charger delivery delays pushing 4,000–5,000 unit bookings into Q3.",
+   "answer": "In August 2026 (Q1 FY27 call), management aimed to keep volumes and gross margins steady to slightly growing (targeting 30–32%), while improving operating expenses. Actual Q2 FY27 revenue dropped to ₹421.0 crore (down 39.0% YoY and sequentially from ₹455 crore), but gross margins held stable at around 30% (29.6%), aligning with their margin target.",
    "evidence": [
-    {
-     "quote": "Our gross-margin target is around 30-32%, which is where we want it to be, and opex continues to improve structurally",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 6,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
-    },
     {
      "quote": "While doing this, we intend to keep gross margins steady to slightly growing and volumes also steady to slightly growing",
      "source": "Q1 FY27 call, Aug 2026",
@@ -77,7 +77,13 @@
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
     },
     {
-     "quote": "Gross profit was ₹126 crores, or around 30%, compared with ₹139 crores, or around 30.5%",
+     "quote": "Our gross-margin target is around 30-32%, which is where we want it to be, and opex continues to improve structurally",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 6,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
+    },
+    {
+     "quote": "Gross profit was ₹126 crores, or around 30%, compared with ₹139 crores, or around 30.5%. Margins therefore held stable despite higher commodity costs",
      "source": "Q2 FY27 call, Nov 2026",
      "page": 3,
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
@@ -88,7 +94,7 @@
     "Q1 FY27 call, Aug 2026"
    ],
    "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-01T15:39:01+00:00"
+   "asked_at": "2026-12-03T11:32:51+00:00"
   },
   "nse:106854012": {
    "symbol": "MARUTI",
@@ -106,28 +112,28 @@
   "nse:106847388": {
    "symbol": "BHARTIARTL",
    "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
-   "addressed": false,
-   "answer": "Management did not provide quantitative consolidated revenue or margin guidance for Q2 FY27 in the Q1 FY27 call. Instead, they discussed segment-level trends, highlighting sustained momentum in Africa, continuing digital business growth in B2B alongside wholesale margin pressure, and general expectations of organic ARPU expansion driving operating leverage.",
+   "addressed": true,
+   "answer": "Management did not provide specific numeric revenue or margin targets for Q2 FY27 in the preceding Q1 FY27 call (August 2026). On the Q2 FY27 call (November 2026), management reported consolidated revenue of about Rs 60,900 crore (matching the filing's Rs 60,878 crore) and an EBITDAaL margin of 51.7%, noting strong, consistent performance.",
    "evidence": [
     {
-     "quote": "I think, longer term, as the portfolio retools, we think the margins will be in this ballpark, maybe sort of trend slightly downwards as we see the step up in the digital portfolio, but the real metric for us that we should be looking at is faster revenue growth because ultimately this market, as we have repeatedly stressed, is very large and all of it depends on our ability to execute",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 7,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ca87613b-39c3-4571-8ea9-8f77df1b6428.pdf"
+     "quote": "Consolidated revenue came in at about Rs.60,900 Crores, growing 4% sequentially",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 3,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ff3e14f-7e97-4074-89c7-049408721c5e.pdf"
     },
     {
-     "quote": "On return on capital, I think I would just simply say that, look, our focus right now is, if we can continue to grow the business, extract operating leverage, then those are outcomes that come out and we do not set those as targets because there are different ways of actually meeting that, including making short term decisions on reducing capex and that is something that we do not do as a business",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 11,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ca87613b-39c3-4571-8ea9-8f77df1b6428.pdf"
+     "quote": "We delivered another quarter of strong and consistent performance across India and Africa",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 3,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ff3e14f-7e97-4074-89c7-049408721c5e.pdf"
     }
    ],
    "calls": [
     "Q2 FY27 call, Nov 2026",
     "Q1 FY27 call, Aug 2026"
    ],
-   "model": "gemini-3.8-flash",
-   "asked_at": "2026-12-01T15:39:02+00:00"
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-03T11:32:52+00:00"
   },
   "nse:106874671": {
    "symbol": "HDFCBANK",
