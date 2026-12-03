@@ -8,7 +8,7 @@
    "exchange_label": "Action(s) taken or orders passed",
    "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
    "category": "litigation",
-   "tier": "glance",
+   "tier": "routine",
    "classified_by": "ai",
    "rule": "litigation",
    "needs_ai": false,
@@ -16,19 +16,19 @@
    "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=BHARTIARTL",
    "insight": {
-    "title": "Penalty Notice from DoT",
-    "summary": "A penalty of Rs. 1,01,000 was imposed by the Department of Telecommunications.",
-    "why_it_matters": "The fine is trivial compared with the company's ₹228,782 crore revenue.",
-    "sentiment": "neutral",
-    "amount_inr_crore": 0.01,
-    "model": "openai/gpt-oss-120b"
+    "title": "DoT Imposes Penalty of Rs. 1,01,000",
+    "summary": "The Department of Telecommunications, Uttar Pradesh (East) LSA issued a notice imposing a penalty of Rs. 1,01,000 on Bharti Airtel Limited.",
+    "why_it_matters": "The penalty amount of Rs. 1,01,000 is negligible compared to the company's annual revenue of about ⁹228,782 crore.",
+    "sentiment": "negative",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
    },
    "events": [
     "litigation"
    ],
    "cards": [],
    "price_reaction": null,
-   "score": 48.0,
+   "score": 13.0,
    "group_id": "BHARTIARTL:litigation:2026-12-03",
    "group_lead": true,
    "duplicate_of": null
