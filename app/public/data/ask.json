@@ -58,32 +58,6 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-26T15:20:34+00:00"
   },
-  "nse:106839459": {
-   "symbol": "SUNPHARMA",
-   "question": "What has management said about this on its recent calls?",
-   "addressed": true,
-   "answer": "In the Nov 2026 Q2 FY27 call, management stated it voluntarily recalled 11 ophthalmology products and voluntarily initiated a temporary cessation of manufacturing activities, keeping Indian regulators informed. Management took remedial actions regarding product quality and patient safety to resolve the issue shortly, while declining to comment on specific media reports.",
-   "evidence": [
-    {
-     "quote": "No, Vishal, I can't comment on what media has reported. But what I can say is that there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities, and we have kept the Indian regulator informed about it",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 14,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
-    },
-    {
-     "quote": "I think what is most important for us is the product quality and patient safety. And we have taken a remedial action so that we can put everything in place shortly",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 14,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-11-26T15:20:35+00:00"
-  },
   "nse:106856770": {
    "symbol": "OLAELEC",
    "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
@@ -290,37 +264,50 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-30T00:22:06+00:00"
   },
-  "nse:106840702": {
-   "symbol": "OLAELEC",
-   "question": "What has management said about raising money: how much, why, and what it is for?",
+  "nse:106857049": {
+   "symbol": "HDFCBANK",
+   "question": "What has management said on recent calls about leadership, succession or this role?",
    "addressed": true,
-   "answer": "In August 2026 (Q1 FY27), management completed a ₹780 crore QIP for financial flexibility for growth. In November 2026 (Q2 FY27), management highlighted completing a 60:40 partly paid rights issue alongside the QIP to strengthen liquidity and deleverage. Management stated that most cash raised was used to add capacity and pay down debt.",
+   "answer": "In July 2026 (Q1 FY27), management stated the board was addressing adding Whole-Time Directors and processing the MD reappointment. In October 2026 (Q2 FY27), Sashidhar Jagdishan announced the end of his MD and CEO tenure, introducing Anup Bagchi as the incoming MD and CEO. Management also announced Deputy MD Kaizad Bharucha's early retirement by end of December 2026.",
    "evidence": [
     {
-     "quote": "The balance sheet strengthened during the quarter through the successful completion of a ₹780 crore QIP, giving us greater financial flexibility as we pursue the next phase of our growth",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 4,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
+     "quote": "As regards the second question that you asked about, enhancing the number of the Whole-Time Directors on the Board. Yes, there are several milestones which the Board is seized of, including, with the appointment of the new Chairman, from a new part-time Chairman",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=509cc499-6cb1-4d9f-8de9-9c7de6c70eef.pdf"
     },
     {
-     "quote": "as you are aware, we completed our QIP in Q1 and our rights issue recently, which has strengthened our liquidity and deleveraged our financials",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 3,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
+     "quote": "I'll also leave behind in the hands of an able team spread across various levels in the organization throughout the country, led by a new and an able leader, and I welcome Anup at this juncture heartily to the institution as well",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
     },
     {
-     "quote": "Most of the cash we have raised has gone either into adding capacity or into paying down debt during this period",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 4,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
+     "quote": "Yes. So, as we were in the call, I think the world would have just got another notification to the exchanges that our dear colleague, Kaizad, has requested for an early retirement by end of December",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 17,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7e45614-ae12-4bb9-b92d-623b3a63f166.pdf"
     }
    ],
    "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Jul 2026"
    ],
    "model": "gemini-3.6-flash",
-   "asked_at": "2026-11-30T00:22:12+00:00"
+   "asked_at": "2026-12-03T00:28:40+00:00"
+  },
+  "nse:106875916": {
+   "symbol": "PAYTM",
+   "question": "What has management said about this on its recent calls?",
+   "addressed": false,
+   "answer": "Management did not discuss this on its last two calls.",
+   "evidence": [],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-03T00:30:03+00:00"
   }
  }
 }
