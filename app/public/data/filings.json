@@ -20,7 +20,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": -0.963,
+    "vol_ratio": 1.439
+   },
    "score": 0.0,
    "group_id": "INDUSINDBK:unclassified:2026-12-03",
    "group_lead": true,
@@ -53,7 +57,11 @@
     "litigation"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": 0.19,
+    "vol_ratio": 1.025
+   },
    "score": 13.0,
    "group_id": "BHARTIARTL:litigation:2026-12-03",
    "group_lead": true,
@@ -87,7 +95,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": 0.629,
+    "vol_ratio": 0.778
+   },
    "score": 40.0,
    "group_id": "ETERNAL:press_release:2026-12-02",
    "group_lead": true,
@@ -121,7 +133,11 @@
     "insider_trading"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": 0.859,
+    "vol_ratio": 0.543
+   },
    "score": 110.0,
    "group_id": "PAYTM:fund_raise:2026-12-02",
    "group_lead": true,
@@ -147,7 +163,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": 0.859,
+    "vol_ratio": 0.543
+   },
    "score": 0.0,
    "group_id": "PAYTM:unclassified:2026-12-02",
    "group_lead": true,
@@ -180,7 +200,11 @@
     "litigation"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": 0.53,
+    "vol_ratio": 0.431
+   },
    "score": 53.0,
    "group_id": "INDIGO:litigation:2026-12-02",
    "group_lead": true,
@@ -206,7 +230,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": 0.264,
+    "vol_ratio": 0.622
+   },
    "score": 0.0,
    "group_id": "SUNPHARMA:unclassified:2026-12-02",
    "group_lead": true,
@@ -239,7 +267,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-03",
+    "ret_pct": -0.566,
+    "vol_ratio": 0.393
+   },
    "score": 40.0,
    "group_id": "PERSISTENT:press_release:2026-12-02",
    "group_lead": true,
