@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106877658",
+   "symbol": "INDUSINDBK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-03T13:36:53+05:30",
+   "exchange_label": "Copy of Newspaper Publication",
+   "headline": "IndusInd Bank Limited has informed the Exchange about copy of Newspaper Publication for Special Window for Re-lodgement of Transfer Requests of Physical Shares of IndusInd Bank Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "newspaper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK1_03122026133626_SpecialWindowforTransferandDematmergedsigned.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDUSINDBK",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "INDUSINDBK:unclassified:2026-12-03",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106877565",
    "symbol": "BHARTIARTL",
    "exchange": "NSE",
