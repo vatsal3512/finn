@@ -1,16 +1,16 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-03T23:38:22+00:00",
+ "generated_at": "2026-12-04T00:08:51+00:00",
  "latest_session": "2026-12-03",
  "filings_window_days": 30,
  "counts": {
   "holdings": 18,
-  "filings": 172,
-  "events": 148,
+  "filings": 165,
+  "events": 141,
   "duplicates": 7,
   "must_see": 13,
   "glance": 37,
-  "routine": 98,
+  "routine": 91,
   "unsorted": 0
  },
  "alert_defaults": {
