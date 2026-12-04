@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106879256",
+   "symbol": "PERSISTENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-04T19:57:30+05:30",
+   "exchange_label": "Copy of Newspaper Publication",
+   "headline": "Persistent Systems Limited has informed the Exchange about Copy of Newspaper Publication",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "newspaper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04122026195716_PSLNewspaperPublicationIEPFsd.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PERSISTENT",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "PERSISTENT:unclassified:2026-12-04",
+   "group_lead": false,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106879170",
    "symbol": "ADANIENT",
    "exchange": "NSE",
