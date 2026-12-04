@@ -60,7 +60,7 @@
    "price_reaction": {
     "session": "2026-12-03",
     "ret_pct": 0.19,
-    "vol_ratio": 1.025
+    "vol_ratio": 1.027
    },
    "score": 13.0,
    "group_id": "BHARTIARTL:litigation:2026-12-03",
@@ -136,7 +136,7 @@
    "price_reaction": {
     "session": "2026-12-03",
     "ret_pct": 0.859,
-    "vol_ratio": 0.543
+    "vol_ratio": 0.544
    },
    "score": 110.0,
    "group_id": "PAYTM:fund_raise:2026-12-02",
@@ -166,7 +166,7 @@
    "price_reaction": {
     "session": "2026-12-03",
     "ret_pct": 0.859,
-    "vol_ratio": 0.543
+    "vol_ratio": 0.544
    },
    "score": 0.0,
    "group_id": "PAYTM:unclassified:2026-12-02",
