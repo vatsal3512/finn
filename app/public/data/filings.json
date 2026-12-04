@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106879170",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-04T18:43:34+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Intimation under the Securities and Exchange Board of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 as amended (''''SEBI Listing Regulations'''') in relation to the public issue of Non-Convertible Debentures",
+   "category": "fund_raise",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "debt_paper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_04122026184258_AEL.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": null,
+   "events": [
+    "fund_raise"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 10.0,
+   "group_id": "ADANIENT:fund_raise:2026-12-04",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106879087",
    "symbol": "DIXON",
    "exchange": "NSE",
