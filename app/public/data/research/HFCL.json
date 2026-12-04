@@ -3,7 +3,7 @@
  "symbol": "HFCL",
  "name": "HFCL",
  "basis": "consolidated",
- "generated_at": "2026-11-17T12:58:17+00:00",
+ "generated_at": "2026-12-04T17:49:23+00:00",
  "snapshot": {
   "about": "Manufacturer of optical fiber cables, telecom and defence equipment, and aerospace solutions.",
   "latest_quarter": "Q2 FY27",
@@ -13,7 +13,7 @@
   "net_profit_yoy": 447.2,
   "ebitda_margin": 25.0
  },
- "narrative": "Management delivered on its FY26 commitment of 20% revenue growth, reporting ₹4,949.27 crore. Revenue targets were raised further to 80% for FY27 following strong Q2 growth, but surging reported profitability sharply diverges from persistent negative free cash flows.",
+ "narrative": "Management delivered quarterly revenue of ₹2,542 crore, up 143.7% YoY, and profit of ₹394 crore in Q2 FY27, backing their raised FY27 growth guidance of 80% with an order book of ₹28,900 crore.",
  "promises": [
   {
    "id": "P2",
@@ -100,7 +100,12 @@
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "The project involves an estimated capital outlay of around ₹580 crore, which will be funded through a balanced mix of internal accruals, debt, and equity",
+    "source": "Q4 FY26 call, 30 Apr 2026",
+    "page": 4,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d0dd925-2be0-4b2f-9445-072ed9304615.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
@@ -154,10 +159,10 @@
    ],
    "actual": null,
    "actual_source": {
-    "quote": "At the beginning of the financial year, we had shared our aspiration of achieving approximately ₹500 crore of Revenue in Defence sector during FY27. Based on the current execution pipeline, customer engagements and order visibility, we remain firmly on track",
-    "source": "Q1 FY27 call, 22 Jul 2026",
-    "page": 6,
-    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bbc45887-fdfd-4470-8565-f5f5b09fee2d.pdf"
+    "quote": "Defence line of products, I think we should be something like INR400 crores to INR500 crores",
+    "source": "Q3 FY26 call, 3 Feb 2026",
+    "page": 18,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4b343f8f-c184-416f-902d-f13fa9638bad.pdf"
    },
    "verdict": "pending",
    "verdict_by": "model",
@@ -351,7 +356,12 @@
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "So revenue this year, as I said, maintain INR500 crores to INR600 crores",
+    "source": "Q2 FY27 call, 19 Oct 2026",
+    "page": 8,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=476f5fb2-41fb-4fb2-9460-a53d12da4eb9.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
@@ -371,7 +381,12 @@
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "total capex for FY26 would be roughly about the current FY27 could be roughly about INR600 crores, part of which has already been incurred",
+    "source": "Q4 FY26 call, 30 Apr 2026",
+    "page": 13,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d0dd925-2be0-4b2f-9445-072ed9304615.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
@@ -391,7 +406,12 @@
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "It is expected that data centre interconnect solutions will contribute about Rs.400 crore additional revenue in FY26-27 and about Rs.800 crore in FY27- 28",
+    "source": "Q4 FY26 call, 30 Apr 2026",
+    "page": 4,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d0dd925-2be0-4b2f-9445-072ed9304615.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
@@ -411,7 +431,12 @@
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "It is expected that data centre interconnect solutions will contribute about Rs.400 crore additional revenue in FY26-27 and about Rs.800 crore in FY27- 28",
+    "source": "Q4 FY26 call, 30 Apr 2026",
+    "page": 4,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d0dd925-2be0-4b2f-9445-072ed9304615.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
@@ -431,7 +456,12 @@
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "And next year, we have projected a revenue of INR2,000 crores, which was INR800 crores this year",
+    "source": "Q2 FY27 call, 19 Oct 2026",
+    "page": 10,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=476f5fb2-41fb-4fb2-9460-a53d12da4eb9.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
@@ -491,7 +521,12 @@
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "It is expected that data centre interconnect solutions will contribute about Rs.400 crore additional revenue in FY26-27 and about Rs.800 crore in FY27- 28",
+    "source": "Q4 FY26 call, 30 Apr 2026",
+    "page": 4,
+    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d0dd925-2be0-4b2f-9445-072ed9304615.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
@@ -625,25 +660,20 @@
     "url": "https://www.screener.in/company/HFCL/consolidated/"
    }
   ],
-  "read": "Profits fail to translate into cash. Over FY22–FY26, only 28% of reported profit became operating cash flow, with negative free cash flows in four years due to expanding inventory."
+  "read": "Profit conversion to cash is weak, with operating cash flow negative in FY24 and FY26, generating just 28% of reported profits over five years while inventory days expanded to 191."
  },
  "bull": [
   {
-   "point": "Order book expanded to an all-time high of ₹28,900 crore as of Q2 FY27, providing multi-year revenue visibility.",
-   "evidence": [
-    {
-     "quote": "Our order book stands at ₹28,900 crore, providing multi-year revenue visibility",
-     "source": "Q2 FY27 call, 19 Oct 2026",
-     "page": 4,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=476f5fb2-41fb-4fb2-9460-a53d12da4eb9.pdf"
-    }
-   ]
-  },
-  {
-   "point": "Q2 FY27 consolidated revenue surged 143.6% year-on-year to ₹2,541.79 crore, with net profit expanding to ₹394.22 crore.",
+   "point": "Revenue surged 143.6% YoY to ₹2,541.79 crore in Q2 FY27 while net profit grew 447.2% YoY to ₹394.22 crore.",
    "evidence": [
     {
      "quote": "Consolidated profit after tax in Q2 FY27 rose to ₹394.22 crore, as compared to ₹71.92 crore in Q2 FY26",
+     "source": "Q2 FY27 call, 19 Oct 2026",
+     "page": 3,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=476f5fb2-41fb-4fb2-9460-a53d12da4eb9.pdf"
+    },
+    {
+     "quote": "Consolidated profit after tax in Q2 FY27 rose to ₹394.22 crore, as compared to ₹71.92 crore in Q2 FY26, an increase of 448.14% year-on-year",
      "source": "Q2 FY27 call, 19 Oct 2026",
      "page": 3,
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=476f5fb2-41fb-4fb2-9460-a53d12da4eb9.pdf"
@@ -657,20 +687,31 @@
    ]
   },
   {
-   "point": "Export contribution to overall revenues increased sharply to 41.36% in FY26, up from 12.23% in FY25.",
+   "point": "Order book expanded to an all-time high of ₹28,900 crore in Q2 FY27, providing strong multi-year revenue visibility.",
    "evidence": [
     {
-     "quote": "Consequently, our export revenues have increased to 41.36% in FY26, compared to 12.23% in FY25, underscoring the growing contribution of global markets to our overall business",
-     "source": "Q4 FY26 call, 30 Apr 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d0dd925-2be0-4b2f-9445-072ed9304615.pdf"
+     "quote": "Our order book stands at ₹28,900 crore, providing multi-year revenue visibility",
+     "source": "Q2 FY27 call, 19 Oct 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=476f5fb2-41fb-4fb2-9460-a53d12da4eb9.pdf"
+    }
+   ]
+  },
+  {
+   "point": "EBITDA margin expanded to 25.89% in Q2 FY27, representing a 640 basis point year-on-year improvement.",
+   "evidence": [
+    {
+     "quote": "Equally significant, EBITDA margin expanded to 25.89%, improving by 640 basis points year-on-year and 264 basis points quarter-on-quarter",
+     "source": "Q2 FY27 call, 19 Oct 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=476f5fb2-41fb-4fb2-9460-a53d12da4eb9.pdf"
     }
    ]
   }
  ],
  "bear": [
   {
-   "point": "Free cash flow was negative in four of the last five years totaling −₹1,271 crore, as cash conversion remained weak.",
+   "point": "Free cash flow was negative in four out of five years totaling −₹1,271 crore, with operating cash flow negative in FY26.",
    "evidence": [
     {
      "quote": "Operating cash flow was negative in FY24, FY26 while reported profit was positive.",
@@ -687,24 +728,30 @@
    ]
   },
   {
-   "point": "Corporate guarantees reaching ₹571.02 crore have been issued for subsidiary financing, exposing the balance sheet to contingent obligations.",
+   "point": "Inventory holding period lengthened from 135 to 191 days between FY24 and FY26, absorbing operational cash flow.",
    "evidence": [
     {
-     "quote": "In addition, Corporate Guarantees to the extent of ₹571.02 crore have been given for the term loans and working capital facilities of HTL Limited as at March 31, 2026, pursuant to requisite approvals",
-     "source": "Annual report 2026",
-     "page": 111,
-     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/60894750-bb6f-4e13-8e70-876062e55b18.pdf"
-    }
-   ]
-  },
-  {
-   "point": "Inventory holding period elongated significantly from 135 days to 191 days between FY24 and FY26, locking up liquidity.",
-   "evidence": [
+     "quote": "Over FY22–FY26, only 28% of reported profit arrived as operating cash (₹413 of ₹1,484 crore).",
+     "source": "Computed from screener.in's cash-flow statement and ratios",
+     "page": null,
+     "url": "https://www.screener.in/company/HFCL/consolidated/"
+    },
     {
      "quote": "Inventory days rose from 135 to 191 between FY24 and FY26: cash is waiting longer in the business.",
      "source": "Computed from screener.in's cash-flow statement and ratios",
      "page": null,
      "url": "https://www.screener.in/company/HFCL/consolidated/"
+    }
+   ]
+  },
+  {
+   "point": "Corporate guarantees of ₹571.02 crore were extended to subsidiary HTL Limited alongside related-party transactions totaling ₹626.47 crore.",
+   "evidence": [
+    {
+     "quote": "Corporate Guarantees to the extent of ₹571.02 crore have been given for the term loans and working capital facilities of HTL Limited as at March 31, 2026",
+     "source": "Annual report 2026",
+     "page": 111,
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/60894750-bb6f-4e13-8e70-876062e55b18.pdf"
     }
    ]
   }
@@ -750,11 +797,12 @@
   "graded_by_code": 3,
   "graded_by_model": 0,
   "ai_calls": 5,
-  "cached_calls": 0,
+  "cached_calls": 4,
   "models": [
-   "gemini-3.5-flash"
+   "gemini-3.5-flash",
+   "gemini-3.6-flash"
   ],
-  "seconds": 458.7
+  "seconds": 81.8
  },
  "changes": [],
  "pending": null
