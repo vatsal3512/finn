@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106879676",
+   "symbol": "ASIANPAINT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-05T19:15:12+05:30",
+   "exchange_label": "Amalgamation/Merger",
+   "headline": "Asian Paints Limited has informed the Exchange about Amalgamation/Merger",
+   "category": "M&A",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "deal",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ASIANPAINT",
+   "insight": {
+    "title": "Subsidiary Amalgamation Scheme Becomes Effective",
+    "summary": "Step-down subsidiary Nova Surface-Care Centre Private Limited has amalgamated into subsidiary Harind Chemicals and Pharmaceuticals Private Limited and ceased to exist as a separate legal entity.",
+    "why_it_matters": "This is a procedural internal corporate restructuring combining a step-down subsidiary into another subsidiary.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "M&A"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 12.0,
+   "group_id": "ASIANPAINT:M&A:2026-12-05",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106879647",
    "symbol": "POLYCAB",
    "exchange": "NSE",
