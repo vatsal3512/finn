@@ -77,32 +77,6 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-27T00:30:58+00:00"
   },
-  "nse:106847388": {
-   "symbol": "BHARTIARTL",
-   "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
-   "addressed": false,
-   "answer": "Management did not provide quantitative consolidated revenue or margin guidance for Q2 FY27 in the Q1 FY27 call. Instead, they discussed segment-level trends, highlighting sustained momentum in Africa, continuing digital business growth in B2B alongside wholesale margin pressure, and general expectations of organic ARPU expansion driving operating leverage.",
-   "evidence": [
-    {
-     "quote": "I think, longer term, as the portfolio retools, we think the margins will be in this ballpark, maybe sort of trend slightly downwards as we see the step up in the digital portfolio, but the real metric for us that we should be looking at is faster revenue growth because ultimately this market, as we have repeatedly stressed, is very large and all of it depends on our ability to execute",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 7,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ca87613b-39c3-4571-8ea9-8f77df1b6428.pdf"
-    },
-    {
-     "quote": "On return on capital, I think I would just simply say that, look, our focus right now is, if we can continue to grow the business, extract operating leverage, then those are outcomes that come out and we do not set those as targets because there are different ways of actually meeting that, including making short term decisions on reducing capex and that is something that we do not do as a business",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 11,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ca87613b-39c3-4571-8ea9-8f77df1b6428.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.8-flash",
-   "asked_at": "2026-12-04T12:45:46+00:00"
-  },
   "nse:106874671": {
    "symbol": "HDFCBANK",
    "question": "What has management said on recent calls about leadership, succession or this role?",
@@ -173,38 +147,6 @@
    ],
    "model": "gemini-3.5-flash",
    "asked_at": "2026-11-29T00:16:12+00:00"
-  },
-  "nse:106849153": {
-   "symbol": "PERSISTENT",
-   "question": "What has management said about raising money: how much, why, and what it is for?",
-   "addressed": true,
-   "answer": "In October 2026 (Q2 FY27), management announced plans to raise USD 1.25 billion through a mix of debt and equity (including USD 450 million via equity, QIP, or FCCBs). This long-term financing strategy aims to replace the Euro 1.4 billion 18-month bridge loan used to finance the Nagarro acquisition with longer-tenure capital under favorable terms.",
-   "evidence": [
-    {
-     "quote": "In terms of financing, we intend replacing the Euro 1.4 billion 18-month bridge loan with longer tenure, capital and favorable terms",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 7,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
-    },
-    {
-     "quote": "As a part of this long-term financing strategy, we will be raising USD 1.25 billion in terms of both debt and equity",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 7,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
-    },
-    {
-     "quote": "Out of this, USD 450 million will be raised through equity, qualified institutional placement or equity-linked instruments like FCCB or combination of similar instruments",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 7,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-11-30T00:21:59+00:00"
   },
   "nse:106857049": {
    "symbol": "HDFCBANK",
