@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106880085",
+   "symbol": "EMUDHRA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-07T11:27:55+05:30",
+   "exchange_label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "headline": "eMudhra Limited has informed the Exchange about Schedule of meet",
+   "category": "earnings_call",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "call_material",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/EMUDHRA2008_07122026112737_cover_1_1.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=EMUDHRA",
+   "insight": null,
+   "events": [
+    "earnings_call"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "EMUDHRA:results:2026-12-07",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106879819",
    "symbol": "ADANIENT",
    "exchange": "NSE",
