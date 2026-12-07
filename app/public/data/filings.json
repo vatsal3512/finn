@@ -1,6 +1,56 @@
 {
  "filings": [
   {
+   "id": "nse:106880793",
+   "symbol": "HDFCBANK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-07T23:22:07+05:30",
+   "exchange_label": "Change in Management",
+   "headline": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "category": "management_change",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "management",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
+   "insight": {
+    "title": "Resignation of Senior Management Personnel Rakesh Singh",
+    "summary": "Rakesh Singh, a member of Senior Management, has resigned effective February 28, 2027, to pursue other interests.",
+    "why_it_matters": "Senior management departure provides insight into leadership stability, though it involves an executive below the top CEO/CFO level.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Rakesh Singh",
+       "role": "Senior Management Personnel",
+       "change": "resignation",
+       "effective_date": "2027-02-28",
+       "reason": "to pursue other interests",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 46.0,
+   "group_id": "HDFCBANK:management_change:2026-12-07",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106880792",
    "symbol": "BHARTIARTL",
    "exchange": "NSE",
