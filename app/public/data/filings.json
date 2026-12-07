@@ -20,7 +20,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 4.993,
+    "vol_ratio": 0.166
+   },
    "score": 0.0,
    "group_id": "EMUDHRA:results:2026-12-07",
    "group_lead": false,
@@ -46,7 +50,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 4.993,
+    "vol_ratio": 0.166
+   },
    "score": 0.0,
    "group_id": "EMUDHRA:results:2026-12-07",
    "group_lead": true,
@@ -72,7 +80,11 @@
     "fund_raise"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 0.038,
+    "vol_ratio": 0.555
+   },
    "score": 10.0,
    "group_id": "ADANIENT:fund_raise:2026-12-07",
    "group_lead": true,
@@ -105,7 +117,11 @@
     "M&A"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": -0.904,
+    "vol_ratio": 0.318
+   },
    "score": 12.0,
    "group_id": "ASIANPAINT:M&A:2026-12-05",
    "group_lead": true,
@@ -131,7 +147,11 @@
     "investor_meetings"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": -0.544,
+    "vol_ratio": 0.679
+   },
    "score": 0.0,
    "group_id": "POLYCAB:investor_meetings:2026-12-05",
    "group_lead": true,
@@ -157,7 +177,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 3.912,
+    "vol_ratio": 1.763
+   },
    "score": 0.0,
    "group_id": "PERSISTENT:unclassified:2026-12-04",
    "group_lead": false,
@@ -183,7 +207,11 @@
     "fund_raise"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 0.038,
+    "vol_ratio": 0.555
+   },
    "score": 10.0,
    "group_id": "ADANIENT:fund_raise:2026-12-04",
    "group_lead": true,
@@ -209,8 +237,12 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 0.0,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 5.413,
+    "vol_ratio": 2.139
+   },
+   "score": 25.0,
    "group_id": "DIXON:results:2026-12-04",
    "group_lead": true,
    "duplicate_of": null
@@ -235,7 +267,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 3.912,
+    "vol_ratio": 1.763
+   },
    "score": 0.0,
    "group_id": "PERSISTENT:unclassified:2026-12-04",
    "group_lead": true,
@@ -261,7 +297,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-07",
+    "ret_pct": 0.297,
+    "vol_ratio": 0.453
+   },
    "score": 0.0,
    "group_id": "INDIGO:results:2026-12-04",
    "group_lead": true,
