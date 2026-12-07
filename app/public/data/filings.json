@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106879819",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-07T08:53:42+05:30",
+   "exchange_label": "Press Release",
+   "headline": "Adani Enterprises Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Adani Enterprises to launch its 4th public issue of NCDs of &#8377;1,000 crore, offering up to 9.25% per annum*\".",
+   "category": "fund_raise",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "debt_paper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_07122026085335_AELIntimationMediaRelease07122026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": null,
+   "events": [
+    "fund_raise"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 10.0,
+   "group_id": "ADANIENT:fund_raise:2026-12-07",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106879676",
    "symbol": "ASIANPAINT",
    "exchange": "NSE",
