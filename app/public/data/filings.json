@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106880482",
+   "symbol": "BHARTIARTL",
+   "exchange": "NSE",
+   "filed_at": "2026-12-07T17:49:53+05:30",
+   "exchange_label": "Updates",
+   "headline": "Bharti Airtel Limited has informed the Exchange regarding 'Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call.'.",
+   "category": "fund_raise",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026174934_STX_Intimation.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=BHARTIARTL",
+   "insight": {
+    "title": "Conversion of Partly Paid-Up Shares to Fully Paid-Up",
+    "summary": "The company approved the conversion of 191,481 partly paid-up equity shares into fully paid-up shares after receiving INR 81.73 million in call money.",
+    "why_it_matters": "This is procedural corporate action paperwork following up on call payments from an existing rights issue.",
+    "sentiment": "neutral",
+    "amount_inr_crore": 8.17,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "fund_raise"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 10.0,
+   "group_id": "BHARTIARTL:fund_raise:2026-12-07",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106880392",
    "symbol": "POLYCAB",
    "exchange": "NSE",
