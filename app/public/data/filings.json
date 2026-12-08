@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106881587",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-08T17:11:02+05:30",
+   "exchange_label": "Acquisition",
+   "headline": "Intimation regarding incorporation of a wholly owned subsidiary by AdaniConneX Private Limited, a joint venture of the Company, namely-AdaniConneX Global IFSC Limited ( ACX Global )",
+   "category": "M&A",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "subsidiary_setup",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_08122026171038_AELIntimationACXGlobal.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": {
+    "title": "ConneX incorporates wholly owned subsidiary ACX Global",
+    "summary": "AdaniConneX Private Limited, a joint venture of the company, has incorporated a wholly owned subsidiary named AdaniConneX Global IFSC Limited for financial services.",
+    "why_it_matters": null,
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.8-flash"
+   },
+   "events": [
+    "M&A"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 12.0,
+   "group_id": "ADANIENT:M&A:2026-12-08",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106881417",
    "symbol": "DIXON",
    "exchange": "NSE",
