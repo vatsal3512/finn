@@ -322,7 +322,7 @@
    "price_reaction": {
     "session": "2026-12-07",
     "ret_pct": 0.038,
-    "vol_ratio": 0.555
+    "vol_ratio": 0.549
    },
    "score": 10.0,
    "group_id": "ADANIENT:fund_raise:2026-12-07",
@@ -359,7 +359,7 @@
    "price_reaction": {
     "session": "2026-12-07",
     "ret_pct": -0.904,
-    "vol_ratio": 0.318
+    "vol_ratio": 0.293
    },
    "score": 12.0,
    "group_id": "ASIANPAINT:M&A:2026-12-05",
@@ -389,7 +389,7 @@
    "price_reaction": {
     "session": "2026-12-07",
     "ret_pct": -0.544,
-    "vol_ratio": 0.679
+    "vol_ratio": 0.665
    },
    "score": 0.0,
    "group_id": "POLYCAB:investor_meetings:2026-12-05",
@@ -419,7 +419,7 @@
    "price_reaction": {
     "session": "2026-12-07",
     "ret_pct": 3.912,
-    "vol_ratio": 1.763
+    "vol_ratio": 1.752
    },
    "score": 0.0,
    "group_id": "PERSISTENT:unclassified:2026-12-04",
@@ -449,7 +449,7 @@
    "price_reaction": {
     "session": "2026-12-07",
     "ret_pct": 0.038,
-    "vol_ratio": 0.555
+    "vol_ratio": 0.549
    },
    "score": 10.0,
    "group_id": "ADANIENT:fund_raise:2026-12-04",
@@ -509,7 +509,7 @@
    "price_reaction": {
     "session": "2026-12-07",
     "ret_pct": 3.912,
-    "vol_ratio": 1.763
+    "vol_ratio": 1.752
    },
    "score": 0.0,
    "group_id": "PERSISTENT:unclassified:2026-12-04",
@@ -539,7 +539,7 @@
    "price_reaction": {
     "session": "2026-12-07",
     "ret_pct": 0.297,
-    "vol_ratio": 0.453
+    "vol_ratio": 0.436
    },
    "score": 0.0,
    "group_id": "INDIGO:results:2026-12-04",
