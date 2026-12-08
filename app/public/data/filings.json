@@ -1,6 +1,58 @@
 {
  "filings": [
   {
+   "id": "nse:106881798",
+   "symbol": "NAZARA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-08T18:51:18+05:30",
+   "exchange_label": "Copy of Newspaper Publication",
+   "headline": "Nazara Technologies Limited informs the Exchange about Copy of Newspaper Publication.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "newspaper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/NAZARA_08122026185022_Newspaperadvt.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=NAZARA",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "NAZARA:unclassified:2026-12-08",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106881773",
+   "symbol": "POLYCAB",
+   "exchange": "NSE",
+   "filed_at": "2026-12-08T18:34:45+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "analyst_meet_text",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=POLYCAB",
+   "insight": null,
+   "events": [
+    "investor_meetings"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "POLYCAB:investor_meetings:2026-12-08",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106881691",
    "symbol": "INDUSINDBK",
    "exchange": "NSE",
