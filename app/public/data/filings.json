@@ -52,7 +52,24 @@
    "events": [
     "management_change"
    ],
-   "cards": [],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Shaun William Calvert",
+       "role": "Chief Operations Officer",
+       "change": "retirement",
+       "effective_date": "2026-12-31",
+       "reason": "Planned Retirement",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
    "price_reaction": null,
    "score": 46.0,
    "group_id": "OLAELEC:management_change:2026-12-10",
