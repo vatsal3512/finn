@@ -1,6 +1,91 @@
 {
  "filings": [
   {
+   "id": "nse:106884053",
+   "symbol": "ETERNAL",
+   "exchange": "NSE",
+   "filed_at": "2026-12-10T19:31:40+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Eternal Limited has filed with exchange ESG rating assigned by CFC Finlease Private Limited.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "esg",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_10122026193001_ESGRatingdisclosureCFCSigned.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ETERNAL",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "ETERNAL:unclassified:2026-12-10",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106884049",
+   "symbol": "OLAELEC",
+   "exchange": "NSE",
+   "filed_at": "2026-12-10T19:29:01+05:30",
+   "exchange_label": "Retirement",
+   "headline": "Ola Electric Mobility Limited has informed the Exchange about Planned Retirement of Mr. Shaun William Calvert, Chief Operations Officer and Senior Management Personnel of the Company w.e.f. December 31, 2026",
+   "category": "management_change",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/OLAELECTRIC_10122026192846_Reg30SMPPlannedRetirementShaunCalvert.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=OLAELEC",
+   "insight": {
+    "title": "Planned retirement of COO",
+    "summary": "COO Shaun William Calvert will retire from Ola Electric, effective December 31, 2026.",
+    "why_it_matters": "Departure of a senior management personnel could affect operational continuity.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 46.0,
+   "group_id": "OLAELEC:management_change:2026-12-10",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106884044",
+   "symbol": "INDUSINDBK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-10T19:28:14+05:30",
+   "exchange_label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "headline": "IndusInd Bank Limited has informed the Exchange about Schedule of analysts/institutional investors meet",
+   "category": "earnings_call",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "call_material",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_10122026192048_SEIntimationScheduleofAnalystMeetsigned.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDUSINDBK",
+   "insight": null,
+   "events": [
+    "earnings_call"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "INDUSINDBK:results:2026-12-10",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106883722",
    "symbol": "ADANIENT",
    "exchange": "NSE",
