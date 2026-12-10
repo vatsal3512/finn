@@ -20,7 +20,11 @@
     "fund_raise"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-10",
+    "ret_pct": -0.052,
+    "vol_ratio": 0.9
+   },
    "score": 10.0,
    "group_id": "ADANIENT:fund_raise:2026-12-10",
    "group_lead": true,
@@ -46,7 +50,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-10",
+    "ret_pct": -0.12,
+    "vol_ratio": 0.32
+   },
    "score": 0.0,
    "group_id": "ASIANPAINT:unclassified:2026-12-10",
    "group_lead": true,
@@ -72,7 +80,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-10",
+    "ret_pct": -1.443,
+    "vol_ratio": 0.664
+   },
    "score": 0.0,
    "group_id": "HDFCBANK:unclassified:2026-12-10",
    "group_lead": true,
@@ -98,7 +110,11 @@
     "postal_ballot"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-10",
+    "ret_pct": -1.443,
+    "vol_ratio": 0.664
+   },
    "score": 0.0,
    "group_id": "HDFCBANK:postal_ballot:2026-12-09",
    "group_lead": true,
@@ -131,7 +147,11 @@
     "litigation"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-10",
+    "ret_pct": -1.521,
+    "vol_ratio": 1.318
+   },
    "score": 13.0,
    "group_id": "BHARTIARTL:litigation:2026-12-09",
    "group_lead": true,
