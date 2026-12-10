@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106883531",
+   "symbol": "HDFCBANK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-10T12:10:10+05:30",
+   "exchange_label": "Copy of Newspaper Publication",
+   "headline": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "newspaper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "HDFCBANK:unclassified:2026-12-10",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106882631",
    "symbol": "HDFCBANK",
    "exchange": "NSE",
