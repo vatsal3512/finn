@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106883722",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-10T15:03:36+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Intimation in relation to early closure of the public issuance of non-convertible debenture.",
+   "category": "fund_raise",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "debt_paper",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/ADANIENT_10122026150321_AEL_-3_Intimation_for_early_closure_of_the_Issue.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": null,
+   "events": [
+    "fund_raise"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 10.0,
+   "group_id": "ADANIENT:fund_raise:2026-12-10",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106883683",
    "symbol": "ASIANPAINT",
    "exchange": "NSE",
