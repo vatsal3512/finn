@@ -1,6 +1,41 @@
 {
  "filings": [
   {
+   "id": "nse:106885243",
+   "symbol": "SUNPHARMA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-11T19:17:48+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Completion of Acquisition of Organon & Co.",
+   "category": "M&A",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
+   "insight": {
+    "title": "Completion of Acquisition of Organon & Co.",
+    "summary": "Sun Pharma has completed the acquisition of Organon & Co., acquiring all outstanding shares for US$ 14.00 per share in an all-cash transaction.",
+    "why_it_matters": "The completion creates a top 25 global pharmaceutical company with 18 countries each contributing over US$100 million in revenue.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "M&A",
+    "press_release",
+    "investor_meetings"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 112.0,
+   "group_id": "SUNPHARMA:M&A:2026-12-11",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106884959",
    "symbol": "MARUTI",
    "exchange": "NSE",
@@ -5336,11 +5371,11 @@
       {
        "key": "revenue",
        "label": "Revenue",
-       "current": 421.0,
+       "current": 420.0,
        "previous_quarter": 455.0,
        "year_ago": 690.0,
-       "qoq_pct": -7.5,
-       "yoy_pct": -39.0
+       "qoq_pct": -7.7,
+       "yoy_pct": -39.1
       },
       {
        "key": "ebitda",
@@ -5372,16 +5407,18 @@
      ],
      "margin_label": "EBITDA margin",
      "margin_pct": [
-      -51.8,
+      -51.9,
       -36.3,
       -29.4
      ],
-     "source": "screener",
-     "verified": null,
-     "check_note": "From screener.in. Not yet checked against the company's own filing.",
+     "source": "xbrl",
+     "verified": true,
+     "check_note": "Matches screener.in on revenue, ebitda, PBT, PAT, within 2%.",
      "share_of_associates": null,
      "source_urls": [
-      "https://www.screener.in/company/OLAELEC/consolidated/"
+      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1756932_12112026075230_WEB.xml",
+      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1710401_08082026043035_WEB.xml",
+      "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567467_06112025094207_WEB.xml"
      ]
     }
    ],

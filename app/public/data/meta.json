@@ -1,14 +1,14 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-11T14:01:16+00:00",
+ "generated_at": "2026-12-11T14:31:41+00:00",
  "latest_session": "2026-12-11",
  "filings_window_days": 30,
  "counts": {
   "holdings": 18,
-  "filings": 163,
-  "events": 144,
+  "filings": 164,
+  "events": 145,
   "duplicates": 4,
-  "must_see": 9,
+  "must_see": 10,
   "glance": 35,
   "routine": 100,
   "unsorted": 0
@@ -19,18 +19,18 @@
   "volume_baseline_sessions": 20
  },
  "ai": {
-  "calls": 512,
-  "input_tokens": 5683478,
-  "output_tokens": 410281,
+  "calls": 513,
+  "input_tokens": 5685039,
+  "output_tokens": 410502,
   "by_model": {
    "gemini-3.5-flash": 49,
    "gemini-3.5-flash-lite": 196,
-   "gemini-3.6-flash": 224,
+   "gemini-3.6-flash": 225,
    "gemini-3.8-flash": 10,
    "openai/gpt-oss-120b": 33
   },
   "by_key": {
-   "gemini-1": 182,
+   "gemini-1": 183,
    "gemini-10": 142,
    "gemini-11": 25,
    "gemini-12": 4,
@@ -66,7 +66,7 @@
    "groq-2": 4,
    "groq-3": 4
   },
-  "cached_answers": 406
+  "cached_answers": 407
  },
  "sources": [
   "Prices: Yahoo Finance end-of-day, adjusted for splits and dividends",

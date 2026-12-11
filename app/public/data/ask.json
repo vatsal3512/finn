@@ -36,14 +36,8 @@
    "symbol": "OLAELEC",
    "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
    "addressed": true,
-   "answer": "In August 2026 (Q1 FY27 call), management aimed to keep volumes and gross margins steady to slightly growing (targeting 30–32%), while improving operating expenses. Actual Q2 FY27 revenue dropped to ₹421.0 crore (down 39.0% YoY and sequentially from ₹455 crore), but gross margins held stable at around 30% (29.6%), aligning with their margin target.",
+   "answer": "In August 2026 (Q1 FY27), management expected gross margins around 30-32% and volumes/revenue to be steady to slightly growing. Results partially matched: gross margin held stable at around 30% (29.6%-30%), but revenue fell sequentially to ₹420.0 crore from ₹455 crore in Q1 due to charger delivery delays pushing 4,000–5,000 unit bookings into Q3.",
    "evidence": [
-    {
-     "quote": "While doing this, we intend to keep gross margins steady to slightly growing and volumes also steady to slightly growing",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
-    },
     {
      "quote": "Our gross-margin target is around 30-32%, which is where we want it to be, and opex continues to improve structurally",
      "source": "Q1 FY27 call, Aug 2026",
@@ -51,7 +45,13 @@
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
     },
     {
-     "quote": "Gross profit was ₹126 crores, or around 30%, compared with ₹139 crores, or around 30.5%. Margins therefore held stable despite higher commodity costs",
+     "quote": "While doing this, we intend to keep gross margins steady to slightly growing and volumes also steady to slightly growing",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
+    },
+    {
+     "quote": "Gross profit was ₹126 crores, or around 30%, compared with ₹139 crores, or around 30.5%",
      "source": "Q2 FY27 call, Nov 2026",
      "page": 3,
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
@@ -62,7 +62,7 @@
     "Q1 FY27 call, Aug 2026"
    ],
    "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-11T14:01:17+00:00"
+   "asked_at": "2026-12-11T14:31:42+00:00"
   },
   "nse:106874671": {
    "symbol": "HDFCBANK",
@@ -95,6 +95,38 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-30T18:30:00+00:00"
+  },
+  "nse:106885243": {
+   "symbol": "SUNPHARMA",
+   "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
+   "addressed": false,
+   "answer": "Management did not discuss the deal's purpose, acquisition price, or strategic fit during the calls, explicitly stating they would not take questions on Organon's business performance while it remained a separate public company. In Q1 and Q2 FY27, management only noted that integration planning was progressing for a Q4 FY27 close and discussed related transaction costs and debt financing.",
+   "evidence": [
+    {
+     "quote": "Since Organon remains a separate public listed company, we will not be taking any questions today regarding Organon's business performance",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 3,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
+    },
+    {
+     "quote": "Regarding Organon, integration planning for the Organon acquisition continues to progress across functions and work streams in line with plan",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
+    },
+    {
+     "quote": "We expect the acquisition to be completed in Q4 of financial year '27 and an integration management office has been working on day one preparedness",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 6,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=34be7c92-1d9f-4010-ba30-2344c959bc5e.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-11T14:32:55+00:00"
   },
   "nse:106876995": {
    "symbol": "PAYTM",
