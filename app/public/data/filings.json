@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106884602",
+   "symbol": "RELIANCE",
+   "exchange": "NSE",
+   "filed_at": "2026-12-11T11:57:20+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+   "category": "litigation",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=RELIANCE",
+   "insight": {
+    "title": "Settlement of KG D6 Gas Migration Claims with Government",
+    "summary": "The company and the Government of India executed a settlement agreement of Rs. 16,371 crore for RIL's participating interest share.",
+    "why_it_matters": "The settlement amount of Rs. 16,371 crore represents about 1.37 percent of annual revenue, payable in two instalments.",
+    "sentiment": "neutral",
+    "amount_inr_crore": 16371.0,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "litigation"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 108.0,
+   "group_id": "RELIANCE:litigation:2026-12-11",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106884053",
    "symbol": "ETERNAL",
    "exchange": "NSE",

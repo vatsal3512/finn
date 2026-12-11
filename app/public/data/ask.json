@@ -135,6 +135,38 @@
    "model": "gemini-3.5-flash",
    "asked_at": "2026-11-29T00:16:12+00:00"
   },
+  "nse:106884602": {
+   "symbol": "RELIANCE",
+   "question": "Has management discussed this case or its possible financial impact on its calls?",
+   "addressed": false,
+   "answer": "Management did not discuss the settlement of KG D6 gas migration claims or its financial impact on the calls. Instead, regarding KG-D6, management only provided operational updates concerning natural production declines, workover campaigns using a deepwater rig, and gas ceiling prices (Q1 FY27, Q2 FY27).",
+   "evidence": [
+    {
+     "quote": "The natural decline in KG-D6 has been offset by the elevated oil and gas prices",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 21,
+     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_01112026230907_SE_01112026.pdf"
+    },
+    {
+     "quote": "The one development that we have during this quarter is we have got a deepwater rig back in our block in KG-D6, which means it is going to undertake a campaign for workovers and additional development wells, this is all to augment and sustain the production from KG-D6",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 21,
+     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_01112026230907_SE_01112026.pdf"
+    },
+    {
+     "quote": "In KGD6, whilst there is a natural decline, it is lower than what we had expected",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 18,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c9d3d96a-8b04-4b41-b454-3f98d1f90702.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-11T06:28:12+00:00"
+  },
   "nse:106857049": {
    "symbol": "HDFCBANK",
    "question": "What has management said on recent calls about leadership, succession or this role?",
