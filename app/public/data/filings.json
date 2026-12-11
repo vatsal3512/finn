@@ -1,6 +1,40 @@
 {
  "filings": [
   {
+   "id": "nse:106885486",
+   "symbol": "NAZARA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-11T23:52:45+05:30",
+   "exchange_label": "Updates",
+   "headline": "Nazara Technologies Limited informs the Exchange regarding Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015.",
+   "category": "litigation",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/NAZARA_11122026235021_Reg30SEIntimation.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=NAZARA",
+   "insight": {
+    "title": "Cyber Security Incident at Subsidiary Paper Boat Apps",
+    "summary": "A third party accessed cloud systems of subsidiary Paper Boat Apps using exposed credentials, potentially exposing customer contact, account, and limited payment information.",
+    "why_it_matters": "Involves potential data privacy breaches at a subsidiary, which could attract regulatory penalties or reputational damage, though no financial loss is stated.",
+    "sentiment": "negative",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "litigation",
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 113.0,
+   "group_id": "NAZARA:litigation:2026-12-11",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106885324",
    "symbol": "SUNPHARMA",
    "exchange": "NSE",
