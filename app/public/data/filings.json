@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106884959",
+   "symbol": "MARUTI",
+   "exchange": "NSE",
+   "filed_at": "2026-12-11T16:34:29+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Maruti Suzuki India Limited has informed the Exchange about ESG rating by SES ESG Research Private Limited",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "esg",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_11122026162747_STxIntimation_SESESGRating_11Dec2026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=MARUTI",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "MARUTI:unclassified:2026-12-11",
+   "group_lead": false,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106884846",
    "symbol": "MARUTI",
    "exchange": "NSE",
