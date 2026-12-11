@@ -64,19 +64,6 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-10T17:22:48+00:00"
   },
-  "nse:106854012": {
-   "symbol": "MARUTI",
-   "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
-   "addressed": false,
-   "answer": "Management did not discuss this on its last two calls.",
-   "evidence": [],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-11-27T00:30:58+00:00"
-  },
   "nse:106874671": {
    "symbol": "HDFCBANK",
    "question": "What has management said on recent calls about leadership, succession or this role?",
