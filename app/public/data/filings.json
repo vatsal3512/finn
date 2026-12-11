@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106884681",
+   "symbol": "NAZARA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-11T12:46:48+05:30",
+   "exchange_label": "Updates",
+   "headline": "Nazara Technologies Limited has informed the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+   "category": "M&A",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/NAZARA_11122026124501_NazaraUKAcquisition.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=NAZARA",
+   "insight": {
+    "title": "Acquisition of 100% Share Capital of Capenhurst",
+    "summary": "Nazara Technologies' subsidiary, Nazara UK, acquired 100% of Capenhurst, S.L. for EUR 3,000 cash.",
+    "why_it_matters": "The aggregate cash consideration of EUR 3,000 is very small compared to annual revenue of about ₹2,036 crore.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "M&A"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 52.0,
+   "group_id": "NAZARA:M&A:2026-12-11",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106884613",
    "symbol": "RELIANCE",
    "exchange": "NSE",
