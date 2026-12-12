@@ -184,7 +184,7 @@
    "price_reaction": {
     "session": "2026-12-11",
     "ret_pct": 0.666,
-    "vol_ratio": 0.557
+    "vol_ratio": 0.551
    },
    "score": 48.0,
    "group_id": "MARUTI:litigation:2026-12-11",
@@ -214,7 +214,7 @@
    "price_reaction": {
     "session": "2026-12-11",
     "ret_pct": 1.706,
-    "vol_ratio": 0.854
+    "vol_ratio": 0.81
    },
    "score": 0.0,
    "group_id": "ASIANPAINT:unclassified:2026-12-11",
@@ -244,7 +244,7 @@
    "price_reaction": {
     "session": "2026-12-11",
     "ret_pct": 0.666,
-    "vol_ratio": 0.557
+    "vol_ratio": 0.551
    },
    "score": 0.0,
    "group_id": "MARUTI:unclassified:2026-12-11",
@@ -319,7 +319,7 @@
    "price_reaction": {
     "session": "2026-12-11",
     "ret_pct": 0.461,
-    "vol_ratio": 0.808
+    "vol_ratio": 0.796
    },
    "score": 108.0,
    "group_id": "RELIANCE:litigation:2026-12-11",
@@ -356,7 +356,7 @@
    "price_reaction": {
     "session": "2026-12-11",
     "ret_pct": 0.461,
-    "vol_ratio": 0.808
+    "vol_ratio": 0.796
    },
    "score": 108.0,
    "group_id": "RELIANCE:litigation:2026-12-11",
@@ -386,7 +386,7 @@
    "price_reaction": {
     "session": "2026-12-11",
     "ret_pct": 0.332,
-    "vol_ratio": 0.869
+    "vol_ratio": 0.852
    },
    "score": 0.0,
    "group_id": "ETERNAL:unclassified:2026-12-10",
@@ -440,7 +440,7 @@
    "price_reaction": {
     "session": "2026-12-11",
     "ret_pct": -1.272,
-    "vol_ratio": 0.79
+    "vol_ratio": 0.791
    },
    "score": 46.0,
    "group_id": "OLAELEC:management_change:2026-12-10",
