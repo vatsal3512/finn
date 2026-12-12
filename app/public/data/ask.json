@@ -251,6 +251,19 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-03T00:28:40+00:00"
   },
+  "nse:106885745": {
+   "symbol": "MARUTI",
+   "question": "What has management said about this on its recent calls?",
+   "addressed": false,
+   "answer": "Management did not discuss this on its last two calls.",
+   "evidence": [],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-12T16:42:01+00:00"
+  },
   "nse:106875916": {
    "symbol": "PAYTM",
    "question": "What has management said about this on its recent calls?",

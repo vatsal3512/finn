@@ -1,6 +1,40 @@
 {
  "filings": [
   {
+   "id": "nse:106885745",
+   "symbol": "MARUTI",
+   "exchange": "NSE",
+   "filed_at": "2026-12-12T22:05:18+05:30",
+   "exchange_label": "Disruption of Operations",
+   "headline": "Maruti Suzuki India Limited has informed the Exchange about Disruption of Operations",
+   "category": "press_release",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=MARUTI",
+   "insight": {
+    "title": "Supplier Fire Disrupts Component Supplies and Haryana Production",
+    "summary": "A fire at a supplier on December 12, 2026, disrupted component supplies, impacting manufacturing facilities in Haryana while Gujarat remains unaffected.",
+    "why_it_matters": "Production operations in Haryana are likely impacted due to disrupted component supplies from a supplier fire.",
+    "sentiment": "negative",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release",
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 105.0,
+   "group_id": "MARUTI:press_release:2026-12-12",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106885486",
    "symbol": "NAZARA",
    "exchange": "NSE",
