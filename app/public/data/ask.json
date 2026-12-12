@@ -36,14 +36,8 @@
    "symbol": "OLAELEC",
    "question": "What had management said on recent calls about revenue and margins for this period, and does this result match it?",
    "addressed": true,
-   "answer": "In August 2026 (Q1 FY27 call), management aimed to keep volumes and gross margins steady to slightly growing (targeting 30–32%), while improving operating expenses. Actual Q2 FY27 revenue dropped to ₹421.0 crore (down 39.0% YoY and sequentially from ₹455 crore), but gross margins held stable at around 30% (29.6%), aligning with their margin target.",
+   "answer": "In August 2026 (Q1 FY27), management expected gross margins around 30-32% and volumes/revenue to be steady to slightly growing. Results partially matched: gross margin held stable at around 30% (29.6%-30%), but revenue fell sequentially to ₹420.0 crore from ₹455 crore in Q1 due to charger delivery delays pushing 4,000–5,000 unit bookings into Q3.",
    "evidence": [
-    {
-     "quote": "While doing this, we intend to keep gross margins steady to slightly growing and volumes also steady to slightly growing",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
-    },
     {
      "quote": "Our gross-margin target is around 30-32%, which is where we want it to be, and opex continues to improve structurally",
      "source": "Q1 FY27 call, Aug 2026",
@@ -51,7 +45,13 @@
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
     },
     {
-     "quote": "Gross profit was ₹126 crores, or around 30%, compared with ₹139 crores, or around 30.5%. Margins therefore held stable despite higher commodity costs",
+     "quote": "While doing this, we intend to keep gross margins steady to slightly growing and volumes also steady to slightly growing",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5244a853-0d7f-4f09-a52f-a3c48ce7a4ef.pdf"
+    },
+    {
+     "quote": "Gross profit was ₹126 crores, or around 30%, compared with ₹139 crores, or around 30.5%",
      "source": "Q2 FY27 call, Nov 2026",
      "page": 3,
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b03c310-fab0-49ba-b6dc-42b28ca18593.pdf"
@@ -62,7 +62,7 @@
     "Q1 FY27 call, Aug 2026"
    ],
    "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-12T08:08:37+00:00"
+   "asked_at": "2026-12-12T08:38:49+00:00"
   },
   "nse:106874671": {
    "symbol": "HDFCBANK",
