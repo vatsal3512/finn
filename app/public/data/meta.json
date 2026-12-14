@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-14T15:35:15+00:00",
+ "generated_at": "2026-12-14T17:02:57+00:00",
  "latest_session": "2026-12-14",
  "filings_window_days": 30,
  "counts": {
@@ -48,13 +48,13 @@
    "groq-3": 4
   },
   "failed_by_key": {
-   "gemini-1": 200,
+   "gemini-1": 209,
    "gemini-10": 103,
    "gemini-11": 29,
    "gemini-12": 4,
    "gemini-13": 3,
    "gemini-14": 4,
-   "gemini-2": 111,
+   "gemini-2": 118,
    "gemini-3": 15,
    "gemini-4": 17,
    "gemini-5": 14,
