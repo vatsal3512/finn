@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106886479",
+   "symbol": "INDUSINDBK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-14T17:56:19+05:30",
+   "exchange_label": "Trading Window",
+   "headline": "Indusind Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "trading_window",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK1_14122026175556_ClosureofTradingWindowsigned.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDUSINDBK",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "INDUSINDBK:unclassified:2026-12-14",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106886427",
    "symbol": "INDUSINDBK",
    "exchange": "NSE",
