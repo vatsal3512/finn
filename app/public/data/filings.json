@@ -16,12 +16,12 @@
    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
    "insight": {
-    "title": "Group Head Operations role changes",
-    "summary": "Gourab Roy retires as Group Head – Operations, ATM and Administration; N. Srinivasan appointed to succeed him effective Jan 1 2027.",
-    "why_it_matters": "Ensures continuity of ATM and administration functions; successor brings lending and digitization experience.",
+    "title": "Group Head of Operations Transition Announced",
+    "summary": "N. Srinivasan will succeed retiring Gourab Roy as Group Head – Operations, ATM and Administration, effective January 1, 2027.",
+    "why_it_matters": "Srinivasan, moving internally from Group Head – Lending Operations & Transaction Banking Operations, ensures leadership continuity in core bank operations.",
     "sentiment": "neutral",
     "amount_inr_crore": null,
-    "model": "openai/gpt-oss-120b"
+    "model": "gemini-3.8-flash"
    },
    "events": [
     "management_change"
