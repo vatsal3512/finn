@@ -1,6 +1,69 @@
 {
  "filings": [
   {
+   "id": "nse:106886667",
+   "symbol": "HDFCBANK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-14T20:06:30+05:30",
+   "exchange_label": "Change in Management",
+   "headline": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "category": "management_change",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "management",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
+   "insight": {
+    "title": "Group Head Operations role changes",
+    "summary": "Gourab Roy retires as Group Head – Operations, ATM and Administration; N. Srinivasan appointed to succeed him effective Jan 1 2027.",
+    "why_it_matters": "Ensures continuity of ATM and administration functions; successor brings lending and digitization experience.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "openai/gpt-oss-120b"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Gourab Roy",
+       "role": "Group Head – Operations, ATM and Administration",
+       "change": "retirement",
+       "effective_date": "2026-12-31",
+       "reason": "superannuation",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      },
+      {
+       "person": "N. Srinivasan",
+       "role": "Group Head – Operations, ATM and Administration",
+       "change": "appointment",
+       "effective_date": "2027-01-01",
+       "reason": null,
+       "profile": "Mr. N. Srinivasan joined the Bank in 1996 as a Relationship Manager before moving to set up retail assets operations and establish operations for the Bank's advances portfolio from the ground up. He started his career at Bhilai Steel Plant, Steel Authority of India Limited.",
+       "previous_roles": [
+        "Relationship Manager, HDFC Bank Limited"
+       ],
+       "education": "Chartered Accountant, Cost Accountant, Company Secretary",
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 46.0,
+   "group_id": "HDFCBANK:management_change:2026-12-14",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106886652",
    "symbol": "HDFCBANK",
    "exchange": "NSE",
