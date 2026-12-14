@@ -212,32 +212,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-03T00:30:03+00:00"
-  },
-  "nse:106858627": {
-   "symbol": "PAYTM",
-   "question": "What has management said about this on its recent calls?",
-   "addressed": true,
-   "answer": "Management did not specifically address the RBI's in-principle PPI authorisation to Paytm Payments Services Limited on its Q1 FY27 or Q2 FY27 calls. However, on the Q2 FY27 call, management mentioned that system readiness is already in place for various payment instruments, including credit cards and credit lines on UPI, operating across issuing and acquiring setups.",
-   "evidence": [
-    {
-     "quote": "We already make MDR base revenue, credit card on UPI, UPI credit line, which is postpaid; issuing, acquiring - everything is working",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 8,
-     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
-    },
-    {
-     "quote": "So I'm sure, Vijit, if you go deeper, MDR on UPI is a slang word for MDR for bank payments on QR, which other payment methods already have MDR, as you know, on credit cards or credit lines, and so on",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 8,
-     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Jul 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-05T00:20:46+00:00"
   }
  }
 }
