@@ -28,7 +28,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-14",
+    "ret_pct": -1.34,
+    "vol_ratio": 0.887
+   },
    "score": 40.0,
    "group_id": "INDIGO:press_release:2026-12-14",
    "group_lead": true,
@@ -62,7 +66,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-14",
+    "ret_pct": -0.691,
+    "vol_ratio": 0.494
+   },
    "score": 105.0,
    "group_id": "MARUTI:press_release:2026-12-12",
    "group_lead": true,
@@ -96,7 +104,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-14",
+    "ret_pct": -0.42,
+    "vol_ratio": 0.524
+   },
    "score": 113.0,
    "group_id": "NAZARA:litigation:2026-12-11",
    "group_lead": true,
@@ -129,8 +141,12 @@
     "M&A"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 12.0,
+   "price_reaction": {
+    "session": "2026-12-14",
+    "ret_pct": 3.321,
+    "vol_ratio": 2.664
+   },
+   "score": 22.0,
    "group_id": "SUNPHARMA:M&A:2026-12-11",
    "group_lead": false,
    "duplicate_of": null
@@ -155,7 +171,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-14",
+    "ret_pct": 4.991,
+    "vol_ratio": 0.718
+   },
    "score": 0.0,
    "group_id": "EMUDHRA:results:2026-12-11",
    "group_lead": true,
@@ -190,8 +210,12 @@
     "investor_meetings"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 112.0,
+   "price_reaction": {
+    "session": "2026-12-14",
+    "ret_pct": 3.321,
+    "vol_ratio": 2.664
+   },
+   "score": 122.0,
    "group_id": "SUNPHARMA:M&A:2026-12-11",
    "group_lead": true,
    "duplicate_of": null
@@ -216,7 +240,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-14",
+    "ret_pct": -0.691,
+    "vol_ratio": 0.494
+   },
    "score": 0.0,
    "group_id": "MARUTI:unclassified:2026-12-11",
    "group_lead": false,

@@ -32,6 +32,38 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-11-26T15:20:34+00:00"
   },
+  "nse:106885243": {
+   "symbol": "SUNPHARMA",
+   "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
+   "addressed": false,
+   "answer": "Management did not discuss the deal's purpose, acquisition price, or strategic fit during the calls, explicitly stating they would not take questions on Organon's business performance while it remained a separate public company. In Q1 and Q2 FY27, management only noted that integration planning was progressing for a Q4 FY27 close and discussed related transaction costs and debt financing.",
+   "evidence": [
+    {
+     "quote": "Since Organon remains a separate public listed company, we will not be taking any questions today regarding Organon's business performance",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 3,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
+    },
+    {
+     "quote": "Regarding Organon, integration planning for the Organon acquisition continues to progress across functions and work streams in line with plan",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 5,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
+    },
+    {
+     "quote": "We expect the acquisition to be completed in Q4 of financial year '27 and an integration management office has been working on day one preparedness",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 6,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=34be7c92-1d9f-4010-ba30-2344c959bc5e.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-11T14:32:55+00:00"
+  },
   "nse:106874671": {
    "symbol": "HDFCBANK",
    "question": "What has management said on recent calls about leadership, succession or this role?",
@@ -83,38 +115,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-11T18:34:12+00:00"
-  },
-  "nse:106885243": {
-   "symbol": "SUNPHARMA",
-   "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
-   "addressed": false,
-   "answer": "Management did not discuss the deal's purpose, acquisition price, or strategic fit during the calls, explicitly stating they would not take questions on Organon's business performance while it remained a separate public company. In Q1 and Q2 FY27, management only noted that integration planning was progressing for a Q4 FY27 close and discussed related transaction costs and debt financing.",
-   "evidence": [
-    {
-     "quote": "Since Organon remains a separate public listed company, we will not be taking any questions today regarding Organon's business performance",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 3,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
-    },
-    {
-     "quote": "Regarding Organon, integration planning for the Organon acquisition continues to progress across functions and work streams in line with plan",
-     "source": "Q2 FY27 call, Nov 2026",
-     "page": 5,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf"
-    },
-    {
-     "quote": "We expect the acquisition to be completed in Q4 of financial year '27 and an integration management office has been working on day one preparedness",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 6,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=34be7c92-1d9f-4010-ba30-2344c959bc5e.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Nov 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-11T14:32:55+00:00"
   },
   "nse:106876995": {
    "symbol": "PAYTM",
