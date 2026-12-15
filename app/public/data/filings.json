@@ -1,6 +1,40 @@
 {
  "filings": [
   {
+   "id": "nse:106886925",
+   "symbol": "INDUSINDBK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-15T09:04:17+05:30",
+   "exchange_label": "Investor Presentation",
+   "headline": "Indusind Bank Limited has informed the Exchange about Investor Presentation",
+   "category": "investor_meetings",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "investor_presentation",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_15122026090351_SEInvestorpresentation15122026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDUSINDBK",
+   "insight": {
+    "title": "Investor Presentation Link Shared for Analyst Meeting",
+    "summary": "IndusInd Bank has informed the exchange that the investor presentation for a group meeting with investors and analysts in Mumbai is available on its website.",
+    "why_it_matters": null,
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "investor_meetings",
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "INDUSINDBK:investor_meetings:2026-12-15",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106886667",
    "symbol": "HDFCBANK",
    "exchange": "NSE",
