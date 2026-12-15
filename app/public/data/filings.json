@@ -210,7 +210,7 @@
    "price_reaction": {
     "session": "2026-12-14",
     "ret_pct": -0.691,
-    "vol_ratio": 0.494
+    "vol_ratio": 0.478
    },
    "score": 105.0,
    "group_id": "MARUTI:press_release:2026-12-12",
@@ -285,7 +285,7 @@
    "price_reaction": {
     "session": "2026-12-14",
     "ret_pct": 3.321,
-    "vol_ratio": 2.664
+    "vol_ratio": 2.615
    },
    "score": 22.0,
    "group_id": "SUNPHARMA:M&A:2026-12-11",
@@ -354,7 +354,7 @@
    "price_reaction": {
     "session": "2026-12-14",
     "ret_pct": 3.321,
-    "vol_ratio": 2.664
+    "vol_ratio": 2.615
    },
    "score": 122.0,
    "group_id": "SUNPHARMA:M&A:2026-12-11",
@@ -384,7 +384,7 @@
    "price_reaction": {
     "session": "2026-12-14",
     "ret_pct": -0.691,
-    "vol_ratio": 0.494
+    "vol_ratio": 0.478
    },
    "score": 0.0,
    "group_id": "MARUTI:unclassified:2026-12-11",
