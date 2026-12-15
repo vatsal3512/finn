@@ -1,6 +1,40 @@
 {
  "filings": [
   {
+   "id": "nse:106887700",
+   "symbol": "MARUTI",
+   "exchange": "NSE",
+   "filed_at": "2026-12-15T18:10:58+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Maruti Suzuki India Limited has informed the Exchange about Advance intimation regarding price increase in January 2027",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_15122026180525_StxIntimation_PriceIncrease_15Dec2026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=MARUTI",
+   "insight": {
+    "title": "Advance intimation regarding price increase in January 2027",
+    "summary": "The company announced it will increase select model prices by up to INR 30,000 in January 2027 due to input costs.",
+    "why_it_matters": "The price hike aims to mitigate sustained cost pressures after mitigating efforts.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release",
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "MARUTI:press_release:2026-12-15",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106887678",
    "symbol": "SUNPHARMA",
    "exchange": "NSE",
@@ -42,14 +76,21 @@
    "exchange_label": "Change in Director(s)",
    "headline": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
    "category": "management_change",
-   "tier": "must_see",
-   "classified_by": "rule",
+   "tier": "glance",
+   "classified_by": "ai",
    "rule": "management",
-   "needs_ai": true,
+   "needs_ai": false,
    "text_quality": "ok",
    "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf",
    "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
-   "insight": null,
+   "insight": {
+    "title": "Appointment of Independent Directors to the Board",
+    "summary": "HDFC Bank announced the appointment of Mr. Bharat Anand, Mrs. Anshula Kant, and Mr. Shanti Lal Jain as Independent Directors.",
+    "why_it_matters": "Adds experienced legal, governance, and former public sector banking leadership (including former World Bank CFO Anshula Kant) to the board.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
    "events": [
     "management_change"
    ],
@@ -103,7 +144,7 @@
     }
    ],
    "price_reaction": null,
-   "score": 106.0,
+   "score": 46.0,
    "group_id": "HDFCBANK:management_change:2026-12-15",
    "group_lead": true,
    "duplicate_of": null
