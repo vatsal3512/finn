@@ -1,6 +1,114 @@
 {
  "filings": [
   {
+   "id": "nse:106887678",
+   "symbol": "SUNPHARMA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-15T17:56:37+05:30",
+   "exchange_label": "Credit Rating",
+   "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+   "category": "credit_rating",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "credit_rating",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
+   "insight": {
+    "title": "S&P assigns BBB+ rating following Organon acquisition",
+    "summary": "S&P Global Ratings assigned long-term issuer credit ratings of BBB+ with a Stable outlook to Sun Pharmaceutical and its subsidiary following the acquisition of Organon & Co.",
+    "why_it_matters": "The rating confirmation comes after Sun Pharma completed the US$11.5 billion acquisition of Organon, funded via internal accruals and a bridge term loan.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "M&A",
+    "credit_rating"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 52.0,
+   "group_id": "SUNPHARMA:M&A:2026-12-15",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106887661",
+   "symbol": "HDFCBANK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-15T17:46:36+05:30",
+   "exchange_label": "Change in Director(s)",
+   "headline": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "category": "management_change",
+   "tier": "must_see",
+   "classified_by": "rule",
+   "rule": "management",
+   "needs_ai": true,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
+   "insight": null,
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Mr. Bharat Anand",
+       "role": "Additional (Independent) Director",
+       "change": "appointment",
+       "effective_date": "2026-12-16",
+       "reason": null,
+       "profile": "Mr. Bharat Anand is a corporate and M&A lawyer with over two decades of experience advising boards, promoters, investors, financial sponsors and family offices on strategy, mergers and acquisitions, private equity transactions, joint ventures, corporate governance and special situations.",
+       "previous_roles": [],
+       "education": "B.A. in Law from Jesus College, Cambridge University and a B.A. (Hons.) in Economics from Hans Raj College, Delhi University",
+       "profile_source": null
+      },
+      {
+       "person": "Mrs. Anshula Kant",
+       "role": "Additional (Independent) Director",
+       "change": "appointment",
+       "effective_date": "2027-01-01",
+       "reason": null,
+       "profile": "Mrs. Anshula Kant is a seasoned banking and finance professional with over four decades of experience across banking, finance, treasury, credit, risk management, regulatory compliance and stressed asset resolution.",
+       "previous_roles": [
+        "Managing Director and Chief Financial Officer, World Bank Group",
+        "Managing Director, State Bank of India",
+        "Deputy Managing Director and Chief Financial Officer, State Bank of India"
+       ],
+       "education": "Honours degree in Economics from Lady Shri Ram College, University of Delhi, and a Master’s degree in Economics from the Delhi School of Economics",
+       "profile_source": null
+      },
+      {
+       "person": "Mr. Shanti Lal Jain",
+       "role": "Independent Director",
+       "change": "appointment",
+       "effective_date": "2027-03-20",
+       "reason": null,
+       "profile": "Mr. Shanti Lal Jain is a seasoned banking leader with over 39 years of experience across banking, industry and the regulatory sectors.",
+       "previous_roles": [
+        "Managing Director & CEO, Indian Bank",
+        "Executive Director, Bank of Baroda",
+        "Chief Financial Officer, Allahabad Bank",
+        "Chief Risk Officer, Allahabad Bank"
+       ],
+       "education": "Chartered Accountant, Company Secretary, CAIIB, M.Com. and B.Com. (Hons.)",
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 106.0,
+   "group_id": "HDFCBANK:management_change:2026-12-15",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106887492",
    "symbol": "DIXON",
    "exchange": "NSE",
