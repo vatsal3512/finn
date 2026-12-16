@@ -1,16 +1,16 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-16T13:50:53+00:00",
+ "generated_at": "2026-12-16T14:21:21+00:00",
  "latest_session": "2026-12-16",
  "filings_window_days": 30,
  "counts": {
   "holdings": 18,
-  "filings": 156,
-  "events": 141,
+  "filings": 158,
+  "events": 143,
   "duplicates": 3,
   "must_see": 9,
   "glance": 37,
-  "routine": 95,
+  "routine": 97,
   "unsorted": 0
  },
  "alert_defaults": {
@@ -19,15 +19,15 @@
   "volume_baseline_sessions": 20
  },
  "ai": {
-  "calls": 536,
-  "input_tokens": 5839664,
-  "output_tokens": 420696,
+  "calls": 537,
+  "input_tokens": 5841445,
+  "output_tokens": 421684,
   "by_model": {
    "gemini-3.5-flash": 49,
    "gemini-3.5-flash-lite": 203,
    "gemini-3.6-flash": 238,
    "gemini-3.8-flash": 12,
-   "openai/gpt-oss-120b": 34
+   "openai/gpt-oss-120b": 35
   },
   "by_key": {
    "gemini-1": 196,
@@ -43,18 +43,18 @@
    "gemini-7": 15,
    "gemini-8": 27,
    "gemini-9": 12,
-   "groq-1": 24,
+   "groq-1": 25,
    "groq-2": 6,
    "groq-3": 4
   },
   "failed_by_key": {
-   "gemini-1": 210,
+   "gemini-1": 211,
    "gemini-10": 103,
    "gemini-11": 29,
    "gemini-12": 4,
    "gemini-13": 3,
    "gemini-14": 4,
-   "gemini-2": 119,
+   "gemini-2": 120,
    "gemini-3": 15,
    "gemini-4": 17,
    "gemini-5": 14,
@@ -66,7 +66,7 @@
    "groq-2": 4,
    "groq-3": 4
   },
-  "cached_answers": 429
+  "cached_answers": 430
  },
  "sources": [
   "Prices: Yahoo Finance end-of-day, adjusted for splits and dividends",
