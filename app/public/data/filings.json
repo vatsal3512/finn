@@ -1,6 +1,40 @@
 {
  "filings": [
   {
+   "id": "nse:106888699",
+   "symbol": "MARUTI",
+   "exchange": "NSE",
+   "filed_at": "2026-12-16T16:00:15+05:30",
+   "exchange_label": "Press Release",
+   "headline": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Maruti Suzuki partners with BPCL to deepen after-sales service network across India\".",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_16122026155240_STxIntimation_PR_ServiceMoUwithBPCL_16Dec26.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=MARUTI",
+   "insight": {
+    "title": "Partners with BPCL for service network",
+    "summary": "Maruti Suzuki and BPCL signed an MoU to establish vehicle service touchpoints at select BPCL fuel retail outlets across India.",
+    "why_it_matters": "Leverages BPCL's extensive network across India to expand after-sales service accessibility for Maruti Suzuki customers.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "M&A",
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 52.0,
+   "group_id": "MARUTI:M&A:2026-12-16",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106888603",
    "symbol": "DIXON",
    "exchange": "NSE",
@@ -20,7 +54,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-16",
+    "ret_pct": -0.777,
+    "vol_ratio": 0.481
+   },
    "score": 0.0,
    "group_id": "DIXON:results:2026-12-16",
    "group_lead": true,
@@ -46,7 +84,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-16",
+    "ret_pct": 1.883,
+    "vol_ratio": 0.949
+   },
    "score": 0.0,
    "group_id": "INDUSINDBK:results:2026-12-15",
    "group_lead": true,
@@ -72,7 +114,11 @@
     "investor_meetings"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-16",
+    "ret_pct": -0.67,
+    "vol_ratio": 0.472
+   },
    "score": 0.0,
    "group_id": "POLYCAB:investor_meetings:2026-12-15",
    "group_lead": true,
@@ -106,7 +152,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-16",
+    "ret_pct": -0.388,
+    "vol_ratio": 0.544
+   },
    "score": 40.0,
    "group_id": "MARUTI:press_release:2026-12-15",
    "group_lead": true,
@@ -140,8 +190,12 @@
     "credit_rating"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 52.0,
+   "price_reaction": {
+    "session": "2026-12-16",
+    "ret_pct": 2.042,
+    "vol_ratio": 2.146
+   },
+   "score": 62.0,
    "group_id": "SUNPHARMA:M&A:2026-12-15",
    "group_lead": true,
    "duplicate_of": null
@@ -221,7 +275,11 @@
      ]
     }
    ],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-16",
+    "ret_pct": 0.549,
+    "vol_ratio": 0.559
+   },
    "score": 46.0,
    "group_id": "HDFCBANK:management_change:2026-12-15",
    "group_lead": true,
@@ -247,7 +305,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-16",
+    "ret_pct": -0.777,
+    "vol_ratio": 0.481
+   },
    "score": 0.0,
    "group_id": "DIXON:results:2026-12-15",
    "group_lead": true,
