@@ -3,7 +3,7 @@
  "symbol": "INDUSINDBK",
  "name": "IndusInd Bank",
  "basis": "consolidated",
- "generated_at": "2026-10-29T07:51:50+00:00",
+ "generated_at": "2026-12-16T03:48:35+00:00",
  "snapshot": {
   "about": null,
   "latest_quarter": "Q2 FY27",
@@ -13,17 +13,17 @@
   "net_profit_yoy": null,
   "ebitda_margin": null
  },
- "narrative": "Management targeted a 1% exit Return on Assets while profit after tax improved from ₹128 crore in Q3 FY26 to ₹1,037 crore in Q1 FY27. Pre-provision operating profit grew from ₹2,270 crore to ₹2,773 crore over the same period.",
+ "narrative": "Management reported profit after tax rising from ₹128 crore in Q3 FY26 to ₹1,037 crore in Q1 FY27, with pre-provision operating profit reaching ₹2,773 crore. However, market-matching loan growth and 1% exit ROA targets remain pending.",
  "promises": [
   {
    "id": "P3",
-   "metric": "Net NPA ratio",
+   "metric": "Net NPA",
    "period": null,
    "target": "0.6–0.7%",
-   "statement": "Management intends to bring Net NPA down into the 0.60%-0.70% range over time.",
+   "statement": "Management aims to reduce Net NPA to 60-70 bps over time.",
    "said": {
     "quote": "Our intent is to bring down Net NPA well below 1%, in the 60-70 basis points vicinity over a period of time",
-    "source": "Q3 FY26 call, Jan 2026",
+    "source": "Q3 FY26 call, 15 Jan 2026",
     "page": 8,
     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
    },
@@ -37,85 +37,91 @@
   },
   {
    "id": "P7",
-   "metric": "LCR range",
+   "metric": "ECL One-time Capital Impact",
    "period": null,
-   "target": "115–120%",
-   "statement": "The bank plans to operate within an LCR range of 115% to 120%.",
+   "target": "1–1.5%",
+   "statement": "Management expects the one-time ECL transition impact to be between 1% and 1.5% of the loan book.",
    "said": {
-    "quote": "The range, we would operate between 115% to 120%. That's pretty much the range we'll be working within",
-    "source": "Q4 FY26 call, 15 Apr 2026",
-    "page": 13,
-    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
+    "quote": "We've shared that earlier, we maintained that we are looking at the onetime transition impact to be between the 1% to 1.5% of loan book",
+    "source": "Q1 FY27 call, 22 Jul 2026",
+    "page": 12,
+    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
    },
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "our initial assessment suggests a pre-tax impact between 1.5%-1.7% of the loan book",
+    "source": "Q3 FY26 call, 15 Jan 2026",
+    "page": 10,
+    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
+   },
+   "verdict": "pending",
+   "verdict_by": "model",
+   "note": null
+  },
+  {
+   "id": "P2",
+   "metric": "ROA",
+   "period": "Q4 FY27",
+   "target": "1%",
+   "statement": "Management aims to achieve around 1% ROA by the end of FY27.",
+   "said": {
+    "quote": "our intent is to grow in line with market in the financial year 2026-2027 and be in the vicinity of 1% ROA as we get to the back end of that year",
+    "source": "Q3 FY26 call, 15 Jan 2026",
+    "page": 8,
+    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
+   },
+   "repeated_in": [
+    "Q1 FY27 call, 22 Jul 2026"
+   ],
+   "revised_from": [],
+   "actual": null,
+   "actual_source": {
+    "quote": "I think our broad, if I may use the word guidance, has been that we will grow in line with market this year with an exit ROA of 1%, and we stand by that",
+    "source": "Q1 FY27 call, 22 Jul 2026",
+    "page": 14,
+    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
+   },
    "verdict": "pending",
    "verdict_by": "model",
    "note": null
   },
   {
    "id": "P1",
-   "metric": "Loan growth",
+   "metric": "Loan Growth",
    "period": "FY27",
-   "target": "1 x market growth",
-   "statement": "IndusInd Bank expects FY27 loan growth to be broadly in line with market growth.",
+   "target": null,
+   "statement": "Management aims to grow loan book in line with the market in FY27.",
    "said": {
+    "quote": "our intent is to grow in line with market in the financial year 2026-2027 and be in the vicinity of 1% ROA as we get to the back end of that year",
+    "source": "Q3 FY26 call, 15 Jan 2026",
+    "page": 8,
+    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
+   },
+   "repeated_in": [],
+   "revised_from": [],
+   "actual": null,
+   "actual_source": {
     "quote": "What I have been talking about over the last couple of quarters is that FY26-27 should see us grow broadly in line with market",
-    "source": "Q4 FY26 call, 15 Apr 2026",
+    "source": "Q4 FY26 call, 1 Apr 2026",
     "page": 7,
     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
    },
-   "repeated_in": [],
-   "revised_from": [
-    {
-     "target": null,
-     "source": "Q3 FY26 call, Jan 2026",
-     "said": {
-      "quote": "our intent is to grow in line with market in the financial year 2026-2027 and be in the vicinity of 1% ROA as we get to the back end of that year",
-      "source": "Q3 FY26 call, Jan 2026",
-      "page": 8,
-      "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
-     }
-    }
-   ],
-   "actual": null,
-   "actual_source": null,
-   "verdict": "pending",
+   "verdict": "unclear",
    "verdict_by": "model",
    "note": null
   },
   {
    "id": "P5",
-   "metric": "Micro loans book growth",
+   "metric": "Loan growth",
    "period": "FY27",
-   "target": null,
-   "statement": "FY27 will be a year of calibrated growth rather than book contraction in micro loans.",
+   "target": "1 x market growth",
+   "statement": "Bank expects loan growth broadly in line with market in FY27.",
    "said": {
-    "quote": "With asset quality stabilizing, FY27 will be a year of calibrated growth rather than book contraction in micro loans",
-    "source": "Q4 FY26 call, 15 Apr 2026",
-    "page": 4,
-    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
-   },
-   "repeated_in": [],
-   "revised_from": [],
-   "actual": null,
-   "actual_source": null,
-   "verdict": "pending",
-   "verdict_by": "model",
-   "note": null
-  },
-  {
-   "id": "P6",
-   "metric": "Return on Assets (RoA)",
-   "period": "FY27",
-   "target": "1%",
-   "statement": "The bank is aiming for a 1% exit Return on Assets in FY27.",
-   "said": {
-    "quote": "So, for our journey to 1%, we are looking at that coming in equal contribution, both from the credit cost and from operating profit",
-    "source": "Q4 FY26 call, 15 Apr 2026",
-    "page": 8,
+    "quote": "What I have been talking about over the last couple of quarters is that FY26-27 should see us grow broadly in line with market",
+    "source": "Q4 FY26 call, 1 Apr 2026",
+    "page": 7,
     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
    },
    "repeated_in": [
@@ -123,67 +129,57 @@
    ],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
-   "verdict": "pending",
-   "verdict_by": "model",
-   "note": null
-  },
-  {
-   "id": "P8",
-   "metric": "Loan book growth",
-   "period": "FY27",
-   "target": null,
-   "statement": "Management expects loan growth to be in line with the market growth this year.",
-   "said": {
-    "quote": "we will grow in line with market this year with an exit ROA of 1%, and we stand by that",
-    "source": "Q1 FY27 call, 22 Jul 2026",
-    "page": 14,
-    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
-   },
-   "repeated_in": [],
-   "revised_from": [],
-   "actual": null,
-   "actual_source": null,
-   "verdict": "pending",
-   "verdict_by": "model",
-   "note": null
-  },
-  {
-   "id": "P2",
-   "metric": "Return on Assets (ROA)",
-   "period": "Q4 FY27",
-   "target": "1%",
-   "statement": "Management aims to reach around 1% ROA by the backend of FY27.",
-   "said": {
+   "actual_source": {
     "quote": "our intent is to grow in line with market in the financial year 2026-2027 and be in the vicinity of 1% ROA as we get to the back end of that year",
-    "source": "Q3 FY26 call, Jan 2026",
+    "source": "Q3 FY26 call, 15 Jan 2026",
     "page": 8,
     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
    },
+   "verdict": "unclear",
+   "verdict_by": "model",
+   "note": null
+  },
+  {
+   "id": "P6",
+   "metric": "Micro loans loan book growth",
+   "period": "FY27",
+   "target": "positive",
+   "statement": "FY27 will see calibrated growth in micro loans rather than book contraction.",
+   "said": {
+    "quote": "With asset quality stabilizing, FY27 will be a year of calibrated growth rather than book contraction in micro loans",
+    "source": "Q4 FY26 call, 1 Apr 2026",
+    "page": 4,
+    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
+   },
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
    "actual_source": null,
-   "verdict": "pending",
+   "verdict": "unclear",
    "verdict_by": "model",
    "note": null
   },
   {
    "id": "P4",
-   "metric": "Vehicle Finance slippages",
-   "period": "FY26",
-   "target": null,
-   "statement": "Vehicle finance asset quality outcomes in FY26 are expected to be better than FY25.",
+   "metric": "ECL Impact on Loan Book",
+   "period": "Q1 FY27",
+   "target": "1.5–1.7%",
+   "statement": "Initial assessment suggests a pre-tax ECL transition impact of 1.5%-1.7% of loan book.",
    "said": {
-    "quote": "We expect the trend to continue in Q4 as well resulting in the full year FY26 asset quality outcomes to be better vs. FY25",
-    "source": "Q3 FY26 call, Jan 2026",
-    "page": 3,
+    "quote": "our initial assessment suggests a pre-tax impact between 1.5%-1.7% of the loan book",
+    "source": "Q3 FY26 call, 15 Jan 2026",
+    "page": 10,
     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
    },
    "repeated_in": [],
    "revised_from": [],
    "actual": null,
-   "actual_source": null,
+   "actual_source": {
+    "quote": "We've shared that earlier, we maintained that we are looking at the onetime transition impact to be between the 1% to 1.5% of loan book",
+    "source": "Q1 FY27 call, 22 Jul 2026",
+    "page": 12,
+    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
+   },
    "verdict": "unclear",
    "verdict_by": "model",
    "note": null
@@ -200,17 +196,17 @@
  },
  "bull": [
   {
-   "point": "Profit after tax expanded from ₹128 crore in Q3 FY26 to ₹594 crore in Q4 FY26 and reached ₹1,037 crore in Q1 FY27.",
+   "point": "Profit after tax expanded significantly from ₹128 crore in Q3 FY26 to ₹594 crore in Q4 FY26 and ₹1,037 crore in Q1 FY27.",
    "evidence": [
     {
      "quote": "As a result, the profit after tax for the quarter was at Rs.128 crores",
-     "source": "Q3 FY26 call, Jan 2026",
+     "source": "Q3 FY26 call, 15 Jan 2026",
      "page": 3,
      "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
     },
     {
      "quote": "As a result, the profit after tax for the quarter was at Rs.594 crores vs Rs.128 crores QoQ",
-     "source": "Q4 FY26 call, 15 Apr 2026",
+     "source": "Q4 FY26 call, 1 Apr 2026",
      "page": 2,
      "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
     },
@@ -223,13 +219,13 @@
    ]
   },
   {
-   "point": "Pre-provision operating profit increased from ₹2,295 crore in Q4 FY26 to ₹2,773 crore in Q1 FY27, delivering 21% sequential growth.",
+   "point": "Pre-provision operating profit grew 21% QoQ and 8% YoY to reach ₹2,773 crore in Q1 FY27, up from ₹2,270 crore in Q3 FY26.",
    "evidence": [
     {
-     "quote": "Our pre-provision operating profit at Rs.2,295 crores remained steady QoQ",
-     "source": "Q4 FY26 call, 15 Apr 2026",
-     "page": 2,
-     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
+     "quote": "Our pre-provision operating profit at Rs.2,270 crores grew 11% QoQ supported by improved net revenues and disciplined cost management",
+     "source": "Q3 FY26 call, 15 Jan 2026",
+     "page": 3,
+     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf"
     },
     {
      "quote": "Pre-provision operating profit stood at Rs.2,773 crore growing 8% YoY and 21% QoQ",
@@ -240,29 +236,23 @@
    ]
   },
   {
-   "point": "Home loan portfolio grew 45% year-on-year to ₹6,510 crore in Q4 FY26, while affordable housing loans increased 24% to ₹2,839 crore.",
+   "point": "Deposit and advance growth rebounded in Q1 FY27, expanding by 3.7% QoQ and 3.3% QoQ respectively.",
    "evidence": [
     {
-     "quote": "Our home loan book maintained robust momentum with outstanding at Rs.6,510 crores growing 45% YoY and 6% QoQ",
-     "source": "Q4 FY26 call, 15 Apr 2026",
-     "page": 4,
-     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
-    },
-    {
-     "quote": "Our affordable housing loan book at Rs.2,839 crores grew by 24% YoY while Kisan credit and other rural loans at Rs.4,385 crores grew 3% QoQ",
-     "source": "Q4 FY26 call, 15 Apr 2026",
-     "page": 4,
-     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf"
+     "quote": "Our end of period deposits and advances grew 3.7% and 3.3% QoQ respectively reversing the moderation witnessed through much of the last financial year",
+     "source": "Q1 FY27 call, 22 Jul 2026",
+     "page": 2,
+     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
     }
    ]
   }
  ],
  "bear": [
   {
-   "point": "Standalone financial statements include an emphasis of matter regarding control deficiencies and disciplinary actions related to derivative, interest, and fee income accounting.",
+   "point": "Accounting controls for derivatives, interest, fee income, and other assets required remediation and disciplinary action against officials as highlighted in audit notes.",
    "evidence": [
     {
-     "quote": "status of matters related to accounting of derivatives, interest and fee income and other assets and other liabilities and subsequent steps to strengthen the systems, process and related controls",
+     "quote": "We draw attention to note 21.1 to the standalone financial statements, which explains the status of matters related to accounting of derivatives, interest and fee income",
      "source": "Annual report 2026",
      "page": 276,
      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9d812711-189d-437a-824d-a068b3211fea.pdf"
@@ -270,23 +260,36 @@
    ]
   },
   {
-   "point": "Consolidated financial audit report highlights a qualified opinion issued by the statutory auditor of a subsidiary entity.",
+   "point": "Audit findings included a qualified opinion issued by the auditor of a subsidiary in its audit report dated April 21, 2026.",
    "evidence": [
     {
-     "quote": "refers to the qualified opinion issued by the auditor of the subsidiary, vide",
+     "quote": "We draw attention to note 16 to the consolidated financial statements, which refers to the qualified opinion issued by the auditor of the subsidiary",
      "source": "Annual report 2026",
      "page": 350,
      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9d812711-189d-437a-824d-a068b3211fea.pdf"
     }
    ]
+  },
+  {
+   "point": "Priority sector lending shortfalls caused low-yield deposit placements with development institutions to expand to ₹14,976.78 crore in FY26.",
+   "evidence": [
+    {
+     "quote": "Includes deposits placed with NABARD/SIDBI/NHB/MUDRA of `14,976.78 crores (PY: `5,604.67 crores) on account of shortfall in priority sector targets",
+     "source": "Annual report 2026",
+     "page": 291,
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9d812711-189d-437a-824d-a068b3211fea.pdf"
+    }
+   ]
   }
  ],
- "notes": [],
+ "notes": [
+  "Transcripts for 2026-10 taken from NSE; screener.in had not listed them."
+ ],
  "documents": [
   {
    "label": "Q2 FY27 call, 23 Oct 2026",
    "kind": "transcript",
-   "url": "https://nsearchives.nseindia.com/corporate/INDUSINDBK3_27102026112538_TranscriptofEarningCall.pdf",
+   "url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_27102026112538_TranscriptofEarningCall.pdf",
    "pages": 1
   },
   {
@@ -296,13 +299,13 @@
    "pages": 16
   },
   {
-   "label": "Q4 FY26 call, 15 Apr 2026",
+   "label": "Q4 FY26 call, 1 Apr 2026",
    "kind": "transcript",
    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter4/IndusInd-Bank_Analyst-Call-Q4FY26-20260424.pdf",
    "pages": 16
   },
   {
-   "label": "Q3 FY26 call, Jan 2026",
+   "label": "Q3 FY26 call, 15 Jan 2026",
    "kind": "transcript",
    "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2025-2026/Quarter3/IndusInd-Bank-Analyst-Call-Q3FY26.pdf",
    "pages": 16
@@ -316,17 +319,20 @@
  ],
  "stats": {
   "calls_read": 4,
-  "claims_found": 27,
-  "quotes_verified": 27,
-  "quotes_dropped": 0,
+  "claims_found": 26,
+  "quotes_verified": 25,
+  "quotes_dropped": 1,
   "graded_by_code": 0,
   "graded_by_model": 0,
   "ai_calls": 5,
-  "cached_calls": 4,
+  "cached_calls": 0,
   "models": [
-   "gemini-3.5-flash",
    "gemini-3.6-flash"
   ],
-  "seconds": 44.6
- }
+  "seconds": 125.7
+ },
+ "changes": [
+  "Now reads 2 more calls, the newest the Q4 FY26 call, 1 Apr 2026: 6 promises from them."
+ ],
+ "pending": null
 }

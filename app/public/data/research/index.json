@@ -93,11 +93,11 @@
   {
    "symbol": "INDUSINDBK",
    "name": "IndusInd Bank",
-   "generated_at": "2026-10-29T07:51:50+00:00",
-   "promises": 8,
+   "generated_at": "2026-12-16T03:48:35+00:00",
+   "promises": 7,
    "missed": 0,
    "kept": 0,
-   "pending": 7
+   "pending": 3
   },
   {
    "symbol": "INFY",
