@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106888765",
+   "symbol": "HDFCBANK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-16T16:51:31+05:30",
+   "exchange_label": "Updates",
+   "headline": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "esg",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=HDFCBANK",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "HDFCBANK:unclassified:2026-12-16",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106888699",
    "symbol": "MARUTI",
    "exchange": "NSE",
