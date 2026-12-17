@@ -8538,7 +8538,7 @@
    "last_date": "2026-12-16",
    "close": 12507.0,
    "ret_pct": -0.777,
-   "vol_ratio": 0.481,
+   "vol_ratio": 0.478,
    "series": [
     {
      "date": "2026-06-25",
@@ -9377,7 +9377,7 @@
      "date": "2026-12-16",
      "close": 12507.0,
      "ret_pct": -0.777,
-     "vol_ratio": 0.481,
+     "vol_ratio": 0.478,
      "corp_action": null
     }
    ],
