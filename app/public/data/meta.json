@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-17T02:56:05+00:00",
+ "generated_at": "2026-12-17T03:26:22+00:00",
  "latest_session": "2026-12-16",
  "filings_window_days": 30,
  "counts": {
@@ -19,18 +19,18 @@
   "volume_baseline_sessions": 20
  },
  "ai": {
-  "calls": 538,
-  "input_tokens": 5843113,
-  "output_tokens": 421895,
+  "calls": 539,
+  "input_tokens": 5890149,
+  "output_tokens": 421968,
   "by_model": {
    "gemini-3.5-flash": 49,
-   "gemini-3.5-flash-lite": 204,
+   "gemini-3.5-flash-lite": 205,
    "gemini-3.6-flash": 238,
    "gemini-3.8-flash": 12,
    "openai/gpt-oss-120b": 35
   },
   "by_key": {
-   "gemini-1": 197,
+   "gemini-1": 198,
    "gemini-10": 147,
    "gemini-11": 25,
    "gemini-12": 4,
@@ -48,8 +48,8 @@
    "groq-3": 4
   },
   "failed_by_key": {
-   "gemini-1": 211,
-   "gemini-10": 103,
+   "gemini-1": 214,
+   "gemini-10": 107,
    "gemini-11": 29,
    "gemini-12": 4,
    "gemini-13": 3,

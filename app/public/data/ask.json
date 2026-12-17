@@ -120,14 +120,27 @@
    "symbol": "RELIANCE",
    "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
    "addressed": false,
-   "answer": "Management did not discuss this on its last two calls.",
-   "evidence": [],
+   "answer": "Management did not mention the Carabobo 1 Centro Norte project, PDVSA, ONGC Videsh, or Repsol in these calls. Regarding Latin America, management only briefly noted that Reliance had diversified crude sourcing to Latin America, the Americas, and other regions to secure refinery feedstock amid Middle East supply disruptions.",
+   "evidence": [
+    {
+     "quote": "On the feedstock, what did we do when the SOH was closed? Obviously, we had to scout around. We were agile and we could diversify our basket to Latin America and besides AG crude",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 14,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c9d3d96a-8b04-4b41-b454-3f98d1f90702.pdf"
+    },
+    {
+     "quote": "And we have talked about flexibility and again coming in useful when you see the kind of grades of crude that we were able to switch from the Americas and from the Meds, being able to offset the impact of Gulf and the premium ethane advantage is something Amit keeps talking about",
+     "source": "Q2 FY27 call, Nov 2026",
+     "page": 3,
+     "url": "https://nsearchives.nseindia.com/corporate/kavinavora_01112026230907_SE_01112026.pdf"
+    }
+   ],
    "calls": [
     "Q2 FY27 call, Nov 2026",
     "Q1 FY27 call, Jul 2026"
    ],
-   "model": "gemini-3.5-flash-lite",
-   "asked_at": "2026-12-17T02:56:19+00:00"
+   "model": "gemini-3.8-flash",
+   "asked_at": "2026-12-17T03:27:41+00:00"
   },
   "nse:106876995": {
    "symbol": "PAYTM",
