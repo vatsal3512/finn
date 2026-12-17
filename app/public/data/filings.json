@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106890199",
+   "symbol": "PAYTM",
+   "exchange": "NSE",
+   "filed_at": "2026-12-17T20:25:45+05:30",
+   "exchange_label": "General Updates",
+   "headline": "One 97 Communications Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) -Stay on GST demand order received by First Games Technology Private Limited",
+   "category": "litigation",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PAYTM_17122026202534_SEDisclosureFGfilingStayonGSTDemandOrdersd.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PAYTM",
+   "insight": {
+    "title": "Stay on GST demand order received by subsidiary",
+    "summary": "The High Court of Allahabad stayed a GST demand order of INR 703.66 crore received by joint venture First Games Technology Private Limited.",
+    "why_it_matters": "The INR 703.66 crore tax demand exceeds 7 percent of annual revenue, but the company states there is no incremental financial impact on it.",
+    "sentiment": "positive",
+    "amount_inr_crore": 703.66,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "litigation"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 108.0,
+   "group_id": "PAYTM:litigation:2026-12-17",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106890111",
    "symbol": "INDUSINDBK",
    "exchange": "NSE",

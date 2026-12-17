@@ -181,6 +181,26 @@
    "model": "gemini-3.5-flash",
    "asked_at": "2026-11-29T00:16:12+00:00"
   },
+  "nse:106890199": {
+   "symbol": "PAYTM",
+   "question": "Has management discussed this case or its possible financial impact on its calls?",
+   "addressed": true,
+   "answer": "Management did not discuss the specific High Court of Allahabad stay on the INR 703.66 crore GST demand order for First Games Technology Private Limited on either call. The closest subject discussed was general indirect and statutory tax impacts, with management stating on the Q2 FY27 call that they react to final regulatory frameworks as they exist and do not comment on undecided scenarios.",
+   "evidence": [
+    {
+     "quote": "My best guess is that the framework will not change right now, but I could be wrong, obviously I don't control it, but we are reacting to the framework as it exists and is, quote, final",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 19,
+     "url": "https://nsearchives.nseindia.com/corporate/PAYTM_30102026193745_SEDisclosureEarningsCallTranscriptFinalQ2FY2027sd.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "asked_at": "2026-12-17T15:06:36+00:00"
+  },
   "nse:106884602": {
    "symbol": "RELIANCE",
    "question": "Has management discussed this case or its possible financial impact on its calls?",
