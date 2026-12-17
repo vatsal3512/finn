@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106889989",
+   "symbol": "PERSISTENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-17T17:20:51+05:30",
+   "exchange_label": "Updates",
+   "headline": "Persistent Systems Limited has informed the Exchange regarding 'Intimation of proposed Secondary Market Purchase of Persistent Shares by ESOPTrust of the Company in a scheduled manner'.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "esop_in_text",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_17122026172024_IntimationofscheduledpurchasefromthesecondarymarketDec172026signed.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=PERSISTENT",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "PERSISTENT:unclassified:2026-12-17",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106889766",
    "symbol": "HDFCBANK",
    "exchange": "NSE",
