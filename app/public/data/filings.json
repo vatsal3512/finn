@@ -1,6 +1,40 @@
 {
  "filings": [
   {
+   "id": "nse:106889337",
+   "symbol": "RELIANCE",
+   "exchange": "NSE",
+   "filed_at": "2026-12-17T08:20:44+05:30",
+   "exchange_label": "Updates",
+   "headline": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project .",
+   "category": "M&A",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=RELIANCE",
+   "insight": {
+    "title": "Partnership agreement signed for Carabobo 1 Centro Norte project",
+    "summary": "Reliance signed an agreement with PDVSA in partnership with ONGC Videsh and Repsol for the Carabobo 1 Centro Norte project.",
+    "why_it_matters": "The partnership aims to scale production from 7,000 to 210,000 barrels of oil per day, involving significant international operations.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "M&A",
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 112.0,
+   "group_id": "RELIANCE:M&A:2026-12-17",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106889023",
    "symbol": "BHARTIARTL",
    "exchange": "NSE",

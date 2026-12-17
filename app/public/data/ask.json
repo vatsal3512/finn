@@ -116,6 +116,19 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-11T18:34:12+00:00"
   },
+  "nse:106889337": {
+   "symbol": "RELIANCE",
+   "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
+   "addressed": false,
+   "answer": "Management did not discuss this on its last two calls.",
+   "evidence": [],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "asked_at": "2026-12-17T02:56:19+00:00"
+  },
   "nse:106876995": {
    "symbol": "PAYTM",
    "question": "What has management said about this on its recent calls?",
