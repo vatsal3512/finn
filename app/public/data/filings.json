@@ -20,7 +20,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": -0.171,
+    "vol_ratio": 0.896
+   },
    "score": 0.0,
    "group_id": "HDFCBANK:unclassified:2026-12-17",
    "group_lead": true,
@@ -46,7 +50,11 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": 1.383,
+    "vol_ratio": 0.646
+   },
    "score": 0.0,
    "group_id": "DIXON:results:2026-12-17",
    "group_lead": true,
@@ -72,8 +80,12 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 0.0,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": -4.999,
+    "vol_ratio": 2.66
+   },
+   "score": 10.0,
    "group_id": "EMUDHRA:results:2026-12-17",
    "group_lead": true,
    "duplicate_of": null
@@ -106,7 +118,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": 0.323,
+    "vol_ratio": 1.084
+   },
    "score": 112.0,
    "group_id": "RELIANCE:M&A:2026-12-17",
    "group_lead": true,
@@ -139,7 +155,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": 0.851,
+    "vol_ratio": 0.684
+   },
    "score": 0.0,
    "group_id": "BHARTIARTL:unclassified:2026-12-16",
    "group_lead": true,
@@ -165,7 +185,11 @@
     "investor_meetings"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": 0.317,
+    "vol_ratio": 0.492
+   },
    "score": 0.0,
    "group_id": "POLYCAB:investor_meetings:2026-12-16",
    "group_lead": true,
@@ -191,7 +215,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": -0.171,
+    "vol_ratio": 0.896
+   },
    "score": 0.0,
    "group_id": "HDFCBANK:unclassified:2026-12-16",
    "group_lead": true,
@@ -225,7 +253,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-17",
+    "ret_pct": -0.684,
+    "vol_ratio": 0.384
+   },
    "score": 52.0,
    "group_id": "MARUTI:M&A:2026-12-16",
    "group_lead": true,
