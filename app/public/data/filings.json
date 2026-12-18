@@ -27,8 +27,12 @@
     "litigation"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 13.0,
+   "price_reaction": {
+    "session": "2026-12-18",
+    "ret_pct": -1.747,
+    "vol_ratio": 2.967
+   },
+   "score": 23.0,
    "group_id": "BHARTIARTL:litigation:2026-12-18",
    "group_lead": true,
    "duplicate_of": null
@@ -60,8 +64,12 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 40.0,
+   "price_reaction": {
+    "session": "2026-12-18",
+    "ret_pct": -2.242,
+    "vol_ratio": 2.539
+   },
+   "score": 50.0,
    "group_id": "INDIGO:press_release:2026-12-18",
    "group_lead": true,
    "duplicate_of": null
@@ -93,7 +101,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-18",
+    "ret_pct": -0.662,
+    "vol_ratio": 1.194
+   },
    "score": 40.0,
    "group_id": "ADANIENT:press_release:2026-12-18",
    "group_lead": true,
@@ -126,7 +138,11 @@
     "litigation"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-18",
+    "ret_pct": 1.156,
+    "vol_ratio": 1.47
+   },
    "score": 108.0,
    "group_id": "PAYTM:litigation:2026-12-17",
    "group_lead": true,
@@ -152,8 +168,12 @@
     "earnings_call"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 0.0,
+   "price_reaction": {
+    "session": "2026-12-18",
+    "ret_pct": 3.018,
+    "vol_ratio": 2.471
+   },
+   "score": 10.0,
    "group_id": "INDUSINDBK:results:2026-12-17",
    "group_lead": true,
    "duplicate_of": null
@@ -178,7 +198,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-18",
+    "ret_pct": 3.777,
+    "vol_ratio": 0.981
+   },
    "score": 0.0,
    "group_id": "PERSISTENT:unclassified:2026-12-17",
    "group_lead": true,
