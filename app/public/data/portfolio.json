@@ -8,7 +8,7 @@
    "last_date": "2026-12-17",
    "close": 877.5,
    "ret_pct": -0.171,
-   "vol_ratio": 0.896,
+   "vol_ratio": 0.867,
    "series": [
     {
      "date": "2026-06-29",
@@ -847,7 +847,7 @@
      "date": "2026-12-17",
      "close": 877.5,
      "ret_pct": -0.171,
-     "vol_ratio": 0.896,
+     "vol_ratio": 0.867,
      "corp_action": null
     }
    ],
@@ -861,7 +861,7 @@
    "last_date": "2026-12-17",
    "close": 1244.0,
    "ret_pct": 0.323,
-   "vol_ratio": 1.084,
+   "vol_ratio": 1.069,
    "series": [
     {
      "date": "2026-06-29",
@@ -1700,7 +1700,7 @@
      "date": "2026-12-17",
      "close": 1244.0,
      "ret_pct": 0.323,
-     "vol_ratio": 1.084,
+     "vol_ratio": 1.069,
      "corp_action": null
     }
    ],
@@ -1714,7 +1714,7 @@
    "last_date": "2026-12-17",
    "close": 2038.0,
    "ret_pct": 0.851,
-   "vol_ratio": 0.684,
+   "vol_ratio": 0.645,
    "series": [
     {
      "date": "2026-06-29",
@@ -2553,7 +2553,7 @@
      "date": "2026-12-17",
      "close": 2038.0,
      "ret_pct": 0.851,
-     "vol_ratio": 0.684,
+     "vol_ratio": 0.645,
      "corp_action": null
     }
    ],
@@ -5126,7 +5126,7 @@
    "last_date": "2026-12-17",
    "close": 412.3500061035156,
    "ret_pct": 1.327,
-   "vol_ratio": 0.894,
+   "vol_ratio": 0.872,
    "series": [
     {
      "date": "2026-06-29",
@@ -5965,7 +5965,7 @@
      "date": "2026-12-17",
      "close": 412.3500061035156,
      "ret_pct": 1.327,
-     "vol_ratio": 0.894,
+     "vol_ratio": 0.872,
      "corp_action": null
     }
    ],
@@ -5979,7 +5979,7 @@
    "last_date": "2026-12-17",
    "close": 2401.699951171875,
    "ret_pct": -0.916,
-   "vol_ratio": 0.786,
+   "vol_ratio": 0.78,
    "series": [
     {
      "date": "2026-06-29",
@@ -6818,7 +6818,7 @@
      "date": "2026-12-17",
      "close": 2401.699951171875,
      "ret_pct": -0.916,
-     "vol_ratio": 0.786,
+     "vol_ratio": 0.78,
      "corp_action": null
     }
    ],
@@ -7685,7 +7685,7 @@
    "last_date": "2026-12-17",
    "close": 7431.5,
    "ret_pct": 0.317,
-   "vol_ratio": 0.492,
+   "vol_ratio": 0.486,
    "series": [
     {
      "date": "2026-06-29",
@@ -8524,7 +8524,7 @@
      "date": "2026-12-17",
      "close": 7431.5,
      "ret_pct": 0.317,
-     "vol_ratio": 0.492,
+     "vol_ratio": 0.486,
      "corp_action": null
     }
    ],
@@ -9391,7 +9391,7 @@
    "last_date": "2026-12-17",
    "close": 1865.0,
    "ret_pct": -0.47,
-   "vol_ratio": 0.415,
+   "vol_ratio": 0.413,
    "series": [
     {
      "date": "2026-06-29",
@@ -10230,7 +10230,7 @@
      "date": "2026-12-17",
      "close": 1865.0,
      "ret_pct": -0.47,
-     "vol_ratio": 0.415,
+     "vol_ratio": 0.413,
      "corp_action": null
     }
    ],
@@ -10244,7 +10244,7 @@
    "last_date": "2026-12-17",
    "close": 1660.800048828125,
    "ret_pct": 0.63,
-   "vol_ratio": 0.567,
+   "vol_ratio": 0.549,
    "series": [
     {
      "date": "2026-06-29",
@@ -11083,7 +11083,7 @@
      "date": "2026-12-17",
      "close": 1660.800048828125,
      "ret_pct": 0.63,
-     "vol_ratio": 0.567,
+     "vol_ratio": 0.549,
      "corp_action": null
     }
    ],
@@ -13656,7 +13656,7 @@
    "last_date": "2026-12-17",
    "close": 362.95001220703125,
    "ret_pct": -1.892,
-   "vol_ratio": 0.381,
+   "vol_ratio": 0.384,
    "series": [
     {
      "date": "2026-06-29",
@@ -14495,7 +14495,7 @@
      "date": "2026-12-17",
      "close": 362.95001220703125,
      "ret_pct": -1.892,
-     "vol_ratio": 0.381,
+     "vol_ratio": 0.384,
      "corp_action": null
     }
    ],
@@ -14509,7 +14509,7 @@
    "last_date": "2026-12-17",
    "close": 612.8499755859375,
    "ret_pct": -4.999,
-   "vol_ratio": 2.66,
+   "vol_ratio": 2.661,
    "series": [
     {
      "date": "2026-06-29",
@@ -15348,7 +15348,7 @@
      "date": "2026-12-17",
      "close": 612.8499755859375,
      "ret_pct": -4.999,
-     "vol_ratio": 2.66,
+     "vol_ratio": 2.661,
      "corp_action": null
     }
    ],
