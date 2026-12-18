@@ -1,6 +1,102 @@
 {
  "filings": [
   {
+   "id": "nse:106891535",
+   "symbol": "RELIANCE",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T23:15:05+05:30",
+   "exchange_label": "Other Restructuring",
+   "headline": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=RELIANCE",
+   "insight": {
+    "title": "Step-down subsidiary Radisys Shanghai dissolved",
+    "summary": "Step-down subsidiary Radisys Shanghai stands dissolved effective December 16, 2026.",
+    "why_it_matters": "The dissolved subsidiary had Nil turnover and a net worth of Rs. 6.29 crore, representing 0.0007% of consolidated net worth.",
+    "sentiment": "neutral",
+    "amount_inr_crore": 6.29,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "RELIANCE:unclassified:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106891530",
+   "symbol": "NAZARA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T23:03:55+05:30",
+   "exchange_label": "Outcome of Board Meeting",
+   "headline": "Nazara Technologies Limited informs the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
+   "category": "management_change",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/NAZARA_18122026230050_OutcomeofBoardMeeting.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=NAZARA",
+   "insight": {
+    "title": "Chairman and Director resign; share pledge for loan",
+    "summary": "Chairman Vikash Mittersain and Non-Executive Director Nitish Mittersain have resigned, and shares in Nazara UK will be pledged for a term loan of upto USD 100 million.",
+    "why_it_matters": "The departure of key leadership and the proposed pledging of UK subsidiary shares support an overseas term loan facility of upto USD 100 million.",
+    "sentiment": "negative",
+    "amount_inr_crore": null,
+    "model": "gemini-3.8-flash"
+   },
+   "events": [
+    "management_change",
+    "fund_raise",
+    "pledging"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Mr. Vikash Mittersain",
+       "role": "Chairman and Non-Executive Director",
+       "change": "resignation",
+       "effective_date": "2026-12-18",
+       "reason": "Since leadership transition is substantially complete, it is an appropriate time to conclude his responsibilities as a Board member.",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      },
+      {
+       "person": "Mr. Nitish Mittersain",
+       "role": "Non-Executive Director",
+       "change": "resignation",
+       "effective_date": "2026-12-18",
+       "reason": "Since leadership transition is substantially complete, it is an appropriate time to conclude his responsibilities as a Board member.",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 123.0,
+   "group_id": "NAZARA:management_change:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106891463",
    "symbol": "INDUSINDBK",
    "exchange": "NSE",
