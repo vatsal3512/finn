@@ -1,6 +1,72 @@
 {
  "filings": [
   {
+   "id": "nse:106890698",
+   "symbol": "INDIGO",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T11:22:08+05:30",
+   "exchange_label": "News Verification",
+   "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say. The response from the Company is awaited.",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "clarification",
+   "needs_ai": false,
+   "text_quality": "no_text",
+   "attachment_url": null,
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDIGO",
+   "insight": {
+    "title": "Exchange seeks clarification on media news",
+    "summary": "The exchange sought clarification regarding a news item about talks with a co-founder.",
+    "why_it_matters": "The company's response is awaited regarding a potential new airline venture.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "INDIGO:press_release:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106890686",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T11:18:20+05:30",
+   "exchange_label": "News Verification",
+   "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say. The response from the Company is awaited.",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "clarification",
+   "needs_ai": false,
+   "text_quality": "no_text",
+   "attachment_url": null,
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": {
+    "title": "Exchange seeks clarification on media news",
+    "summary": "The exchange sought clarification regarding a news item about talks over an airline venture.",
+    "why_it_matters": "The company's response is awaited on the reported venture talks.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "ADANIENT:press_release:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106890199",
    "symbol": "PAYTM",
    "exchange": "NSE",
