@@ -1,6 +1,32 @@
 {
  "filings": [
   {
+   "id": "nse:106891379",
+   "symbol": "ETERNAL",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T19:23:01+05:30",
+   "exchange_label": "Trading Window",
+   "headline": "ETERNAL LIMITED has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "category": "unclassified",
+   "tier": "routine",
+   "classified_by": "rule",
+   "rule": "trading_window",
+   "needs_ai": false,
+   "text_quality": "not_fetched",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_18122026192140_SignedInsiderTradingIntimationtostockexchangeDecember2026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ETERNAL",
+   "insight": null,
+   "events": [
+    "unclassified"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 0.0,
+   "group_id": "ETERNAL:unclassified:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106891220",
    "symbol": "INDIGO",
    "exchange": "NSE",
