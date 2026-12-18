@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106890787",
+   "symbol": "BHARTIARTL",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T12:03:08+05:30",
+   "exchange_label": "Action(s) taken or orders passed",
+   "headline": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+   "category": "litigation",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "litigation",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=BHARTIARTL",
+   "insight": {
+    "title": "DoT Imposes Penalty on Bharti Airtel",
+    "summary": "Bharti Airtel received a notice from the Department of Telecommunications, Karnataka LSA, imposing a penalty of Rs. 2,18,000 for alleged violations.",
+    "why_it_matters": "The penalty amount of Rs. 2,18,000 is negligible compared to the company's annual revenue of about ₹228,782 crore.",
+    "sentiment": "negative",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "litigation"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 13.0,
+   "group_id": "BHARTIARTL:litigation:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106890698",
    "symbol": "INDIGO",
    "exchange": "NSE",
