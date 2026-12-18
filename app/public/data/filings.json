@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106891220",
+   "symbol": "INDIGO",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T17:46:53+05:30",
+   "exchange_label": "News Verification",
+   "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say. The response from the Company is attached.",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "clarification",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/Indigo1_18122026173935_NSE_response_signed.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDIGO",
+   "insight": {
+    "title": "Clarification on News Report Regarding Co-Founder",
+    "summary": "The company clarified it is not involved in reported personal talks between a co-founder and the Adani Group.",
+    "why_it_matters": "The company stated it is neither involved nor a party to any such discussions and is unaware of any negotiations.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "INDIGO:press_release:2026-12-18",
+   "group_lead": false,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106890787",
    "symbol": "BHARTIARTL",
    "exchange": "NSE",
