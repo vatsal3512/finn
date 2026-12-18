@@ -1,6 +1,74 @@
 {
  "filings": [
   {
+   "id": "nse:106891418",
+   "symbol": "SUNPHARMA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T19:51:08+05:30",
+   "exchange_label": "Credit Rating",
+   "headline": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+   "category": "credit_rating",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "credit_rating",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=SUNPHARMA",
+   "insight": {
+    "title": "Moody's Assigns Baa2 Rating to Acquired Subsidiary Organon",
+    "summary": "Moody's Ratings assigned a 'Baa2' long-term issuer rating with a stable outlook to Sun Pharma's recently acquired subsidiary, Organon & Co.",
+    "why_it_matters": "The rating upgrade reflects Organon's integration into Sun Pharma group, full debt repayment at closing, and expected financial support.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "M&A",
+    "credit_rating",
+    "fund_raise"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 52.0,
+   "group_id": "SUNPHARMA:M&A:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
+   "id": "nse:106891414",
+   "symbol": "INDUSINDBK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-18T19:49:20+05:30",
+   "exchange_label": "General Updates",
+   "headline": "Indusind Bank Limited has informed the Exchange about disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "category": "M&A",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "no_rule",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_18122026194854_SE_RBIapproval_Kotak18122026_signed.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=INDUSINDBK",
+   "insight": {
+    "title": "RBI Approves Kotak Mahindra Bank Stake Acquisition in IndusInd",
+    "summary": "Reserve Bank of India approved Kotak Mahindra Bank to acquire up to a 9.99% stake in IndusInd Bank Limited.",
+    "why_it_matters": "The regulatory approval allows Kotak Mahindra Bank to build a significant minority stake of up to 9.99% within one year.",
+    "sentiment": "positive",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "M&A"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 52.0,
+   "group_id": "INDUSINDBK:M&A:2026-12-18",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106891379",
    "symbol": "ETERNAL",
    "exchange": "NSE",
