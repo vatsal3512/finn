@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106892020",
+   "symbol": "NAZARA",
+   "exchange": "NSE",
+   "filed_at": "2026-12-19T20:40:26+05:30",
+   "exchange_label": "Resignation of Director/KMP/SMP",
+   "headline": "Nazara Technologies Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "category": "management_change",
+   "tier": "must_see",
+   "classified_by": "ai",
+   "rule": "independent_director",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/NAZARA_ROID_106118_KMP_Doc.zip",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=NAZARA",
+   "insight": {
+    "title": "Resignation of Founder and Non-Executive Director Nitish Mittersain",
+    "summary": "Company founder Nitish Mittersain has resigned from his position as Non-Executive Director of Nazara Technologies Limited with immediate effect.",
+    "why_it_matters": "Marks the end of a 27-year tenure by the founder following a substantially complete leadership transition.",
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.6-flash"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 106.0,
+   "group_id": "NAZARA:management_change:2026-12-19",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106892011",
    "symbol": "INDIGO",
    "exchange": "NSE",
