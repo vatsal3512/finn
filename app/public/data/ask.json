@@ -148,6 +148,38 @@
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-11T18:34:12+00:00"
   },
+  "nse:106892011": {
+   "symbol": "INDIGO",
+   "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
+   "addressed": true,
+   "answer": "In July 2026 (Q1 FY27 call), management stated IndiGo signed a MoU with CFM International for over 1,000 LEAP-1A engines for future aircraft deliveries, also supporting engine MRO and long-term material services. Management cited the deal's purpose and fit as gaining structural strength, investing ahead of growth, and building a platform to scale globally. Management did not state a price.",
+   "evidence": [
+    {
+     "quote": "As we build IndiGo for the long term, we have signed a MoU with CFM International for over 1,000 LEAP-1A engines for future aircraft deliveries",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3506c79c-e3f4-41bc-81d6-5b41005d39a2.pdf"
+    },
+    {
+     "quote": "This MoU also supports the development of our engine MRO and long-term material services",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3506c79c-e3f4-41bc-81d6-5b41005d39a2.pdf"
+    },
+    {
+     "quote": "It is a clear step towards gaining structural strength, investing ahead of growth, and building the platform IndiGo needs as we scale into a larger, more global airline",
+     "source": "Q1 FY27 call, Jul 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3506c79c-e3f4-41bc-81d6-5b41005d39a2.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Jul 2026"
+   ],
+   "model": "gemini-3.5-flash",
+   "asked_at": "2026-12-19T15:02:43+00:00"
+  },
   "nse:106889337": {
    "symbol": "RELIANCE",
    "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
@@ -270,19 +302,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-12T16:42:01+00:00"
-  },
-  "nse:106875916": {
-   "symbol": "PAYTM",
-   "question": "What has management said about this on its recent calls?",
-   "addressed": false,
-   "answer": "Management did not discuss this on its last two calls.",
-   "evidence": [],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Jul 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-03T00:30:03+00:00"
   }
  }
 }
