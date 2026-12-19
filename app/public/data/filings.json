@@ -419,7 +419,7 @@
    "price_reaction": {
     "session": "2026-12-18",
     "ret_pct": -1.747,
-    "vol_ratio": 2.967
+    "vol_ratio": 2.808
    },
    "score": 23.0,
    "group_id": "BHARTIARTL:litigation:2026-12-18",
@@ -456,7 +456,7 @@
    "price_reaction": {
     "session": "2026-12-18",
     "ret_pct": -2.242,
-    "vol_ratio": 2.539
+    "vol_ratio": 2.398
    },
    "score": 50.0,
    "group_id": "INDIGO:press_release:2026-12-18",
@@ -493,7 +493,7 @@
    "price_reaction": {
     "session": "2026-12-18",
     "ret_pct": -0.662,
-    "vol_ratio": 1.194
+    "vol_ratio": 1.108
    },
    "score": 40.0,
    "group_id": "ADANIENT:press_release:2026-12-18",
@@ -560,9 +560,9 @@
    "price_reaction": {
     "session": "2026-12-18",
     "ret_pct": 3.018,
-    "vol_ratio": 2.471
+    "vol_ratio": 1.636
    },
-   "score": 10.0,
+   "score": 0.0,
    "group_id": "INDUSINDBK:results:2026-12-17",
    "group_lead": true,
    "duplicate_of": null
