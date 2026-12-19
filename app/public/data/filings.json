@@ -1,6 +1,89 @@
 {
  "filings": [
   {
+   "id": "nse:106891809",
+   "symbol": "MAZDOCK",
+   "exchange": "NSE",
+   "filed_at": "2026-12-19T14:48:11+05:30",
+   "exchange_label": "Change in Management",
+   "headline": "Mazagon Dock Shipbuilders Limited has informed the Exchange about change in Senior Management due to Internal Promotions/ Transfers.",
+   "category": "management_change",
+   "tier": "routine",
+   "classified_by": "ai",
+   "rule": "management",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/MAZDOCK_19122026144651_SE_Disc_Change_in_SMP_DPC_2026.PDF",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=MAZDOCK",
+   "insight": {
+    "title": "Senior Management Changes and Internal Transfers",
+    "summary": "Mazagon Dock announced internal promotions and transfers below board level, including appointing Rajesh Kumar as HoD Internal Audit to replace Avadhoot Karanjkar.",
+    "why_it_matters": null,
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.8-flash"
+   },
+   "events": [
+    "management_change"
+   ],
+   "cards": [
+    {
+     "type": "people",
+     "changes": [
+      {
+       "person": "Shri. Chandra Vijay Srivastava",
+       "role": "Executive Director (Finance)",
+       "change": "other",
+       "effective_date": "2026-07-01",
+       "reason": "Internal Promotion",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      },
+      {
+       "person": "Shri. Satyanarayan Pradhan",
+       "role": "General Manager (HR)",
+       "change": "other",
+       "effective_date": "2026-07-01",
+       "reason": "Internal Promotion",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      },
+      {
+       "person": "Shri Rajesh Kumar",
+       "role": "HoD (Internal Audit)",
+       "change": "appointment",
+       "effective_date": "2026-12-19",
+       "reason": "Internal Transfer SMP",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      },
+      {
+       "person": "Shri Avadhoot Karanjkar",
+       "role": "HoD (Internal Audit)",
+       "change": "cessation",
+       "effective_date": "2026-12-19",
+       "reason": "Internal Transfer SMP",
+       "profile": null,
+       "previous_roles": [],
+       "education": null,
+       "profile_source": null
+      }
+     ]
+    }
+   ],
+   "price_reaction": null,
+   "score": 6.0,
+   "group_id": "MAZDOCK:management_change:2026-12-19",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106891575",
    "symbol": "NAZARA",
    "exchange": "NSE",
