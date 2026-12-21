@@ -1,6 +1,39 @@
 {
  "filings": [
   {
+   "id": "nse:106892559",
+   "symbol": "ADANIENT",
+   "exchange": "NSE",
+   "filed_at": "2026-12-21T14:58:43+05:30",
+   "exchange_label": "News Verification",
+   "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say. The response from the Company is attached.",
+   "category": "press_release",
+   "tier": "glance",
+   "classified_by": "ai",
+   "rule": "clarification",
+   "needs_ai": false,
+   "text_quality": "ok",
+   "attachment_url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_21122026145832_AELResponse21122026.pdf",
+   "source_url": "https://www.nseindia.com/api/corporate-announcements?symbol=ADANIENT",
+   "insight": {
+    "title": "Clarification on media report regarding airline venture talks",
+    "summary": "The company clarified it is not envisaging any material engagement regarding recent news about talks for an airline venture.",
+    "why_it_matters": null,
+    "sentiment": "neutral",
+    "amount_inr_crore": null,
+    "model": "gemini-3.5-flash-lite"
+   },
+   "events": [
+    "press_release"
+   ],
+   "cards": [],
+   "price_reaction": null,
+   "score": 40.0,
+   "group_id": "ADANIENT:press_release:2026-12-21",
+   "group_lead": true,
+   "duplicate_of": null
+  },
+  {
    "id": "nse:106892020",
    "symbol": "NAZARA",
    "exchange": "NSE",
