@@ -32,38 +32,6 @@
    "model": "gemini-3.8-flash",
    "asked_at": "2026-12-18T17:51:32+00:00"
   },
-  "nse:106867910": {
-   "symbol": "INDUSINDBK",
-   "question": "What has management said on recent calls about leadership, succession or this role?",
-   "addressed": true,
-   "answer": "In July 2026 (Q1 FY27), the bank introduced Rajiv Anand as Managing Director & CEO, alongside Jagdeep Mallareddy and Ganesh Sankaran as two Executive Director designates. Management noted strengthening its leadership team with experienced talent in Consumer Banking Assets and executing initiatives under a new leadership team in SME Banking.",
-   "evidence": [
-    {
-     "quote": "I now hand the conference over to Mr. Rajiv Anand, Managing Director and CEO of IndusInd Bank",
-     "source": "Q1 FY27 call, Jul 2026",
-     "page": 2,
-     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
-    },
-    {
-     "quote": "I'm joined here by our two ED designates, Jagdeep Mallareddy and Ganesh Sankaran and also our CFO, Viral Damania",
-     "source": "Q1 FY27 call, Jul 2026",
-     "page": 2,
-     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
-    },
-    {
-     "quote": "We have strengthened our leadership team with experienced talent that has successfully built large-scale retail asset franchises",
-     "source": "Q1 FY27 call, Jul 2026",
-     "page": 5,
-     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/investors/QuarterFinancialResults/FY2026-2027/Quarter1/IndusInd-Bank_Analyst-Call_Q1FY27_20260722.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Jul 2026"
-   ],
-   "model": "gemini-3.6-flash",
-   "asked_at": "2026-12-16T04:16:44+00:00"
-  },
   "nse:106885243": {
    "symbol": "SUNPHARMA",
    "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
@@ -321,6 +289,19 @@
    ],
    "model": "gemini-3.8-flash",
    "asked_at": "2026-12-19T15:30:19+00:00"
+  },
+  "nse:106885745": {
+   "symbol": "MARUTI",
+   "question": "What has management said about this on its recent calls?",
+   "addressed": false,
+   "answer": "Management did not discuss this on its last two calls.",
+   "evidence": [],
+   "calls": [
+    "Q2 FY27 call, Nov 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.6-flash",
+   "asked_at": "2026-12-21T00:19:14+00:00"
   }
  }
 }
