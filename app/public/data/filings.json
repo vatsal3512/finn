@@ -27,8 +27,12 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 40.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -5.03,
+    "vol_ratio": 44.904
+   },
+   "score": 65.0,
    "group_id": "ADANIENT:press_release:2026-12-21",
    "group_lead": true,
    "duplicate_of": null
@@ -60,8 +64,12 @@
     "management_change"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 106.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": 6.342,
+    "vol_ratio": 39.794
+   },
+   "score": 131.0,
    "group_id": "NAZARA:management_change:2026-12-19",
    "group_lead": true,
    "duplicate_of": null
@@ -94,7 +102,11 @@
     "capex"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -0.663,
+    "vol_ratio": 1.031
+   },
    "score": 112.0,
    "group_id": "INDIGO:M&A:2026-12-19",
    "group_lead": true,
@@ -177,8 +189,12 @@
      ]
     }
    ],
-   "price_reaction": null,
-   "score": 6.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": 2.919,
+    "vol_ratio": 2.106
+   },
+   "score": 16.0,
    "group_id": "MAZDOCK:management_change:2026-12-19",
    "group_lead": true,
    "duplicate_of": null
@@ -212,8 +228,12 @@
     "pledging"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 123.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": 6.342,
+    "vol_ratio": 39.794
+   },
+   "score": 148.0,
    "group_id": "NAZARA:management_change:2026-12-18",
    "group_lead": false,
    "duplicate_of": "nse:106891530"
@@ -247,8 +267,12 @@
     "pledging"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 123.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": 6.342,
+    "vol_ratio": 39.794
+   },
+   "score": 148.0,
    "group_id": "NAZARA:management_change:2026-12-18",
    "group_lead": false,
    "duplicate_of": "nse:106891530"
@@ -282,8 +306,12 @@
     "pledging"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 123.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": 6.342,
+    "vol_ratio": 39.794
+   },
+   "score": 148.0,
    "group_id": "NAZARA:management_change:2026-12-18",
    "group_lead": false,
    "duplicate_of": "nse:106891530"
@@ -317,8 +345,12 @@
     "pledging"
    ],
    "cards": [],
-   "price_reaction": null,
-   "score": 123.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": 6.342,
+    "vol_ratio": 39.794
+   },
+   "score": 148.0,
    "group_id": "NAZARA:management_change:2026-12-18",
    "group_lead": false,
    "duplicate_of": "nse:106891530"
@@ -350,7 +382,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -0.843,
+    "vol_ratio": 0.725
+   },
    "score": 0.0,
    "group_id": "RELIANCE:unclassified:2026-12-18",
    "group_lead": true,
@@ -413,8 +449,12 @@
      ]
     }
    ],
-   "price_reaction": null,
-   "score": 123.0,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": 6.342,
+    "vol_ratio": 39.794
+   },
+   "score": 148.0,
    "group_id": "NAZARA:management_change:2026-12-18",
    "group_lead": true,
    "duplicate_of": null
@@ -439,7 +479,11 @@
     "postal_ballot"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -1.95,
+    "vol_ratio": 0.946
+   },
    "score": 0.0,
    "group_id": "INDUSINDBK:postal_ballot:2026-12-18",
    "group_lead": true,
@@ -474,7 +518,11 @@
     "fund_raise"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -0.498,
+    "vol_ratio": 1.196
+   },
    "score": 52.0,
    "group_id": "SUNPHARMA:M&A:2026-12-18",
    "group_lead": true,
@@ -507,7 +555,11 @@
     "M&A"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -1.95,
+    "vol_ratio": 0.946
+   },
    "score": 52.0,
    "group_id": "INDUSINDBK:M&A:2026-12-18",
    "group_lead": true,
@@ -533,7 +585,11 @@
     "unclassified"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -2.157,
+    "vol_ratio": 1.264
+   },
    "score": 0.0,
    "group_id": "ETERNAL:unclassified:2026-12-18",
    "group_lead": true,
@@ -566,7 +622,11 @@
     "press_release"
    ],
    "cards": [],
-   "price_reaction": null,
+   "price_reaction": {
+    "session": "2026-12-21",
+    "ret_pct": -0.663,
+    "vol_ratio": 1.031
+   },
    "score": 40.0,
    "group_id": "INDIGO:press_release:2026-12-18",
    "group_lead": false,

@@ -32,6 +32,38 @@
    "model": "gemini-3.8-flash",
    "asked_at": "2026-12-18T17:51:32+00:00"
   },
+  "nse:106892020": {
+   "symbol": "NAZARA",
+   "question": "What has management said on recent calls about leadership, succession or this role?",
+   "addressed": true,
+   "answer": "In August 2026, Nitish Mittersain announced Raymond Stauffer as the new CEO effective September 1, 2026, while Mittersain would remain Founder and Managing Director focused on long-term strategy and portfolio direction. However, by October 2026, Mittersain was not on the call, and Mithun Sacheti stated he had moved to Executive Director focused on strategy and governance.",
+   "evidence": [
+    {
+     "quote": "As Founder and Managing Director, I will continue to shape Nazara's long-term strategy, portfolio direction, and key relationships, working closely with Raymond and the Board",
+     "source": "Q1 FY27 call, Aug 2026",
+     "page": 4,
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=85b1cb15-94ba-4dc3-a8a3-bf52f94f6ae4.pdf"
+    },
+    {
+     "quote": "I recently moved into the executive role as a part of the promoter group, and I want to share why it is relevant as well",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 4,
+     "url": "https://nsearchives.nseindia.com/corporate/NAZARA_30102026170330_IntimationofTranscript.pdf"
+    },
+    {
+     "quote": "The team transition is more or less complete now",
+     "source": "Q2 FY27 call, Oct 2026",
+     "page": 4,
+     "url": "https://nsearchives.nseindia.com/corporate/NAZARA_30102026170330_IntimationofTranscript.pdf"
+    }
+   ],
+   "calls": [
+    "Q2 FY27 call, Oct 2026",
+    "Q1 FY27 call, Aug 2026"
+   ],
+   "model": "gemini-3.8-flash",
+   "asked_at": "2026-12-19T15:30:19+00:00"
+  },
   "nse:106885243": {
    "symbol": "SUNPHARMA",
    "question": "What has management said about this deal: its purpose, its price and how it fits the plan?",
@@ -257,38 +289,6 @@
    ],
    "model": "gemini-3.6-flash",
    "asked_at": "2026-12-11T06:28:12+00:00"
-  },
-  "nse:106892020": {
-   "symbol": "NAZARA",
-   "question": "What has management said on recent calls about leadership, succession or this role?",
-   "addressed": true,
-   "answer": "In August 2026, Nitish Mittersain announced Raymond Stauffer as the new CEO effective September 1, 2026, while Mittersain would remain Founder and Managing Director focused on long-term strategy and portfolio direction. However, by October 2026, Mittersain was not on the call, and Mithun Sacheti stated he had moved to Executive Director focused on strategy and governance.",
-   "evidence": [
-    {
-     "quote": "As Founder and Managing Director, I will continue to shape Nazara's long-term strategy, portfolio direction, and key relationships, working closely with Raymond and the Board",
-     "source": "Q1 FY27 call, Aug 2026",
-     "page": 4,
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=85b1cb15-94ba-4dc3-a8a3-bf52f94f6ae4.pdf"
-    },
-    {
-     "quote": "I recently moved into the executive role as a part of the promoter group, and I want to share why it is relevant as well",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 4,
-     "url": "https://nsearchives.nseindia.com/corporate/NAZARA_30102026170330_IntimationofTranscript.pdf"
-    },
-    {
-     "quote": "The team transition is more or less complete now",
-     "source": "Q2 FY27 call, Oct 2026",
-     "page": 4,
-     "url": "https://nsearchives.nseindia.com/corporate/NAZARA_30102026170330_IntimationofTranscript.pdf"
-    }
-   ],
-   "calls": [
-    "Q2 FY27 call, Oct 2026",
-    "Q1 FY27 call, Aug 2026"
-   ],
-   "model": "gemini-3.8-flash",
-   "asked_at": "2026-12-19T15:30:19+00:00"
   },
   "nse:106885745": {
    "symbol": "MARUTI",
